@@ -339,7 +339,7 @@ def check_first_darkshore_visit(chapters, ordered):
     groups = (("[QA963]", "[QA983]", "[QA3524]", "[P Auberdine]", "[QA98025]"),
               ("[QA954]", "[QA958]"),
               ("[QT954]", "[QA955]", "[QC955]", "[QT955]", "[QA956]", "[QC956]", "[QT956]", "[QC2118]"),
-              ("[QC953,2]", "[QC958]", "[QC963]", "[QT953]"),
+              ("[QC953,2]", "[QC963]", "[QC958]", "[QT953]"),
               ("[QT4722]", "[QT963]", "[QT4813]"), ("[QT985]", "[QT958]"))
     for group in groups:
         previous = None
