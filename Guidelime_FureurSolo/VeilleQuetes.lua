@@ -187,10 +187,12 @@ local livraisons = {
     [79093] = "Apporte le tome de Rumi à Garion. Chaque titre différent compte pour la bibliothèque.",
 }
 
+local quetesDeButin = {[95213] = true, [96391] = true, [96393] = true}
 local parcoursObligatoire = {}
 for etape, quetes in pairs({
     ["Vagash"] = {314},
-    ["la salle des Thanes"] = {96408, 96392, 96390, 96391, 96393, 96394, 96395, 96403, 98423},
+    ["la chasse aux espions de Farsen"] = {96408, 96392, 96390},
+    ["la salle des Thanes"] = {96394, 96395, 96403, 98423},
     ["le circuit du Loch Modan"] = {224, 237, 263, 267, 1339, 307, 436, 297, 298, 257, 258, 385, 86758, 2039, 2038, 250, 199, 301},
     ["les ruines de Lordaeron"] = {95250, 95195, 95189, 92415, 95161, 3765},
     ["les Mortemines"] = {65, 132, 135, 141, 142, 155, 166, 167, 168, 214, 2041, 2040, 92742, 92744, 92745, 92747, 92748, 92749, 92750, 92751, 92752, 92753, 92819},
@@ -205,6 +207,11 @@ local function messageQuete(id, chapitre, niveau, titre, action)
     local collecte = addon.collectesQuetes and addon.collectesQuetes[id]
     local prete = action == "REWARD" or (C_QuestLog and C_QuestLog.IsComplete and C_QuestLog.IsComplete(id))
     local parcours = parcoursObligatoire[id]
+    if quetesDeButin[id] then
+        local consigne = prete and "Objectifs remplis, rends-la au passage prévu." or collecte
+        return etat, nomQuete(id, titre) .. " — " .. avis .. " Quête facultative. " ..
+            (consigne or "") .. " " .. lieuRemise(id, chapitre)
+    end
     if parcours then
         avis = avis .. " Étape du parcours principal pour " .. parcours .. "."
         if prete then
@@ -318,7 +325,7 @@ local function quetesActives(forcer)
             apresRemise = nil
             for _, element in ipairs(etape.elements or {}) do
                 if element.available ~= false and element.questId then
-                    if element.t == "ACCEPT" and (etape.active or suiteImmediate) then
+                    if element.t == "ACCEPT" and (etape.active or (suiteImmediate and not quetesDeButin[element.questId])) then
                         signaler(element.questId, "ACCEPT")
                     elseif element.t == "COMPLETE" and etape.active and dansJournal(element.questId) then
                         signaler(element.questId, "COMPLETE")

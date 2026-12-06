@@ -58,6 +58,10 @@ local function actionKey(text)
     if text:find("[QA97923]", 1, true) and text:find("IT745>0", 1, true) then
         return "[IT745>0][QA97923]"
     end
+    -- The Dark Iron map and Durgen's head each have one opportunity per
+    -- quest action. They became optional in 1.6.1 without changing identity.
+    local dropAction = text:match("%[(Q[ACT]9639[13])%]")
+    if dropAction then return "[" .. dropAction .. "]" end
     local actions = {}
     for tag in text:gmatch("%[([^%]]+)%]") do
         if tag:match("^Q[ACT]%d") or tag:match("^CI%d") or tag:match("^SK ") or
@@ -339,14 +343,36 @@ local function repairSingle(guide, progress, notes)
     for _, step in ipairs(guide.steps or {}) do indexStep(index, step) end
     local nextTitle = guide.next and guide.next[1]
     if nextTitle then
-        local old = guide.name == abbey and elwynn or westfall
-        for _, data in pairs({progress = progress, notes = notes}) do
-            replaceLink(data[guide.name], old:sub(#group + 1), nextTitle)
+        local old = guide.name == abbey and elwynn or guide.name == oldLoch and westfall
+        if old then
+            for _, data in pairs({progress = progress, notes = notes}) do
+                replaceLink(data[guide.name], old:sub(#group + 1), nextTitle)
+            end
         end
         index[link(nextTitle)] = {line = guide.lines}
     end
     reconnect(progress, guide.name, index, rewarded)
     reconnect(notes, guide.name, index)
+end
+
+-- The old head objective included the boss tactics. Its saved checkbox
+-- belongs to the optional head objective. A confirmed turn-in independently
+-- proves the kill, even when GuideLime never saved a checkbox for the quest.
+local function restoreDurgenKill(guide, progress)
+    if not progress or not rewarded(96393) then return end
+    for _, step in ipairs(guide.steps) do
+        if step.text:match("^Continue avec le groupe%. Sur %*Magmatus%*") and
+                not step.text:find("[QC96393]", 1, true) then
+            local rows = progress[guide.name] or {}
+            if not rows[step.line] then
+                -- GuideLime clears completed when opening a chapter from its
+                -- menu. A saved skip is its persistent form of objective credit.
+                rows[step.line] = {stepText = step.text, skip = true, completed = true}
+                progress[guide.name] = rows
+            end
+            return
+        end
+    end
 end
 
 -- All guide files have registered by PLAYER_LOGIN. Quest flags are accessible
@@ -359,6 +385,10 @@ local function migrate()
     if pages.abbey then repairSingle(pages.abbey, progress, notes) end
     if not pages[#sections] then return end
     for i = 1, #sections do if not pages[i] then return end end
+    -- Align existing 1.6.0 saves before merging any older rows whose page
+    -- titles changed in 1.6.0. New keg and boss rows must start independently.
+    repairSingle(pages[3], progress, notes)
+    repairSingle(pages[6], progress, notes)
     if pages.loch then keepLochNotes(pages.loch, notes) end
     for _, old in ipairs({elwynn, westfall, duskwood, oldLoch}) do
         if (progress and progress[old]) or (notes and notes[old]) then
@@ -367,6 +397,7 @@ local function migrate()
         end
     end
     if pages.loch then repairSingle(pages.loch, progress, notes) end
+    restoreDurgenKill(pages[6], progress)
     if char and ranges[char.currentGuide] then char.currentGuide = resume(char.currentGuide) end
 end
 

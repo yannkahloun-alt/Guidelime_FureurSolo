@@ -65,6 +65,23 @@ end
 
 local callbacks = type(Guidelime[group]) == "table" and Guidelime[group] or {}
 Guidelime[group] = callbacks
+
+function callbacks.VerifierCarteSombrefer(context, _, event)
+    -- GuideLime ne réévalue les conditions de sac lors d'un BAG_UPDATE
+    -- que pour les chapitres marqués. Une carte ou un baril peut tomber au dernier combat.
+    if event == "OnLoad" then context.guide.itemUpdate = true end
+    -- Le prérequis doit avoir été rendu au feu de Farsen avant que sa suite
+    -- puisse s'afficher. La condition initiale IT274268<0 laisse la ligne masquée.
+    local api = (C_QuestLog and C_QuestLog.IsQuestFlaggedCompleted) or IsQuestFlaggedCompleted
+    local ok, rendue
+    if api then ok, rendue = pcall(api, 96391) end
+    if ok and (rendue == true or rendue == 1) then
+        context.step.itemReq = nil
+    else
+        context.step.itemReq = 274268
+    end
+end
+
 function callbacks.AfficherParcoursEnLigne(context)
     local name = context.guide.name
     if loggingOut or not GuidelimeDataChar or GuidelimeDataChar.currentGuide ~= name then return end

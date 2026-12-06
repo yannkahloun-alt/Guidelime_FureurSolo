@@ -342,6 +342,7 @@ addon.niveauxQuetes = {
     [95165] = 44,
     [95189] = 22,
     [95195] = 22,
+    [95213] = 10,
     [95250] = 21,
     [95260] = 42,
     [95288] = 43,
@@ -736,11 +737,12 @@ addon.collectesQuetes = {
     [94617] = "Si le coyote nommé est déjà visible, sa fourrure se rend chez Benjy. Le retour du cheval est indépendant.",
     [94925] = "Les peaux de lions et la chasse aux braconniers mènent à la masse à une main de Dunston.",
     [95195] = "Fouille les morts-vivants et garde dix insignes pour le général Marcus Jonathan.",
+    [95213] = "Ouvre le baril trouvé sur les troggs de la carrière et remets-le à Thesten.",
     [95250] = "Rapporte la tête du Baron au capitaine Truman avant de quitter les ruines.",
     [95288] = "Les huit marchandises tombent sur les pirates. La suite de Friz est indépendante de la masse de Dunston.",
     [96126] = "La clé de Gronok te permet de libérer Dunston. Isole le nommé avant d’entamer le combat.",
-    [96391] = "Fouille les espions sombrefer et ouvre la carte dans ton sac pour débloquer la mission de Durgen.",
-    [96393] = "Prends la tête de Durgen dans la salle des Thanes pour le roi Magni.",
+    [96391] = "Si la carte tombe pendant les dix espions, ouvre-la et rapporte-la à Farsen.",
+    [96393] = "Si tu as pris la mission de Farsen, fouille Durgen et porte sa tête à Magni.",
     [97329] = "La clé sur les trolls ouvre l’escorte, puis les contrats du maître des quais de Poudremèche. La boucle principale par Sleebo et Gadgetzan reste accessible sans la clé.",
 }
 

@@ -1,5 +1,5 @@
 {
-  "questIdsSha256": "444bc9e0e84fc2b0baca78216eba1efd790fbe4a9268e457cd7a32d57b6e9285",
+  "questIdsSha256": "22b424523da1f97cba60f0608d913a49fa556e1107fd4504f9930f7c35099100",
   "prerequisites": {
     "6": {"any": [18]},
     "7": {"any": [783]},

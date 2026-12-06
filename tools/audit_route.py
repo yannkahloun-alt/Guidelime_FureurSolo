@@ -11,6 +11,8 @@ from pathlib import Path
 
 QUEST = re.compile(r"\[Q([ACT])(\d+)\b")
 LINK = re.compile(r"\[LI\s*([^\]]+)\]")
+DUN_MOROGH_STARTER_ITEMS = {96391: 274268, 95213: 268548}
+DUN_MOROGH_LOOT_QUESTS = {*DUN_MOROGH_STARTER_ITEMS, 96393}
 HISTORICAL_GREEN_RANGES = (4, 4, 5, 5, 6, 6, 7, 7, 8, 9, 10, 11, 12)
 
 
@@ -203,8 +205,9 @@ def check_elwynn_waypoints(ordered):
          "[QA97918]", "[QC97918]", "[QT97918]"),
         ("[QT61]", "[S]", "[QT1665]", "[QA1666]", "[QT1666]"),
         ("[QT1097]", "[QA353]", "[QT6661]", "[P Ironforge]", "[QA314]", "[QC314]", "[QT314]",
-         "[QT96408]", "[QT96392]", "[QA96390]", "[QC96390]", "[QA96391]", "[QT96390]", "[QT96391]",
-         "[QA96393]", "[QA433]", "[QA432]", "[QC432]", "[QC433]", "[QT432]", "[QT433]", "[QA419]", "[QT417]",
+         "[QT96408]", "[QT96392]", "[QA96390]", "[QA433]", "[QA432]", "[QC96390]", "[QA96391]",
+         "[QC432]", "[QC433]", "[QA95213]", "[QT95213]",
+         "[QT432]", "[QT433]", "[QT96390]", "[QT96391]", "[QA96393]", "[QA419]", "[QT417]",
          "[QA224]", "[QA267]", "[QC224,1]", "[XP11]", "[QC224,2]", "[QT224]",
          "[QA237]", "[QT267]", "[P Thelsamar]", "[QA1339]", "[QT1339]", "[QT353]", "[QT307]",
          "[QA1338]", "[XP12]", "[H][C]", "[QT95065]", "[QT1338]", "[F Lakeshire]", "[QT1666]",
@@ -243,12 +246,43 @@ def check_elwynn_waypoints(ordered):
     return total
 
 
+def check_dun_morogh_drops(chapters, ordered):
+    # Thesten offers a powder collection after receiving the empty keg. The
+    # player requested that the route ends at the keg hand-in, on every path.
+    needed = {("A", 96391), ("T", 96391), ("A", 96393), ("C", 96393), ("T", 96393),
+              ("A", 95213), ("T", 95213)}
+    seen = set()
+    for file, _, _, _, chapter in chapters.values():
+        for number, line in enumerate(chapter, 1):
+            for action, raw_id in QUEST.findall(line):
+                quest = int(raw_id)
+                if quest == 95214:
+                    raise ValueError(f"{file}:{number}: the powder follow-up #95214 is outside the route")
+                if quest not in DUN_MOROGH_LOOT_QUESTS:
+                    continue
+                if "[O]" not in line and "[OC]" not in line:
+                    raise ValueError(f"{file}:{number}: #{quest} must remain optional")
+                if action == "A" and quest in DUN_MOROGH_STARTER_ITEMS:
+                    item = DUN_MOROGH_STARTER_ITEMS[quest]
+                    if f"[A IT{item}>0]" not in line or not re.search(rf"\[UI{item}(?:\s|\])", line):
+                        raise ValueError(f"#{quest} must start from item {item} in the player's bag")
+                seen.add((action, quest))
+    if needed - seen:
+        raise ValueError(f"Incomplete Dun Morogh quest options: {sorted(needed - seen)}")
+    # Killing Durgen and opening the vaults are part of the dungeon even when
+    # the character has never found the Dark Iron Map or taken the head quest.
+    halls = chapter_interval(ordered, "[QA96395]", "[QA98423]")
+    if not any("Durgen" in line and "[O]" not in line and "[OC]" not in line and
+               "[A " not in line and not QUEST.search(line) for _, _, line in halls):
+        raise ValueError("Include the Durgen fight on the required Halls of Thanes route")
+
+
 def check_required_dungeons(ordered):
     expected = {
-        "Salle des Thanes": (96393, 96394, 96403, 96395, 98423),
+        "Salle des Thanes": (96394, 96403, 96395, 98423),
         "Ruines de Lordaeron": (95250, 95189, 95195, 92415, 95161),
         "Mortemines": (166, 167, 168, 214, 2040, 92753, 92819),
-        "Dun Morogh et Loch Modan": (314, 96390, 96391, 267, 237, 263, 1339, 307, 436,
+        "Dun Morogh et Loch Modan": (314, 96390, 432, 433, 267, 237, 263, 1339, 307, 436,
                                      297, 298, 301, 257, 258, 385, 86758, 2039, 2038, 250, 199),
     }
     actions = [tag for _, _, _, _, lines in ordered.values() for line in lines
@@ -258,7 +292,7 @@ def check_required_dungeons(ordered):
         for quest in quests:
             if f"QA{quest}" not in actions or f"QT{quest}" not in actions:
                 raise ValueError(f"{name}: #{quest} must have a main-route pickup and return")
-    sequence = ("QT314", "QT96408", "QA96393", "QT98423", "QT237", "QT301",
+    sequence = ("QT314", "QT96408", "QC96390", "QC432", "QC433", "QT432", "QT433", "QT96390", "QT98423", "QT237", "QT301",
                 "QA166", "QA95250", "QT95250", "QC166", "QT166", "QT95161")
     offset = 0
     for action in sequence:
@@ -306,6 +340,7 @@ def main():
     print(f"{check_elwynn_waypoints(ordered)} authored waypoints checked from Sam's camp in Elwynn "
           "through the first Sentinel Hill deliveries.")
     check_required_dungeons(ordered)
+    check_dun_morogh_drops(chapters, ordered)
     # The old Loch supplement stays available by name exclusively for upgrades.
     legacy = chapters.pop("12-18 Renfort au Loch Modan", None)
     if not legacy or legacy[3] not in ordered or any(QUEST.search(line) for line in legacy[4]):
@@ -326,9 +361,17 @@ def main():
         path_count += 1
         seen_chapters.update(path)
         quest_ids.update(e[1] for e in events)
-        for mode, only_required in (("all pickups", False), ("required steps only", True)):
-            for issue in validate(events, only_required, requirements, pickup_windows, alternate_pickups):
-                issues[issue].add(mode)
+        for issue in validate(events, True, requirements, pickup_windows, alternate_pickups):
+            issues[issue].add("required steps only")
+        # The map can be missed, handed in alone, or followed by Durgen's
+        # optional head quest. Independently, the keg is missed or handed in.
+        for map_quests in ((), (96391,), (96391, 96393)):
+            for keg_quests in ((), (95213,)):
+                taken = {*map_quests, *keg_quests}
+                skipped = DUN_MOROGH_LOOT_QUESTS - taken
+                chosen = (event for event in events if event[1] not in skipped)
+                for issue in validate(chosen, False, requirements, pickup_windows, alternate_pickups):
+                    issues[issue].add(f"Dun Morogh loot quests taken: {sorted(taken)}")
     if set(chapters) != seen_chapters:
         raise ValueError("Unreachable chapters: " + ", ".join(sorted(set(chapters) - seen_chapters)))
     missing = quest_ids - levels.keys()
@@ -339,7 +382,7 @@ def main():
         raise ValueError(f"Level snapshot has IDs without route steps: {sorted(extra)}")
     forecasts = list(grey_estimates(chapters, levels))
     print(f"{len(chapters)} chapters, {path_count} paths, {len(quest_ids)} unique quest IDs. "
-          "Each path checked with all steps and with required steps only.")
+          f"Required route checked separately; {path_count * 6} paths with Dun Morogh loot choices checked.")
     print(f"{len(forecasts)} turn-in lines can reach the historical grey threshold "
           "within their chapter bands. The client determines the actual colour.")
     if args.show_forecasts:
