@@ -15,6 +15,7 @@ DUN_MOROGH_STARTER_ITEMS = {96391: 274268, 95213: 268548}
 DUN_MOROGH_LOOT_QUESTS = {*DUN_MOROGH_STARTER_ITEMS, 96393}
 HISTORICAL_GREEN_RANGES = (4, 4, 5, 5, 6, 6, 7, 7, 8, 9, 10, 11, 12)
 WIZBANG_WAYPOINT = "[G37.0,44.1,12 Darkshore]"
+BUZZBOX_411_WAYPOINT = "[G42.0,28.6,12 Darkshore]"
 
 
 def load_chapters(addon):
@@ -245,10 +246,14 @@ def check_elwynn_waypoints(ordered):
                 raise ValueError(f"{file}:{number}: a location marker cannot have an arrival radius")
             total += 1
         if optional and gotos:
-            # The arrival circuit visits Wizbang before Gwennyth. Skipping
-            # the optional pickup should pass the arrow straight to her.
-            if not (file == "Etape02f.lua" and gotos == 1 and WIZBANG_WAYPOINT in line
-                    and "[OC]" in line and "[O]" not in line and QUEST.findall(line) == [("A", "983")]):
+            # Wizbang is on the arrival circuit. The northern box gets the
+            # arrow only with all three eyes and its quest still in the log.
+            quests = QUEST.findall(line)
+            wizbang = quests == [("A", "983")] and WIZBANG_WAYPOINT in line
+            northern_box = (quests == [("T", "1001")] and BUZZBOX_411_WAYPOINT in line
+                           and "[A IT5412>2]" in line and ">>VerifierBigobox,rendu" in line)
+            if not (file == "Etape02f.lua" and gotos == 1 and "[OC]" in line and "[O]" not in line
+                    and (wizbang or northern_box)):
                 raise ValueError(f"{file}:{number}: unfinished optional step would take the arrow")
         # The unmapped tram interior uses Monty and the rats on the Ironforge platform.
         if any(int(q) == 6661 for _, q in QUEST.findall(line)) and gotos:
@@ -315,8 +320,9 @@ def check_first_darkshore_visit(chapters, ordered):
             raise ValueError(f"{file}: optional Auberdine delivery or beach stop misplaced near {tag}")
     if any("[QA982]" in row for row in lines):
         raise ValueError(f"{file}: the level 12–14 delivery ends at Gorbold")
-    if any("[QA1001]" in row for row in lines):
-        raise ValueError(f"{file}: the optional beach hunt ends at Buzzbox 827")
+    if any("[QA1002]" in row for row in lines):
+        raise ValueError(f"{file}: the optional beach hunt ends at Buzzbox 411")
+    check_buzzbox_411(file, lines)
     # Check the arrival against all visible steps, including the optional
     # stop at Wizbang. The Ameth'Aran quests share the trip for the tablets.
     groups = (("[QA963]", "[QA983]", "[QA3524]", "[P Auberdine]", "[QA98025]"),
@@ -366,6 +372,32 @@ def check_first_darkshore_visit(chapters, ordered):
         _, found, required_text = required_text.partition(tag)
         if not found:
             raise ValueError(f"Missing or misplaced required step on the first Darkshore route: {tag}")
+
+
+def check_buzzbox_411(file, lines):
+    actions = [action for row in lines for action, quest in QUEST.findall(row) if quest == "1001"]
+    if actions != ["A", "C", "T"]:
+        raise ValueError(f"{file}: Buzzbox 411 needs one pickup, one objective and one hand-in")
+    # Both dives can be passed. Only a player who rewarded 827 before the
+    # northern carcass sees the offer at the southern box.
+    windows = (
+        ("[QT983]", (("[O][A IT6948<0]", "[L36.6,46.3 Darkshore]", "[QA1001]",
+                      ">>VerifierPriseBigobox411"),), "[QT3524]"),
+        ("[QC4681]", (("[OC][A IT5412<3]", "[L32.3,43.2 Darkshore]", "[QC1001]",
+                       ">>VerifierBigobox,collecte"),), "[QT4681]"),
+        ("[QA4723]", (("[OC][A IT5412<3]", "[L39.7,29.8 Darkshore]", ">>VerifierBigobox,collecte"),
+                      ("[OC][A IT5412>2]", BUZZBOX_411_WAYPOINT, "[QT1001]",
+                       ">>VerifierBigobox,rendu")), "[QC4762]"),
+    )
+    for anchor, optional_rows, following in windows:
+        start = next((i for i, line in enumerate(lines) if anchor in line), None)
+        if start is None or start + len(optional_rows) + 1 >= len(lines):
+            raise ValueError(f"{file}: missing the optional Buzzbox 411 stop after {anchor}")
+        for offset, tags in enumerate(optional_rows, 1):
+            if not all(tag in lines[start + offset] for tag in tags):
+                raise ValueError(f"{file}: misplaced or unguarded Buzzbox 411 step near {anchor}")
+        if following not in lines[start + len(optional_rows) + 1]:
+            raise ValueError(f"{file}: return to {following} after the optional Buzzbox 411 stop")
 
 
 def check_dun_morogh_drops(chapters, ordered):
@@ -487,6 +519,11 @@ def main():
         quest_ids.update(e[1] for e in events)
         for issue in validate(events, True, requirements, pickup_windows, alternate_pickups):
             issues[issue].add("required steps only")
+        # The player can skip Wizbang, turn in only the legs, or use both boxes.
+        for skipped_boxes in ((983, 1001), (1001,), ()):
+            chosen = (event for event in events if event[1] not in skipped_boxes)
+            for issue in validate(chosen, False, requirements, pickup_windows, alternate_pickups):
+                issues[issue].add(f"Darkshore Buzzbox quests skipped: {list(skipped_boxes)}")
         # The map can be missed, handed in alone, or followed by Durgen's
         # optional head quest. Independently, the keg is missed or handed in.
         for map_quests in ((), (96391,), (96391, 96393)):
@@ -506,7 +543,8 @@ def main():
         raise ValueError(f"Level snapshot has IDs without route steps: {sorted(extra)}")
     forecasts = list(grey_estimates(chapters, levels))
     print(f"{len(chapters)} chapters, {path_count} paths, {len(quest_ids)} unique quest IDs. "
-          f"Required route checked separately; {path_count * 6} paths with Dun Morogh loot choices checked.")
+          f"Required route checked separately; {path_count * 6} Dun Morogh loot variants and "
+          f"{path_count * 3} Darkshore Buzzbox variants checked.")
     print(f"{len(forecasts)} turn-in lines can reach the historical grey threshold "
           "within their chapter bands. The client determines the actual colour.")
     if args.show_forecasts:

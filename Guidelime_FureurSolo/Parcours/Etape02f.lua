@@ -43,11 +43,15 @@ Reviens vers le pont de l’auberge. Rends la découverte du cristal à Glynda [
 Prends son tube à essai [G37.7,43.4,12 Darkshore]. Tu rapporteras l’eau au cristal pendant la sortie vers Ameth’Aran. [QA4812]
 Au puits de lune juste au sud de Glynda, utilise son tube vide au bord de l’eau [G37.8,44.0,10 Darkshore]. Garde le tube rempli. [UI14338 -][QC4812]
 [O][A IT5385>5]Avec les six pattes, actionne la *Bigobox 827* dans l’herbe au bord de la plage, juste au sud de Gwennyth [L36.6,46.3 Darkshore]. Si tu les as réunies plus tard, la console se trouve aussi sur ton dernier retour par la côte sud. [QT983]--OnLoad,OnStepUpdate>>VerifierBigobox,rendu
+[O][A IT6948<0]Sur cette même console, prends « Bigobox 411 » [L36.6,46.3 Darkshore]. Tu peux récupérer les trois yeux de batteur après avoir fouillé la tortue, puis sur la côte nord. [QA1001]--OnLoad,OnStepUpdate>>VerifierPriseBigobox411
 Près des hippogriffes, donne l’os de la plage à Gwennyth [G36.6,45.6,12 Darkshore]. [QT3524]
 Prends sa recherche des restes d’une tortue marine [G36.6,45.6,12 Darkshore]. [QA4681]
 Suis le grand ponton vers la mer, puis sa branche sud. Depuis le bout de cette branche, nage vers le sud-ouest et plonge sur le squelette de tortue [G31.8,46.3,12 Darkshore]. Fouille-le et remonte respirer. [QC4681]
-Reviens en surface vers le village et donne les restes à Gwennyth [G36.6,45.6,12 Darkshore]. Tu peux maintenant examiner les deux autres échouages du parcours. [QT4681]
+[OC][A IT5412<3]Une fois la tortue fouillée, chasse les *Batteurs de Sombrivage* sur le retour vers le grand ponton [L32.3,43.2 Darkshore]. Ramasse leurs yeux. Vise les niveaux 12 à 14 et laisse les Anciens. Tu auras une deuxième occasion sur la plage nord. [QC1001]--OnLoad,OnStepUpdate>>VerifierBigobox,collecte
+Au village, donne les restes à Gwennyth [G36.6,45.6,12 Darkshore]. Tu peux maintenant examiner les deux autres échouages du parcours. [QT4681]
 Prends la route du nord, puis rejoins la plage au nord-est d’Auberdine. Examine la grande carcasse sur le sable [G41.9,31.5,12 Darkshore] pour prendre son os et sa quête. [QA4723]
+[OC][A IT5412<3]Il te manque encore des yeux. Depuis la carcasse, les *Batteurs de Sombrivage* nagent au large vers [L39.7,29.8 Darkshore]. Si tu veux finir la Bigobox, prends les derniers yeux ici. Si la plage est déjà vidée, tu peux abandonner la quête avant de remonter la rivière.--OnLoad,OnStepUpdate>>VerifierBigobox,collecte
+[OC][A IT5412>2]Avec les trois yeux, longe la plage vers le nord. Dépose-les dans la *Bigobox 411*, la petite console au sol près de l’embouchure de la Bondissante [G42.0,28.6,12 Darkshore]. [QT1001]--OnLoad,OnStepUpdate>>VerifierBigobox,rendu
 Rejoins la route et suis-la au nord jusqu’au pont sur la Bondissante. Du pont, suis la rivière vers l’amont jusqu’à la première cascade. Utilise la fiole vide de Thundris dans le bassin au pied de la chute [G50.8,25.6,14 Darkshore]. [UI12350 -][QC4762]
 Sur le chemin du retour, chasse les ours des chardons *enragés* isolés dans les clairières au sud-ouest de la cascade [L46.8,34.4 Darkshore]. À Auberdine, donne l’échantillon de la Bondissante à Thundris [G37.4,40.1,12 Darkshore]. [QT4762]
 Rends l’os de la plage nord à Gwennyth près des hippogriffes [G36.6,45.6,12 Darkshore]. [QT4723]

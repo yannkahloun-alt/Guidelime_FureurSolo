@@ -66,16 +66,20 @@ end
 local callbacks = type(Guidelime[group]) == "table" and Guidelime[group] or {}
 Guidelime[group] = callbacks
 
+local function queteRendue(id)
+    local api = (C_QuestLog and C_QuestLog.IsQuestFlaggedCompleted) or IsQuestFlaggedCompleted
+    if not api then return false end
+    local ok, rendue = pcall(api, id)
+    return ok and (rendue == true or rendue == 1)
+end
+
 function callbacks.VerifierCarteSombrefer(context, _, event)
     -- GuideLime ne réévalue les conditions de sac lors d'un BAG_UPDATE
     -- que pour les chapitres marqués. Une carte ou un baril peut tomber au dernier combat.
     if event == "OnLoad" then context.guide.itemUpdate = true end
     -- Le prérequis doit avoir été rendu au feu de Farsen avant que sa suite
     -- puisse s'afficher. La condition initiale IT274268<0 laisse la ligne masquée.
-    local api = (C_QuestLog and C_QuestLog.IsQuestFlaggedCompleted) or IsQuestFlaggedCompleted
-    local ok, rendue
-    if api then ok, rendue = pcall(api, 96391) end
-    if ok and (rendue == true or rendue == 1) then
+    if queteRendue(96391) then
         context.step.itemReq = nil
     else
         context.step.itemReq = 274268
@@ -105,17 +109,30 @@ function callbacks.VerifierLivraisonAuberdine(context, args)
     end
 end
 
+function callbacks.VerifierPriseBigobox411(context)
+    -- La console propose la suite dès la remise des pattes. Une fois la
+    -- carcasse nord visitée, le parcours a déjà quitté la console de départ.
+    if queteRendue(983) and not queteAuJournal(4723) and not queteRendue(4723) then
+        context.step.itemReq = nil
+    else
+        context.step.itemReq = 6948
+    end
+end
+
 function callbacks.VerifierBigobox(context, args, event)
     if event == "OnLoad" then context.guide.itemUpdate = true end
-    -- GuideLime uses strict bounds on the six Crawler Legs. A maximum of
-    -- zero hides both the collection and the turn-in when the log is empty.
     local step = context.step
-    if not queteAuJournal(983) then
+    local yeux = step.itemReq == 5412
+    local quete = yeux and 1001 or 983
+    local quantite = yeux and 3 or 6
+    -- GuideLime compares counts with strict bounds. Zero hides the row
+    -- when the quest is absent, even if the character kept some items.
+    if not queteAuJournal(quete) then
         step.itemMin, step.itemMax = nil, 0
     elseif args[1] == "rendu" then
-        step.itemMin, step.itemMax = 5, nil
+        step.itemMin, step.itemMax = quantite - 1, nil
     else
-        step.itemMin, step.itemMax = nil, 6
+        step.itemMin, step.itemMax = nil, quantite
     end
 end
 
