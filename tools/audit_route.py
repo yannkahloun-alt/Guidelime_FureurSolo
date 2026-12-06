@@ -288,9 +288,24 @@ def check_first_darkshore_visit(chapters, ordered):
     if not any("[H][C]" in row and "Stormwind City]" in row and
                "[L30.5,40.9 Darkshore]" in row for row in after.splitlines()):
         raise ValueError(f"{file}: give both the Stormwind hearth and Auberdine's return pier")
+    # Business in Auberdine starts in Stormwind after level 12. A character
+    # who sails without it must be able to finish the whole local circuit.
+    for tag, marker, zone in (("[QA97894]", "[OC]", "Stormwind City"), ("[QT97894]", "[O]", "Darkshore")):
+        matching = [row for row in lines if tag in row]
+        if len(matching) != 1 or marker not in matching[0] or not re.search(
+                rf"\[L[\d.]+,[\d.]+ {zone}\]", matching[0]):
+            raise ValueError(f"{file}: keep {tag} optional and in {zone} on the way to Auberdine")
+    trip = "\n".join(lines)
+    for tag in ("[QT1338]", "[QA97894]", "[QA95065]", "[P Auberdine]", "[QA984]", "[QT97894]", "[QA954]"):
+        _, found, trip = trip.partition(tag)
+        if not found:
+            raise ValueError(f"{file}: offer Borgus after Furen and visit Gorbold on the way to Thundris")
+    if any("[QA982]" in row for row in lines):
+        raise ValueError(f"{file}: the level 12–14 delivery ends at Gorbold")
     local_rows = [row for row in lines if re.search(r"\[[GL][^\]]+ Darkshore\]", row)]
     pickups = {q for row in local_rows for action, q in QUEST.findall(row) if action == "A"}
     returns = {q for row in local_rows for action, q in QUEST.findall(row) if action == "T"}
+    returns.remove("97894")  # This hand-in belongs to the cross-zone delivery above.
     if pickups != returns:
         raise ValueError(f"{file}: first Darkshore visit has unmatched quests {sorted(pickups ^ returns)}")
     if any("[XP14]" in row for row in required):

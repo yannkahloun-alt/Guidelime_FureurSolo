@@ -11,6 +11,7 @@ Chez Catherine, achète aussi trois *Asticots* (Nightcrawlers) pour le même pê
 En Vieille ville, ouvre l’entraînement d’Ilsa Corbin au centre de commandement [G80.4,59.8,12 Stormwind City]. Si tu connais déjà les trois techniques du niveau 12, coche cette étape. [T]
 [OC]Chez Ilsa, apprends *Fulgurance*, *Cri de guerre rang 2* et *Coup de bouclier* (10 pièces d’argent chacun avant remise). Avec ton bouclier équipé, le dernier interrompt les sorts.
 Au quartier des Nains, apporte la commande de Foudrepique à Furen Barbe-longue [G64.6,37.2,12 Stormwind City]. Si tu as encore une initiation de Sam prête, Gelman et Fée sont tout près. [QT1338]
+[OC][A IT6948<0]Après Furen, prends « Business in Auberdine » chez Borgus Steelhand, à la forge du quartier des Nains [L59.4,34.3 Stormwind City]. Il veut des nouvelles de son frère. [QA97894]--OnLoad,OnStepUpdate>>VerifierLivraisonAuberdine,prise
 Au port de Hurlevent, prends la commande d’appâts de Gilbert Gray [G26.2,47.1,12 Stormwind City]. [QA95065]
 Remets-lui la verroterie et les trois appâts sur place [G26.2,47.1,12 Stormwind City]. [QT95065]
 Au port de Hurlevent, attends le bateau d’Auberdine au quai sud-ouest [G21.8,56.9,18 Stormwind City][C]. Monte à bord et reste dessus jusqu’au quai de Sombrivage. Garde ta pierre liée à Hurlevent pour le retour.
@@ -20,6 +21,7 @@ Lis l’avis de recherche près de l’auberge et prends celui de *Jai’vhanel*
 Près du puits de lune, la sentinelle Glynda Nal’Shea te demande d’examiner un cristal rouge [G37.7,43.4,12 Darkshore]. [QA4811]
 Dans la partie est d’Auberdine, prends le piège de Tharnariun pour capturer un ours malade [G38.8,43.4,12 Darkshore]. [QA2118]
 À quelques pas, Terenthis te demande de repérer le camp des furbolgs [G39.4,43.5,12 Darkshore]. [QA984]
+[O][A IT6948<0]En allant de Terenthis à Thundris, parle à Gorbold Steelhand pour rendre « Business in Auberdine » [L38.1,41.2 Darkshore]. Garde la visite des deux épaves pour plus tard. [QT97894]--OnLoad,OnStepUpdate>>VerifierLivraisonAuberdine,rendu
 Au nord du village, prends l’enquête sur Bashal’Aran chez Thundris [G37.4,40.1,12 Darkshore]. [QA954]
 Sors par la plage au sud d’Auberdine. Écarte le murloc le plus proche et fouille la grande créature échouée au bord de l’eau pour son os [G36.4,50.9,12 Darkshore]. [QC3524]
 De la grève, remonte vers les arbres à l’est. Approche le camp des furbolgs Noirbois jusqu’à ce que la reconnaissance des furbolgs se valide [G39.0,54.1,25 Darkshore]. [QC984]

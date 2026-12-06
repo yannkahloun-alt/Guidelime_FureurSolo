@@ -82,6 +82,26 @@ function callbacks.VerifierCarteSombrefer(context, _, event)
     end
 end
 
+-- GuideLime 6.026 has no player-level or quest-log condition on a row.
+-- IT6948<0 keeps each optional stop hidden until its condition is satisfied.
+function callbacks.VerifierLivraisonAuberdine(context, args)
+    local afficher
+    if args[1] == "prise" then
+        afficher = UnitLevel("player") >= 13
+    elseif C_QuestLog and C_QuestLog.IsOnQuest then
+        afficher = C_QuestLog.IsOnQuest(97894)
+    else
+        local indexForQuest = GetQuestLogIndexByID or (C_QuestLog and C_QuestLog.GetLogIndexForQuestID)
+        local index = indexForQuest and indexForQuest(97894)
+        afficher = index and index > 0
+    end
+    if afficher then
+        context.step.itemReq = nil
+    else
+        context.step.itemReq = 6948
+    end
+end
+
 function callbacks.AfficherParcoursEnLigne(context)
     local name = context.guide.name
     if loggingOut or not GuidelimeDataChar or GuidelimeDataChar.currentGuide ~= name then return end

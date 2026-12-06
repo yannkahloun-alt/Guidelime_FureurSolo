@@ -170,6 +170,7 @@ end
 
 -- Pour ces étapes, la couleur du journal ne mesure aucun combat à livrer.
 local livraisons = {
+    [97894] = "Dès le niveau 13, Borgus te confie cette livraison au quartier des Nains. Parle à Gorbold en passant chez Thundris à Auberdine.",
     [59] = "Apporte le jeton de Dughan à Sara Timberlain au camp de bûcherons du val d’Est.",
     [1097] = "Parle à Grimand Elmore au quartier des Nains, en allant chez Fée Dérailleur.",
     [1666] = "Rends visite au maréchal Haggard au manoir du val d’Est. Sara habite dans le même camp.",
