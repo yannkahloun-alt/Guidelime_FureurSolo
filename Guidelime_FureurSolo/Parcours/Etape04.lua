@@ -42,7 +42,7 @@ Au cimetière, tue *Rath’mael* avec ton groupe. Sors des zones de feu au sol. 
 Près du cadavre d’Edward Tissecœur, dans le cimetière de Rath’mael, clique sur le *papier froissé* au sol et accepte la quête de la lettre. Garde-la pour Hurlevent. [QA92415]
 Avant de quitter les Ruines, termine les *dix insignes* sur les morts-vivants encore présents. Le premier insigne compte dans les dix. [QC95195]
 Reprends le chemin dégagé jusqu’au portail d’entrée. Rends la tête au capitaine Truman à l’intérieur du donjon, avant d’utiliser ta pierre. [QT95250]
-Utilise ta pierre pour rentrer à la *colline des Sentinelles*, puis rejoins Thor au pied de la tour pour le vol vers Hurlevent. Si ta pierre recharge, retourne au quai d’Austrivage. Le bateau va à Auberdine, où tu changes pour Hurlevent. Si ton foyer est déjà Hurlevent, poursuis directement chez Marcus.
+Après la sortie des Ruines, utilise ta pierre de foyer pour rentrer directement à *Hurlevent* [H][C]. Si elle recharge, retourne au quai d'Austrivage : le bateau permet de passer par Auberdine puis rejoindre Hurlevent. Ne change pas ton foyer aux Sentinelles : rejoins ensuite Marcus à l'entrée de Hurlevent.
 Remets les dix insignes au général Marcus Jonathan [G69.3,83.1,18 Stormwind City], à cheval dans la vallée des Héros. [QT95195]
 Monte au donjon de Hurlevent. Donne l’écu à dame Dena Kennedy dans la galerie de la bibliothèque royale [G69.3,27.7,22 Stormwind City]. [QT95189]
 Sur la place de la Cathédrale, apporte la lettre à Rossignol, la directrice de l’orphelinat [G47.3,38.4,14 Stormwind City]. [QT92415]

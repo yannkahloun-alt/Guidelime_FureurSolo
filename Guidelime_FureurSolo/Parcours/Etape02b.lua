@@ -60,7 +60,7 @@ Avant de quitter la forge, ouvre l’entraînement de guerrier de Lyria [G41.1,6
 [OC]Chez Lyria, apprends *Rage sanguinaire* et *Pourfendre rang 2* (6 pièces d’argent chacun avant remise).
 Sur la route de Hurlevent, prends l’embranchement du val et entre dans la bibliothèque de l’abbaye de Comté-du-Nord. Remets les deux livres à frère Paxton [G49.6,40.4,12 Elwynn Forest], et compare la Lame courte ou l’Épée de la milice à ton arme avant de repartir. [QT91777]
 En entrant à Hurlevent, passe à l’apothicairerie du quartier commerçant. Remets la cargaison de William à son frère Morgan Pestle [G63.2,74.5,12 Stormwind City]. [QT61]
-Dans le quartier commerçant, entre à l’auberge de la Rose dorée. Lie ta pierre à *Hurlevent* chez Allison [G60.4,75.3,12 Stormwind City] pour le retour du Loch. Si c’est déjà ton foyer ou si tu l’as depuis transféré aux Sentinelles, coche cette étape. [S]
+Dans le quartier commerçant, entre à l’auberge de la Rose dorée. Lie ta pierre à *Hurlevent* chez Allison [G60.4,75.3,12 Stormwind City] pour les voyages à venir et conserve ce foyer pendant le circuit des Sentinelles. Si Hurlevent est déjà ton foyer, coche cette étape. [S]
 À Hurlevent, rejoins Harry Burlguard dans la taverne de la Vieille ville [G77.1,53.3,12 Stormwind City]. [QT1638]
 Prends la demande de Harry [G77.1,53.3,12 Stormwind City]. [QA1639]
 Parle à Bartleby dans la même taverne [G76.8,52.5,12 Stormwind City]. [QT1639]
