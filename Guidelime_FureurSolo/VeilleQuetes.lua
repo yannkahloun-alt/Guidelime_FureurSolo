@@ -168,12 +168,33 @@ local livraisons = {
     [79093] = "Apporte le tome de Rumi à Garion. Chaque titre différent compte pour la bibliothèque.",
 }
 
+local parcoursObligatoire = {}
+for etape, quetes in pairs({
+    ["Vagash"] = {314},
+    ["la salle des Thanes"] = {96408, 96392, 96390, 96391, 96393, 96394, 96395, 96403, 98423},
+    ["le circuit du Loch Modan"] = {224, 237, 263, 267, 1339, 307, 436, 297, 298, 257, 258, 385, 86758, 2039, 2038, 250, 199, 301},
+    ["les ruines de Lordaeron"] = {95250, 95195, 95189, 92415, 95161, 3765},
+    ["les Mortemines"] = {65, 132, 135, 141, 142, 155, 166, 167, 168, 214, 2041, 2040, 92742, 92744, 92745, 92747, 92748, 92749, 92750, 92751, 92752, 92753, 92819},
+}) do
+    for _, id in ipairs(quetes) do parcoursObligatoire[id] = etape end
+end
+
 local function messageQuete(id, chapitre, niveau, titre, action)
     local etat, avis = risque(id, niveau)
     local suite = addon.suitesQuetes and addon.suitesQuetes[id]
     local gain = addon.deblocagesQuetes and addon.deblocagesQuetes[id]
     local collecte = addon.collectesQuetes and addon.collectesQuetes[id]
     local prete = action == "REWARD" or (C_QuestLog and C_QuestLog.IsComplete and C_QuestLog.IsComplete(id))
+    local parcours = parcoursObligatoire[id]
+    if parcours then
+        avis = avis .. " Étape du parcours principal pour " .. parcours .. "."
+        if prete then
+            avis = avis .. " Objectifs remplis, rends-la au passage prévu."
+        elseif collecte then
+            avis = avis .. " " .. collecte
+        end
+        return etat, nomQuete(id, titre) .. " — " .. avis .. " " .. lieuRemise(id, chapitre)
+    end
     if livraisons[id] then
         avis = avis .. " " .. livraisons[id]
     elseif difficile(etat) then

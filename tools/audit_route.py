@@ -173,9 +173,11 @@ def check_elwynn_waypoints(addon):
         ("[QT95998]", "[QA97918]", "[SK Engineering 1 -]", "[QT97918]", "[QT1667]",
          "[QA97918]", "[QC97918]", "[QT97918]"),
         ("[QT61]", "[S]", "[QT1665]", "[QA1666]", "[QT1666]"),
-        ("[QT1097]", "[QA353]", "[QT6661]", "[P Ironforge]", "[QT433]", "[QT417]", "[QT353]",
-         "[P Thelsamar]", "[QA224]", "[QC224,1]", "[XP11]", "[QC224,2]", "[QT224]",
-         "[XP12]", "[H][C]", "[QT1338]", "[F Lakeshire]", "[QT1666]",
+        ("[QT1097]", "[QA353]", "[QT6661]", "[P Ironforge]", "[QA314]", "[QC314]", "[QT314]",
+         "[QT96408]", "[QT96392]", "[QA96390]", "[QT433]", "[QA96391]", "[QT96391]", "[QA96393]",
+         "[QT417]", "[QA224]", "[QA267]", "[QC224,1]", "[XP11]", "[QC224,2]", "[QT224]",
+         "[QA237]", "[QT267]", "[P Thelsamar]", "[QA1339]", "[QT1339]", "[QT353]", "[QT307]",
+         "[QA1338]", "[XP12]", "[H][C]", "[QT95065]", "[QT1338]", "[F Lakeshire]", "[QT1666]",
          "[QA1667]", "[QC1667]", "[QT1667]", "[QT59]", "[QA36]"),
     ):
         offset = 0
@@ -211,6 +213,35 @@ def check_elwynn_waypoints(addon):
     return total
 
 
+def check_required_dungeons(chapters):
+    expected = {
+        "Salle des Thanes": (96393, 96394, 96403, 96395, 98423),
+        "Ruines de Lordaeron": (95250, 95189, 95195, 92415, 95161),
+        "Mortemines": (166, 167, 168, 214, 2040, 92753, 92819),
+        "Dun Morogh et Loch Modan": (314, 96390, 96391, 267, 237, 263, 1339, 307, 436,
+                                     297, 298, 301, 257, 258, 385, 86758, 2039, 2038, 250, 199),
+    }
+    ordered = sorted((info for info in chapters.values() if info[0].startswith("Etape")),
+                     key=lambda info: info[0])
+    actions = [tag for _, _, _, _, lines in ordered for line in lines
+               if "[O]" not in line and "[OC]" not in line
+               for tag in re.findall(r"\[(Q[ACT]\d+)\b", line)]
+    for name, quests in expected.items():
+        for quest in quests:
+            if f"QA{quest}" not in actions or f"QT{quest}" not in actions:
+                raise ValueError(f"{name}: #{quest} must have a main-route pickup and return")
+    sequence = ("QT314", "QT96408", "QA96393", "QT98423", "QT237", "QT301",
+                "QA166", "QA95250", "QT95250", "QC166", "QT166", "QT95161")
+    offset = 0
+    for action in sequence:
+        if action not in actions[offset:]:
+            raise ValueError(f"Missing or out-of-order main-route action: {action}")
+        offset = actions.index(action, offset) + 1
+    for info in ordered[2:4]:
+        if "[GG OFF][GL OFF]" not in info[4] or any("[GG ON]" in line or "[GL ON]" in line for line in info[4]):
+            raise ValueError(f"{info[0]}: automatic coordinates can point outside an instance")
+
+
 def grey_estimates(chapters, levels):
     # Historical quest-specific green range from CMaNGOS, src/game/Tools/Formulas.h,
     # GetQuestGreenRange. Questie's QuestieLib.lua uses gap > range to estimate grey.
@@ -239,6 +270,12 @@ def main():
     args = parser.parse_args()
     print(f"{check_elwynn_waypoints(args.addon)} authored waypoints checked in the level 6-12 chapter.")
     chapters = load_chapters(args.addon)
+    check_required_dungeons(chapters)
+    # Players with the old Loch supplement selected must rejoin the main chapter.
+    legacy = chapters.pop("12-18 Renfort au Loch Modan", None)
+    if not legacy or legacy[3] != "12-18 Marche de l’Ouest et Carmines" or any(
+            QUEST.search(line) for line in legacy[4]):
+        raise ValueError("The legacy Loch chapter must return to the 12-18 main route")
     pickup_windows = {f"{file}:{number}" for file, _, _, _, lines in chapters.values()
                       for number, line in enumerate(lines, 1) if "[OC]" in line and "[QA" in line}
     alternate_pickups = alternate_item_pickups(chapters)

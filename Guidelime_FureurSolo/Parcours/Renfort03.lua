@@ -1,30 +1,8 @@
 local _, addon = ...
 addon.EnregistrerGuide([=[
 [N 12-18 Renfort au Loch Modan]
-[D Circuit de quêtes supplémentaire si ton niveau est en dessous du départ suivant.]
+[D Reprise du parcours pour une ancienne installation.]
 [GA Human,Warrior,Forever]
-[NX 18-23 Comté-du-Lac et Sombre-Comté]
-Renfort pour les niveaux 12–18. Ce détour commence à Loch Modan. Depuis Hurlevent, prends le tram pour Forgefer puis le griffon pour Thelsamar. Si le trajet est encore inconnu, traverse Dun Morogh par la porte Sud.
-Si tu as déjà rendu la première chasse au niveau 12, reprends chez Gravelgaw à la tour au sud de Thelsamar. Sinon, la première chasse y ouvre celle des cognecrânes et des prophètes, de niveau 15. Si la première est déjà grise, prends-la seulement pour faire la seconde sur ce même circuit. [QA224]
-Tue les troggs et éclaireurs Brisepierre aux abords de la vallée. [QC224]
-Rapporte à la tour. [QT224]
-Auprès de Gravelgaw, prends la chasse aux cognecrânes et aux prophètes. [QA237]
-Tue-les par petits groupes sur les flancs de la vallée et reviens à la tour. [QC237]
-Rends la chasse. [QT237]
-À Thelsamar, Kadrell te confie le message pour la station d’Algaz. [QA1339]
-À la station, parle au montagnard Stormpike. [QT1339]
-Prends la récupération des caisses. [QA307]
-À la mine de Ruisselant, ouvre les caisses de matériel des mineurs. [QC307][O]
-Ramène les caisses à Stormpike. [QT307]
-Dès le niveau 13, Jern t’envoie au chantier à l’est du lac. [QA436]
-Au chantier, parle à Magmar [L64.9,66.7 Loch Modan] pour remettre le message de Jern. [QT436]
-Le prospecteur Ironband a un rapport à livrer à Jern. Prends-le pour le retour à Thelsamar. [QA298]
-Au pavillon des Pérégrins, à l’est du lac, Daryl propose une chasse chronométrée aux vautours. [QA257]
-Tue six vautours près du pavillon et retourne vite le voir. [QC257]
-Rends à Daryl avant la fin du temps. [QT257]
-Prends le défi des cinq vieux sangliers. [QA258]
-Tue cinq vieux sangliers et reviens au pavillon dans le délai de douze minutes. [QC258]
-Rends à Daryl. Compare son épée courte à ton arme équipée. [QT258]
-Rends le rapport d’Ironband à Jern à Thelsamar. [QT298]
-Si le niveau 18 te manque, reviens sur les troggs ou les sangliers verts.
+[NX 12-18 Marche de l’Ouest et Carmines]
+Les deux circuits du Loch font maintenant partie des chapitres 6–12 et 12–18. Reprends le parcours avec le bouton du chapitre suivant. Tes quêtes déjà rendues y sont reconnues.
 ]=], "Fureur solo - Forever")
