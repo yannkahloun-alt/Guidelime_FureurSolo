@@ -16,6 +16,7 @@ DUN_MOROGH_LOOT_QUESTS = {*DUN_MOROGH_STARTER_ITEMS, 96393}
 HISTORICAL_GREEN_RANGES = (4, 4, 5, 5, 6, 6, 7, 7, 8, 9, 10, 11, 12)
 WIZBANG_WAYPOINT = "[G37.0,44.1,12 Darkshore]"
 BUZZBOX_411_WAYPOINT = "[G42.0,28.6,12 Darkshore]"
+BUZZBOX_323_WAYPOINT = "[G51.3,24.6,12 Darkshore]"
 
 
 def load_chapters(addon):
@@ -253,7 +254,8 @@ def check_elwynn_waypoints(ordered):
             northern_box = (quests == [("T", "1001")] and BUZZBOX_411_WAYPOINT in line
                            and "[A IT5412>2]" in line and ">>VerifierBigobox,rendu" in line)
             if not (file == "Etape02f.lua" and gotos == 1 and "[OC]" in line and "[O]" not in line
-                    and (wizbang or northern_box)):
+                    and (wizbang or northern_box or (quests == [("T", "1002")] and BUZZBOX_323_WAYPOINT in line
+                      and "[A IT5413>5]" in line and ">>VerifierBigobox323,rendu" in line))):
                 raise ValueError(f"{file}:{number}: unfinished optional step would take the arrow")
         # The unmapped tram interior uses Monty and the rats on the Ironforge platform.
         if any(int(q) == 6661 for _, q in QUEST.findall(line)) and gotos:
@@ -320,8 +322,15 @@ def check_first_darkshore_visit(chapters, ordered):
             raise ValueError(f"{file}: optional Auberdine delivery or beach stop misplaced near {tag}")
     if any("[QA982]" in row for row in lines):
         raise ValueError(f"{file}: the level 12–14 delivery ends at Gorbold")
-    if any("[QA1002]" in row for row in lines):
-        raise ValueError(f"{file}: the optional beach hunt ends at Buzzbox 411")
+    if any("[QA1003]" in row for row in lines):
+        raise ValueError(f"{file}: the optional beach hunt ends at Buzzbox 323")
+    chain = [(a, q) for row in lines for a, q in QUEST.findall(row) if q == "1002"]
+    if chain != [("A", "1002"), ("C", "1002"), ("T", "1002")]:
+        raise ValueError(f"{file}: Buzzbox 323 must be accepted, collected, and handed in")
+    ordered_tags = ("[QT1001]", "[QA1002]", "[QC1002]", "[QT1002]", "[QC4762]")
+    positions = [next((i for i, row in enumerate(lines) if tag in row), -1) for tag in ordered_tags]
+    if -1 in positions or positions != sorted(positions):
+        raise ValueError(f"{file}: Buzzbox 323 must precede the Cliffspring sample")
     check_buzzbox_411(file, lines)
     if not any("[QA97914]" in row for row in lines):
         raise ValueError(f"{file}: Expanding Horizons must be collected during the first visit")
@@ -529,7 +538,7 @@ def main():
         for issue in validate(events, True, requirements, pickup_windows, alternate_pickups):
             issues[issue].add("required steps only")
         # The player can skip Wizbang, turn in only the legs, or use both boxes.
-        for skipped_boxes in ((983, 1001), (1001,), ()):
+        for skipped_boxes in ((983, 1001, 1002), (1001, 1002), (1002,), ()):
             chosen = (event for event in events if event[1] not in skipped_boxes)
             for issue in validate(chosen, False, requirements, pickup_windows, alternate_pickups):
                 issues[issue].add(f"Darkshore Buzzbox quests skipped: {list(skipped_boxes)}")

@@ -190,7 +190,7 @@ local livraisons = {
     [79093] = "Apporte le tome de Rumi à Garion. Chaque titre différent compte pour la bibliothèque.",
 }
 
-local quetesDeButin = {[983] = true, [1001] = true, [95213] = true, [96391] = true, [96393] = true}
+local quetesDeButin = {[983] = true, [1001] = true, [1002] = true, [95213] = true, [96391] = true, [96393] = true}
 local parcoursObligatoire = {}
 for etape, quetes in pairs({
     ["Vagash"] = {314},

@@ -136,6 +136,26 @@ function callbacks.VerifierBigobox(context, args, event)
     end
 end
 
+function callbacks.VerifierPriseBigobox323(context)
+    if queteRendue(1001) and not queteRendue(1002) then
+        context.step.itemReq = nil
+    else
+        context.step.itemReq = 6948
+    end
+end
+
+function callbacks.VerifierBigobox323(context, args, event)
+    if event == "OnLoad" then context.guide.itemUpdate = true end
+    local step = context.step
+    if not queteAuJournal(1002) then
+        step.itemMin, step.itemMax = nil, 0
+    elseif args[1] == "rendu" then
+        step.itemMin, step.itemMax = 5, nil
+    else
+        step.itemMin, step.itemMax = nil, 6
+    end
+end
+
 function callbacks.AfficherParcoursEnLigne(context)
     local name = context.guide.name
     if loggingOut or not GuidelimeDataChar or GuidelimeDataChar.currentGuide ~= name then return end
