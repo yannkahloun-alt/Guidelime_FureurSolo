@@ -327,6 +327,7 @@ def check_first_darkshore_visit(chapters, ordered):
     # stop at Wizbang. The Ameth'Aran quests share the trip for the tablets.
     groups = (("[QA963]", "[QA983]", "[QA3524]", "[P Auberdine]", "[QA98025]"),
               ("[QA954]", "[QA958]"),
+              ("[QT954]", "[QA955]", "[QC955]", "[QT955]", "[QA956]", "[QC956]", "[QT956]", "[QC2118]"),
               ("[QC953,2]", "[QC958]", "[QC963]", "[QT953]"),
               ("[QT4722]", "[QT963]", "[QT4813]"), ("[QT985]", "[QT958]"))
     for group in groups:
@@ -341,6 +342,8 @@ def check_first_darkshore_visit(chapters, ordered):
             if previous is not None and i != previous + 1:
                 raise ValueError(f"{file}: keep these Darkshore steps together: {' '.join(group)}")
             previous = i
+    if any(quest == "957" for row in lines for _, quest in QUEST.findall(row)):
+        raise ValueError(f"{file}: the first Bashal'Aran visit ends with the satyr seal hand-in")
     before_hearth = after.split("[H][C]", 1)[0]
     if "[QT958]" not in before_hearth or "[QT963]" not in before_hearth:
         raise ValueError(f"{file}: turn in the relics and Anaya's pendant before returning to Stormwind")

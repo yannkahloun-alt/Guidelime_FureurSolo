@@ -450,6 +450,22 @@ local function restoreDurgenKill(guide, progress)
     end
 end
 
+-- Versions through 1.6.7 sent the player straight to the bear after meeting
+-- Asterion. Preserve their place if they already turned in the capture at
+-- Auberdine without taking either hunt. A captured bear can still vanish
+-- while the player finishes the hunts in the ruins.
+local function resumeAfterBashalAran(guide, char)
+    local size = char and char.guideSize and char.guideSize[guide.name]
+    local rows = char and char.progress and char.progress[guide.name]
+    if not rows or not size or size > 74 or logContains(955) or logContains(956) then return end
+    if not rewarded(2118) then return end
+    for _, step in ipairs(guide.steps or {}) do
+        if step.text:match("%[Q[ACT]95[56]%]") and not rows[step.line] then
+            rows[step.line] = {stepText = step.text, skip = true}
+        end
+    end
+end
+
 -- All guide files have registered by PLAYER_LOGIN. Quest flags are accessible
 -- then, and GuideLime has not yet loaded the character's selected guide.
 local function migrate()
@@ -469,6 +485,7 @@ local function migrate()
     -- change order or their directions change on an existing page.
     repairSingle(pages[4], progress, notes)
     repairSingle(pages[5], progress, notes)
+    resumeAfterBashalAran(pages[5], char)
     repairSingle(pages[7], progress, notes)
     moveRegionalPages(progress, notes)
     if pages.loch then keepLochNotes(pages.loch, notes) end
