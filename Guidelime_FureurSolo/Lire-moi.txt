@@ -11,6 +11,8 @@ Modification Carmines du chapitre 14-15 : à Comté-du-Lac, prendre A Free Lunch
 
 En quittant Comté-de-l’Or vers la marche de l’Ouest au niveau 14–15, prends « Westbrook Garrison Needs Help! » (#239) chez le maréchal Dughan sans détour. Rends-la dans la foulée à Deputy Rainer, à la garnison de Westbrook (24.2, 74.5 Elwynn), juste au bord de la route vers Westfall. N'ajoute aucun farm de gnolls.
 
+« The Killing Fields » (#9) : prends la chasse aux 20 moissonneurs chez le fermier Saldean dès le passage de la recette à Salma. Tue les machines isolées rencontrées sur les autres trajets. Au retour près de Saldean, termine puis rends la quête si les ennemis sont à ton niveau et sûrs à attirer ; sinon reporte sans farming dangereux.
+
 Au premier passage en Westfall, prends « The Forgotten Heirloom » (#64) chez Farmer Furlbrow, près de Verna (59.9,19.4). Pendant la remontée de Molsen vers Jansen, ouvre l’armoire de la ferme aux citrouilles (49.3,19.3) pour récupérer sa montre, puis rends-la au même fermier après le puits de Jansen. Évite les combats contre plusieurs Défias dans la maison.
 
 Au premier passage en Westfall, « Poor Old Blanchy » se collecte opportunément : ne cherche pas huit poignées d’avoine immédiatement. Au retour près de Verna après le puits de Jansen, rends la quête si les huit poignées sont prêtes ; sinon continue le parcours sans détour imposé.
@@ -43,7 +45,7 @@ Trier les sacs
 Sur ton guerrier humain, survole un objet suivi dans tes sacs. Son infobulle indique son usage ou le nombre d’exemplaires jetables. Après une remise suivie, la discussion nomme les objets concernés encore dans tes sacs et précise la quantité disponible. Pour revoir la liste complète, ouvre « Aide » puis « Trier les sacs ». Les quantités portent sur l’ensemble des sacs portés. Pour un lot de pages, la quantité conseillée peut correspondre à une fraction de la pile. L’indication « vendre ou envoyer » tient compte de l’utilité des doubles pour un autre personnage.
 Les règles se basent sur les quêtes rendues par ce personnage. Une quête abandonnée reste un motif de conservation. Seuls les objets documentés portent une annotation. Le tri, l’envoi et la vente sont manuels.
 
-Version 1.6.25 • WoW Forever 1.60.1 • 6 décembre 2026.
+Version 1.6.26 • WoW Forever 1.60.1 • 6 décembre 2026.
 Les formats et les identifiants ont été vérifiés hors jeu. Le temps de parcours et les gains d’XP dépendent de ton personnage.
 
 Références
