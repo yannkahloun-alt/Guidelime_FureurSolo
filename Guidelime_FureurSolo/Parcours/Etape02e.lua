@@ -6,7 +6,7 @@ addon.EnregistrerGuide([=[
 [NX 15-16 Salle des Thanes]
 [GG OFF][GL OFF]
 En rentrant de Sombrivage, rends « Expanding Horizons » à Baros Alexston [G57.7,47.9,12 Stormwind City]. [QT97914]
-Prends « Making Do » chez Baros [G57.7,47.9,12 Stormwind City]. Garde sa réponse jusqu’au passage obligatoire à Auberdine pour les Ruines de Lordaeron au niveau 20. [QA97926]
+Prends « Making Do » chez Baros [G57.7,47.9,12 Stormwind City]. Garde sa réponse pour le circuit de retour à Sombrivage au niveau 20, indépendamment du donjon des Ruines de Lordaeron. [QA97926]
 Chez Baros Alexston, prends aussi « Humble Beginnings ». Nous récupérerons sa boussole plus tard, pendant la deuxième mission de milice dans les fermes Défias à l’ouest des Sentinelles [G57.7,47.9,12 Stormwind City]. [QA399]
 Rejoins Dungar, le maître des griffons de Hurlevent [G71.0,72.5,12 Stormwind City][C]. Si tu découvres son relais, reparle-lui pour ouvrir la carte des vols.
 Prends le vol pour Comté-du-Lac chez Dungar [L71.0,72.5 Stormwind City][F Lakeshire][C]. Si le vol est inaccessible, suis la route de Comté-de-l’Or vers le camp de bûcherons du val d’Est.
@@ -91,4 +91,7 @@ Rends la milice à Gryan [G56.3,47.5,15 Westfall]. [QT13]
 [O]Si tu as réuni 8 pattes, rends « Patrolling Westfall » au capitaine Danuvin, juste à côté de Gryan [G56.4,47.6,12 Westfall]. Sinon, conserve la quête pour une autre occasion [QT102]
 [O]Si tu as déjà les 15 bandanas, rends « Red Leather Bandanas » à l'éclaireur Galiaan en redescendant près de l'auberge [G54.0,52.9,12 Westfall]. Sinon, continue sans farming [QT153]
 Si tu es encore niveau 14 ou moins, termine ton niveau sur les Défias verts ou jaunes des fermes à l’ouest des Sentinelles. Au niveau 15, tu pourras aussi prendre la mission de Gnoarn à Forgefer. [XP15]
+[O]OPTION DONJON, dès le niveau 15 : si tu as un groupe de cinq, tu peux faire les *Ruines de Lordaeron* dès maintenant. Ce chapitre est facultatif et indépendant du retour à Sombrivage prévu au niveau 20. [LI 15-20 Ruines de Lordaeron facultatif]
+[O]Si tu as déjà terminé la Salle des Thanes (même avant la chaîne *Dungar Longdrink*), ne refais pas ce donjon. Termine les courriers lors des trajets déjà prévus, puis reprends le parcours par le Loch Modan. [LI 16-18 Loch Modan et le barrage]
+Sinon, poursuis normalement avec le chapitre suivant : *Salle des Thanes*.
 ]=], "Fureur solo - Forever")

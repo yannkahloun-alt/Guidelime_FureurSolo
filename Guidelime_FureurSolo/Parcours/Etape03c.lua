@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 18-20 La Confrérie défias et les Carmines]
 [D Troisième milice, messager et escorte défias. Prépare les quêtes des Mortemines, puis termine les patrouilles des Carmines.]
 [GA Human,Warrior,Forever]
-[NX 20-21 Ruines de Lordaeron]
+[NX 20-21 Retour à Sombrivage et échouages]
 [GG OFF][GL OFF]
 Depuis Forgefer, rejoins Gryth et prends le griffon pour la colline des Sentinelles [L55.5,47.7 Ironforge][F Sentinel Hill][C]. Si le vol n'est pas proposé, passe par Hurlevent puis prends le vol chez Dungar. Ta pierre de foyer reste liée à Hurlevent. Rejoins Gryan dans la tour [G56.8,47.3,18 Westfall].
 De retour des Thanes et du Loch, prends la troisième mission de la milice chez Gryan. Elle t’envoie dans les camps en plein air des collines de la Dague [G56.3,47.5,15 Westfall]. [QA14]
@@ -75,4 +75,5 @@ Après le retour chez Verner, Marris propose la récupération des provisions et
 Reste sur les bords du camp orc au sud-est du lac. Repère les piles de vivres et les râteliers, puis écarte les gardes un à un.
 Fouille sacs de grain, viandes et râteliers tant que les orcs sont morts. L’incinérateur dans la grotte est une autre quête. [G68.2,79.0,60 Redridge Mountains][QC98387]
 Rends le butin à Marris. [G28.4,49.0,15 Redridge Mountains][QT98387]
+[O]Si tu n'as pas encore fait les *Ruines de Lordaeron* et que tu trouves un groupe, ce donjon niveau 15–20 reste disponible en option. Ne refais pas le donjon si tu l'as déjà terminé. [LI 15-20 Ruines de Lordaeron facultatif]
 ]=], "Fureur solo - Forever")

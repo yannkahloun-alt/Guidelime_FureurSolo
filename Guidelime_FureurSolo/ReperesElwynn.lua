@@ -18,7 +18,7 @@ local sections = {
     "15-16 Salle des Thanes",
     "16-18 Loch Modan et le barrage",
     "18-20 La Confrérie défias et les Carmines",
-    "20-21 Ruines de Lordaeron",
+    "20-21 Retour à Sombrivage et échouages",
     "20-22 Les Mortemines",
     "21-23 Sombre-Comté",
 }

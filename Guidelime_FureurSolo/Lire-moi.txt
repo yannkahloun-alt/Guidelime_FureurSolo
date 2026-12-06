@@ -23,6 +23,10 @@ Au premier passage en Westfall, prends « The Forgotten Heirloom » (#64) chez F
 
 Au premier passage en Westfall, « Poor Old Blanchy » se collecte opportunément : ne cherche pas huit poignées d’avoine immédiatement. Au retour près de Verna après le puits de Jansen, rends la quête si les huit poignées sont prêtes ; sinon continue le parcours sans détour imposé.
 
+Mise à jour 1.6.29 — Progression et donjons
+Si tu as fait HoT avant « Dungar Longdrink », termine tranquillement la chaîne des courriers Osric → Dungar → Lewis ; ne refais pas HoT. Passe ensuite au chapitre 16–18 « Loch Modan et le barrage ».
+Après le premier Westfall (14–15), le guide propose maintenant un lien facultatif vers « 15–20 Ruines de Lordaeron facultatif », dès le niveau 15 avec un groupe de cinq. La boucle des sept échouages de Sombrivage, le rendu de « Making Do » et Ambidextrie restent dans un chapitre distinct « 20–21 Retour à Sombrivage et échouages ». Après le second Westfall/Carmines (18–20), le parcours normal mène directement à ce chapitre Sombrivage ; les Ruines ne sont plus un donjon imposé. La quête secondaire du donjon peut se jouer avant ou après HoT, et les liens de retour vers la route normale sont présents.
+
 Le parcours
 En Elwynn et pendant le premier circuit nain, la flèche suit l’étape principale. Les emplacements des détours facultatifs apparaissent sur la carte. À Fondugouffre et à Jaspe, suis la flèche jusqu’à l’entrée, puis le repère intérieur jusqu’à la galerie de reconnaissance. Si la flèche TomTom est activée dans GuideLime, elle utilise les mêmes destinations.
 Les 23 chapitres se suivent par le bouton du guide suivant. Les étapes de quêtes utilisent leurs identifiants et la base de Questie. La case d’une consigne de trajet ou de préparation peut nécessiter un clic. Un chapitre démarré en cours de progression peut citer une suite commencée dans le précédent. Si une étape signale un prérequis manquant, survole sa ligne dans GuideLime pour lire le nom de la quête précédente. Les infobulles doivent être activées dans GuideLime.
@@ -51,7 +55,7 @@ Trier les sacs
 Sur ton guerrier humain, survole un objet suivi dans tes sacs. Son infobulle indique son usage ou le nombre d’exemplaires jetables. Après une remise suivie, la discussion nomme les objets concernés encore dans tes sacs et précise la quantité disponible. Pour revoir la liste complète, ouvre « Aide » puis « Trier les sacs ». Les quantités portent sur l’ensemble des sacs portés. Pour un lot de pages, la quantité conseillée peut correspondre à une fraction de la pile. L’indication « vendre ou envoyer » tient compte de l’utilité des doubles pour un autre personnage.
 Les règles se basent sur les quêtes rendues par ce personnage. Une quête abandonnée reste un motif de conservation. Seuls les objets documentés portent une annotation. Le tri, l’envoi et la vente sont manuels.
 
-Version 1.6.28 • WoW Forever 1.60.1 • 6 décembre 2026.
+Version 1.6.29 • WoW Forever 1.60.1 • 6 décembre 2026.
 Les formats et les identifiants ont été vérifiés hors jeu. Le temps de parcours et les gains d’XP dépendent de ton personnage.
 
 Références
