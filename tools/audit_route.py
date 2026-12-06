@@ -510,6 +510,13 @@ def main():
     check_tram_transition(ordered)
     check_first_darkshore_visit(chapters, ordered)
     check_required_dungeons(ordered)
+    level20 = next((lines for _, _, _, _, lines in ordered.values() if any("[QT3765]" in row for row in lines)), None)
+    if not level20: raise ValueError("Missing Auberdine level-20 transit")
+    for quest in (4725,4727,4728,4730,4731,4732,4733):
+        if not any(f"[QA{quest}]" in row for row in level20) or not any(f"[QT{quest}]" in row for row in level20):
+            raise ValueError(f"Missing beached quest #{quest}")
+    if not any("[QC1002]" in row for row in level20) or not any("[QT1002]" in row for row in level20):
+        raise ValueError("Missing delayed Buzzbox 323 completion")
     courier = chapter_interval(ordered, "[QA97914]", "[QT97926]")
     actions = [f"Q{a}{q}" for _, _, row in courier for a, q in QUEST.findall(row) if q in ("97914", "97926")]
     if actions != ["QA97914", "QT97914", "QA97926", "QT97926"]:
