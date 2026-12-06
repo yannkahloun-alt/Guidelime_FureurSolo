@@ -13,7 +13,7 @@ Les niveaux sont des repères. Si tu es en avance, termine les suites qui ouvren
 Au niveau 20, apprends Ambidextrie. Le bouton « Aide » près de GuideLime ouvre les carnets Forge et Ingénierie à côté de ton chapitre. Ferme le carnet pour reprendre à la même étape. Sur le forgeron, tape /carnetfury forge pour lire les composants de chaque envoi.
 
 Choisir les armes à faire forger
-Sur ton guerrier, clique sur « Armes » près de la fenêtre GuideLime ou tape /armesfury. Compare les armes à une main proposées avec ton équipement. Avant le niveau 20, prépare ta main principale. Une fois Ambidextrie apprise, vérifie aussi la main gauche avant de commander une arme à ton forgeron. Avant d’accepter la collecte des peaux de lions, lis dans la discussion ce que la masse de Dunston apporterait à tes mains actuelles. À la remise du Couperet de Kurty, de la Découpeuse du Crépuscule ou de l’Écrase-Ogre de Dunston, la comparaison s’affiche aussi. Survole les armes pour vérifier leurs bonus et enchantements.
+Sur ton guerrier, clique sur « Armes » près de la fenêtre GuideLime ou tape /armesfury. Compare les armes à une main proposées avec ton équipement. Avant le niveau 20, prépare ta main principale. Une fois Ambidextrie apprise, vérifie aussi la main gauche avant de commander une arme à ton forgeron. Avant d’accepter la collecte des peaux de lions, lis dans la discussion ce que la masse de Dunston apporterait à tes mains actuelles. À la remise du Couperet de Kurty, de la Découpeuse du Crépuscule ou de l’Écrase-Ogre de Dunston, la comparaison s’affiche aussi. Le gain indiqué porte sur le DPS de base de l’arme. Survole les armes pour comparer aussi leurs bonus.
 
 Choisir les quêtes vertes et les remises utiles
 Commence par les quêtes vertes à compteur fixe, les courriers et les objets posés à un emplacement connu. Fais une jaune si tu peux isoler ses cibles et que le trajet ou la récompense vaut le détour. Pour un combat orange ou rouge, la veille te propose de le différer. Une livraison prête peut être rendue tout de suite. La couleur de la quête et celle des ennemis sont indiquées séparément par le jeu. Dans une grotte ou pour une escorte, regarde aussi les groupes sur le chemin.
@@ -31,7 +31,7 @@ Trier les sacs
 Sur ton guerrier humain, survole un objet suivi dans tes sacs. Son infobulle indique son usage ou le nombre d’exemplaires jetables. Après une remise suivie, la discussion nomme les objets concernés encore dans tes sacs et précise la quantité disponible. Pour revoir la liste complète, ouvre « Aide » puis « Trier les sacs ». Les quantités portent sur l’ensemble des sacs portés. Pour un lot de pages, la quantité conseillée peut correspondre à une fraction de la pile. L’indication « vendre ou envoyer » tient compte de l’utilité des doubles pour un autre personnage.
 Les règles se basent sur les quêtes rendues par ce personnage. Une quête abandonnée reste un motif de conservation. Seuls les objets documentés portent une annotation. Le tri, l’envoi et la vente sont manuels.
 
-Version 1.3.0 • WoW Forever 1.60.1 • 6 décembre 2026.
+Version 1.3.1 • WoW Forever 1.60.1 • 6 décembre 2026.
 Les formats et les identifiants ont été vérifiés hors jeu. Le temps de parcours et les gains d’XP dépendent de ton personnage.
 
 Références

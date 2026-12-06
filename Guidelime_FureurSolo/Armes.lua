@@ -33,7 +33,6 @@ local getCount = C_Item and C_Item.GetItemCount or GetItemCount
 local getDone = C_QuestLog and C_QuestLog.IsQuestFlaggedCompleted or IsQuestFlaggedCompleted
 local frame, scanner, pendingChoice, selected, refreshPending
 local relevant, requested = {}, {}
-local enchantNames = {[803]="Arme flamboyante",[1900]="Croisé"}
 local function accessible(value)
     return not issecretvalue or not issecretvalue(value)
 end
@@ -78,8 +77,6 @@ local function readLine(data, left, right)
         if speed then data.speed = tonumber(speed) end
         local dps = lower:match("([%d%.]+)%s+damage per second") or lower:match("([%d%.]+)%s+dégâts par seconde")
         if dps then data.dps = tonumber(dps) end
-        local enchant = text:match("^[Ee]nchanted:%s*(.+)") or text:match("^Enchantement%s*:%s*(.+)") or text:match("^Enchanté%s*:%s*(.+)")
-        if enchant then data.enchantName = enchant end
         if not data.low and (lower:find("damage",1,true) or lower:find("dégâts",1,true)) then
             local low, high = lower:match("(%d+)%s*%-%s*(%d+)")
             if low and high then data.low, data.high = tonumber(low), tonumber(high) end
@@ -113,6 +110,8 @@ end
 
 local function readItem(id, link)
     local ref = byID[id]
+    -- Le second champ est l’enchantement permanent. Conserver le suffixe et les bonus de la variante.
+    if link then link = link:gsub("(item:%d+):%d*", "%1:0", 1) end
     local name, cached, _, _, requirement, _, _, _, equip, _, _, class, subclass = getInfo(link or id)
     if not equip and C_Item and C_Item.GetItemInfoInstant then
         local _, _, _, location, _, kind, sub = C_Item.GetItemInfoInstant(id)
@@ -145,7 +144,6 @@ local function readItem(id, link)
             local dps = stats.ITEM_MOD_DAMAGE_PER_SECOND_SHORT
             if not data.dps and accessible(dps) and type(dps)=="number" and dps>0 then data.dps=dps end
         end
-        data.enchant = tonumber(data.link:match("item:%d+:(%d+)")) or 0
     end
     if not data.dps and data.low and data.high and data.speed and data.speed>0 then
         data.dps=(data.low+data.high)/(2*data.speed)
@@ -163,10 +161,7 @@ end
 local function equipped(slot)
     local id=GetInventoryItemID("player",slot)
     if not id then return {empty=true,name="Emplacement libre"} end
-    local link=GetInventoryItemLink("player",slot)
-    local item = readItem(id,link)
-    if not link then item.enchant=nil end
-    return item
+    return readItem(id,GetInventoryItemLink("player",slot))
 end
 
 local function canDual(level)
@@ -218,16 +213,11 @@ local function plan(w, item, main, off, level, dual, preview)
     local dg = main.equip~="INVTYPE_2HWEAPON" and delta(off,item,true,dual) or nil
     if not dm and not dg then return "Les dégâts des armes portées sont en cours de lecture. Survole-les pour ouvrir leurs infobulles." end
     local target, gain = main, dm
-    -- Si la nouvelle arme renforce les deux mains, garde le meilleur DPS à droite
-    -- et conserve l’ancienne arme (et son enchantement) à gauche.
+    -- Si les deux mains progressent, passe l'ancienne main droite à gauche.
     local movedGain = dual and dm and dm>0.05 and main.dps and delta(off,main,true,dual)
-    local moveMain = movedGain and movedGain>0.05 and (off.empty or off.enchant==0)
-    if not moveMain then
-        if dg and (not dm or dg>dm) then target,gain=off,dg end
-        if target.enchant and target.enchant>0 and dm and dg then
-            if target==main and dg>0.05 and (off.empty or off.enchant==0) then target,gain=off,dg
-            elseif target==off and dm>0.05 and main.enchant==0 then target,gain=main,dm end
-        end
+    local moveMain = movedGain and movedGain>0.05
+    if not moveMain and dg and (not dm or dg>dm) then
+        target,gain=off,dg
     end
     if gain<=0.05 then
         if not dm or (dual and main.equip~="INVTYPE_2HWEAPON" and allowedOffhand[item.equip] and not dg) then
@@ -253,19 +243,12 @@ local function plan(w, item, main, off, level, dual, preview)
         use="Un exemplaire peut améliorer ta "..hand.."."
     end
     if moveMain then
-        local note = main.enchant and main.enchant>0 and " Son enchantement est conservé." or ""
         local replacement = off.empty and "" or (" à la place de "..off.name)
-        return use.." En main droite, +"..decimal(gain).." DPS d’arme. Passe "..main.name.." en main gauche"..replacement.."."..note
+        return use.." En main droite, +"..decimal(gain).." DPS d’arme. Passe "..main.name.." en main gauche"..replacement.."."
     end
     if target.empty then return use.." Emplacement libre en "..hand.."." end
     if target.class and target.class~=2 then return use.." Le bouclier occupe actuellement cette main." end
-    local msg=use.." Comparaison en "..hand.." : +"..decimal(gain).." DPS d’arme."
-    if target.enchant and target.enchant>0 then
-        msg=msg.." Ton arme porte un enchantement permanent. Compare son effet avant de la remplacer."
-    elseif target.enchant==nil and target.class==2 then
-        msg=msg.." L’enchantement de l’arme équipée reste à vérifier."
-    end
-    return msg
+    return use.." Gain en "..hand.." de +"..decimal(gain).." DPS d’arme."
 end
 
 function addon.ConseilArmeQuete(questID, preview)
@@ -328,9 +311,6 @@ local function paintHand(box,item,dual)
         lines[#lines+1]=metrics(item)
         if item.class==2 then
             lines[#lines+1]=skillText(item.skill)
-            if (item.enchant or 0)>0 then
-                lines[#lines+1]="Enchantement : "..(item.enchantName or enchantNames[item.enchant] or ("n° "..item.enchant))
-            end
         end
     end
     if box.slot==17 and not dual then
@@ -416,7 +396,7 @@ local function createPanel()
     frame.source=makeLabel(frame,282,-232,362)
     frame.comparison=makeLabel(frame,282,-281,362,"GameFontNormal")
     frame.advice=makeLabel(frame,282,-331,362)
-    makeLabel(frame,18,-437,630,"GameFontDisableSmall"):SetText("Le DPS indiqué est celui de l’arme. Survole une arme pour lire ses effets, ses procs et son enchantement.")
+    makeLabel(frame,18,-437,630,"GameFontDisableSmall"):SetText("Le DPS indiqué est celui de l’arme. Survole une arme pour lire ses effets.")
     if UISpecialFrames then table.insert(UISpecialFrames,"FureurSoloArmes") end
     frame:SetScript("OnShow",repaint)
     frame:Hide()

@@ -4,8 +4,8 @@ addon.EnregistrerGuide([=[
 [D Guerrier Fureur ambidextre • extérieur et quêtes solo • objectifs suivis avec Questie.]
 [GA Human,Warrior,Forever]
 [NX 6-12 Elwynn et Hurlevent]
-*Préparation du reroll.* Avec dix points disponibles, je choisirais cinq en Bien reposé puis cinq en Talent pour avancer les paliers Fureur. Si tu enchaînes les longues sessions, la route fonctionne aussi avec tes avantages actuels. Ouvre Aide → Forge pour voir les composants de l’épée courte en cuivre du niveau 4. Ta une-main enchantée a la priorité si elle est déjà meilleure. [O]
-Avant le niveau 20, garde ta meilleure arme à une main et équipe un bouclier dès que tu en as un. Si tu as déjà une arme blanche enchantée pour ton reroll, prends-la dès que son niveau le permet.
+*Préparation du reroll.* Avec dix points disponibles, je choisirais cinq en Bien reposé puis cinq en Talent pour avancer les paliers Fureur. Si tu enchaînes les longues sessions, la route fonctionne aussi avec tes avantages actuels. Ouvre Aide → Forge pour voir les composants de l’épée courte en cuivre du niveau 4. [O]
+Avant le niveau 20, garde ta meilleure arme à une main et équipe un bouclier dès que tu en as un.
 À l’abbaye de Comté-du-Nord, parle à Willem. [QA783]
 Entre et remets le message au maréchal McBride. [QT783]
 Prends le nettoyage du camp kobold. [QA7]
