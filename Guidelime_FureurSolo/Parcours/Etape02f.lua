@@ -15,15 +15,17 @@ Au quartier des Nains, apporte la commande de Foudrepique à Furen Barbe-longue 
 Au port de Hurlevent, prends la commande d’appâts de Gilbert Gray [G26.2,47.1,12 Stormwind City]. [QA95065]
 Remets-lui la verroterie et les trois appâts sur place [G26.2,47.1,12 Stormwind City]. [QT95065]
 Au port de Hurlevent, attends le bateau d’Auberdine au quai sud-ouest [G21.8,56.9,18 Stormwind City][C]. Monte à bord et reste dessus jusqu’au quai de Sombrivage. Garde ta pierre liée à Hurlevent pour le retour.
-À Auberdine, remonte le long ponton et tourne à droite vers les hippogriffes. Parle à Caylais pour ouvrir le trajet [G36.3,45.6,12 Darkshore]. [P Auberdine]
+Sur le ponton d’Auberdine, prends « Un amour éternel » chez Cerellean Blanchegriffe [G35.7,43.7,12 Darkshore]. Il veut le pendentif d’Anaya Coursaurore. Continue vers l’auberge pour trouver Wizbang à l’étage. [QA963]
+[OC]À l’étage de l’auberge, prends « Bigobox 827 » chez Wizbang Cranktoggle [G37.0,44.1,12 Darkshore] si tu veux profiter des crabes de la plage. Il demande six pattes de clampant. [QA983]
 À côté des hippogriffes, Gwennyth Bly’Leggonde veut un os de la créature échouée au sud du village [G36.6,45.6,12 Darkshore]. [QA3524]
-[OC]À l’étage de l’auberge, prends « Bigobox 827 » chez Wizbang Cranktoggle [L37.0,44.1 Darkshore] si tu veux profiter des crabes de la plage. Il demande six pattes de clampant. [QA983]
+À quelques pas de Gwennyth, parle à Caylais, le maître des hippogriffes [G36.3,45.6,12 Darkshore], pour débloquer le vol d’Auberdine. [P Auberdine]
 Lis l’avis de recherche près de l’auberge et prends celui de *Jai’vhanel*, la chouette noire [G37.2,44.2,12 Darkshore]. Tu la chercheras au passage des tablettes d’Ameth’Aran. [QA98025]
 Près du puits de lune, la sentinelle Glynda Nal’Shea te demande d’examiner un cristal rouge [G37.7,43.4,12 Darkshore]. [QA4811]
 Dans la partie est d’Auberdine, prends le piège de Tharnariun pour capturer un ours malade [G38.8,43.4,12 Darkshore]. [QA2118]
 À quelques pas, Terenthis te demande de repérer le camp des furbolgs [G39.4,43.5,12 Darkshore]. [QA984]
 [O][A IT6948<0]En allant de Terenthis à Thundris, parle à Gorbold Steelhand pour rendre « Business in Auberdine » [L38.1,41.2 Darkshore]. Garde la visite des deux épaves pour plus tard. [QT97894]--OnLoad,OnStepUpdate>>VerifierLivraisonAuberdine,rendu
 Au nord du village, prends l’enquête sur Bashal’Aran chez Thundris [G37.4,40.1,12 Darkshore]. [QA954]
+Avant de quitter Thundris, prends aussi « Les outils des Bien-nés » [G37.4,40.1,12 Darkshore]. Ramasse les reliques sur les fantômes en allant d’une tablette à l’autre à Ameth’Aran. Si tu croises Anaya en chemin, tue-la et prends son pendentif. [QA958]
 [OC][A IT5385<6]En allant vers la créature échouée, tue les *clampants des marées pygmées* que tu croises sur la plage [L35.9,48.3 Darkshore]. Ramasse leurs pattes. Si tu en as moins de six à la carcasse, poursuis la reconnaissance des furbolgs. [QC983]--OnLoad,OnStepUpdate>>VerifierBigobox,collecte
 Sors par la plage au sud d’Auberdine. Écarte le murloc le plus proche et fouille la grande créature échouée au bord de l’eau pour son os [G36.4,50.9,12 Darkshore]. [QC3524]
 De la grève, remonte vers les arbres à l’est. Approche le camp des furbolgs Noirbois jusqu’à ce que la reconnaissance des furbolgs se valide [G39.0,54.1,25 Darkshore]. [QC984]
@@ -57,14 +59,18 @@ Au sud du camp, retrouve la sentinelle Tysha sur la route, à l’ouest des ruin
 Dans la partie nord-est des ruines, lis la première tablette qui raconte l’histoire d’Ameth’Aran [G43.3,58.7,10 Darkshore]. [QC953,1]
 À la lisière des ruines, cherche la grande chouette noire *Jai’vhanel* qui patrouille le long de la montagne [G44.2,58.3,55 Darkshore]. Écarte les petites chouettes, tue Jai’vhanel et prends sa plume. Si elle vient d’être tuée, lis la tablette du sud pendant que tu attends son retour. [QC98025]
 Dans la partie sud-est des ruines, lis la tablette de la chute d’Ameth’Aran [G42.7,63.1,10 Darkshore]. [QC953,2]
+Termine les *sept reliques de Bien-né* avant de quitter Ameth’Aran. Tue et fouille les esprits entre les deux tablettes [G42.2,61.2,45 Darkshore] et surveille le passage d’Anaya. [QC958]
+Cherche *Anaya Coursaurore* (Anaya Dawnrunner) parmi les ruines autour de [G41.8,60.7,65 Darkshore]. C’est un fantôme non élite de niveau 16. Attire-la à l’écart des autres esprits et récupère son *pendentif*. Si le combat est orange pour toi, groupe-toi sur place. [QC963]
 Retourne voir Tysha au bord de la route [G40.3,59.7,12 Darkshore] pour lui rapporter ce que tu as lu. [QT953]
 Descends vers la grève. Examine la tortue échouée sur le sable au sud d’Auberdine [G37.1,62.2,12 Darkshore] et prends les restes pour Gwennyth. [QA4722]
 Remonte par la bande boisée entre la plage et la route. Termine les vingt ours des chardons *enragés* [G38.7,58.9,60 Darkshore]. Les ours ordinaires ne comptent pas. [QC2138]
 De retour à Auberdine, rends les restes de la tortue du sud à Gwennyth [G36.6,45.6,12 Darkshore]. [QT4722]
+Près de la jetée, remets le pendentif d’Anaya à Cerellean Blanchegriffe [G35.7,43.7,12 Darkshore]. [QT963]
 Près du puits de lune, rapporte les fragments du cristal à Glynda [G37.7,43.4,12 Darkshore]. [QT4813]
 Donne aussi la plume de Jai’vhanel à Glynda pour obtenir ta cape [G37.7,43.4,12 Darkshore]. [QT98025]
 Rends la chasse aux vingt ours à Tharnariun [G38.8,43.4,12 Darkshore]. [QT2138]
 À côté de lui, rends les furbolgs à Terenthis [G39.4,43.5,12 Darkshore]. [QT985]
+Avant de prendre ta pierre, retrouve Thundris au nord du village [G37.4,40.1,12 Darkshore] et remets-lui les sept reliques. [QT958]
 [O]S’il te manque un peu d’XP pour le niveau 14, chasse les ours ou les félins verts et jaunes isolés dans les bois en bordure de la route sud [L38.7,58.9 Darkshore]. Si tu es encore loin du niveau, poursuis vers Haggard et Sara. [XP14]
 [OC][A IT5385<6]Tu as encore « Bigobox 827 » dans ton journal. Si tu veux la finir, les clampants sont sur la plage au sud [L35.9,48.3 Darkshore]. Sinon, tu peux abandonner cette quête dans ton journal avant de prendre ta pierre.--OnLoad,OnStepUpdate>>VerifierBigobox,depart
 Depuis Auberdine, prends ta pierre pour la Rose dorée à Hurlevent [G60.4,75.3,15 Stormwind City][H][C]. Si elle recharge ou si ton foyer est ailleurs, prends le bateau de Hurlevent au bout du grand ponton [L30.5,40.9 Darkshore]. À la descente du bateau, coche cette étape et rejoins le maître des griffons pour repartir vers Haggard.

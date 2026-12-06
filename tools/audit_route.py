@@ -14,6 +14,7 @@ LINK = re.compile(r"\[LI\s*([^\]]+)\]")
 DUN_MOROGH_STARTER_ITEMS = {96391: 274268, 95213: 268548}
 DUN_MOROGH_LOOT_QUESTS = {*DUN_MOROGH_STARTER_ITEMS, 96393}
 HISTORICAL_GREEN_RANGES = (4, 4, 5, 5, 6, 6, 7, 7, 8, 9, 10, 11, 12)
+WIZBANG_WAYPOINT = "[G37.0,44.1,12 Darkshore]"
 
 
 def load_chapters(addon):
@@ -244,7 +245,11 @@ def check_elwynn_waypoints(ordered):
                 raise ValueError(f"{file}:{number}: a location marker cannot have an arrival radius")
             total += 1
         if optional and gotos:
-            raise ValueError(f"{file}:{number}: unfinished optional step would take the arrow")
+            # The arrival circuit visits Wizbang before Gwennyth. Skipping
+            # the optional pickup should pass the arrow straight to her.
+            if not (file == "Etape02f.lua" and gotos == 1 and WIZBANG_WAYPOINT in line
+                    and "[OC]" in line and "[O]" not in line and QUEST.findall(line) == [("A", "983")]):
+                raise ValueError(f"{file}:{number}: unfinished optional step would take the arrow")
         # The unmapped tram interior uses Monty and the rats on the Ironforge platform.
         if any(int(q) == 6661 for _, q in QUEST.findall(line)) and gotos:
             raise ValueError(f"{file}:{number}: do not send the player outside the tram for Monty")
@@ -295,14 +300,15 @@ def check_first_darkshore_visit(chapters, ordered):
                       ("[QT983]", "[O]", "Darkshore"))
     for tag, marker, zone in optional_steps:
         matching = [row for row in lines if tag in row]
-        if len(matching) != 1 or marker not in matching[0] or not re.search(
-                rf"\[L[\d.]+,[\d.]+ {zone}\]", matching[0]):
+        location = (re.escape(WIZBANG_WAYPOINT) if tag == "[QA983]"
+                    else rf"\[L[\d.]+,[\d.]+ {zone}\]")
+        if len(matching) != 1 or marker not in matching[0] or not re.search(location, matching[0]):
             raise ValueError(f"{file}: keep {tag} optional and in {zone} on the way to Auberdine")
         if tag == "[QT983]" and "[A IT5385>5]" not in matching[0]:
             raise ValueError(f"{file}: show Buzzbox 827's hand-in only with six crawler legs")
     trip = "\n".join(lines)
-    for tag in ("[QT1338]", "[QA97894]", "[QA95065]", "[P Auberdine]", "[QA3524]", "[QA983]",
-                "[QA98025]", "[QA984]", "[QT97894]", "[QA954]", "[QC983]", "[QC3524]",
+    for tag in ("[QT1338]", "[QA97894]", "[QA95065]", "[QA963]", "[QA98025]",
+                "[QA984]", "[QT97894]", "[QA954]", "[QC983]", "[QC3524]",
                 "[QT983]", "[QT3524]"):
         _, found, trip = trip.partition(tag)
         if not found:
@@ -311,6 +317,27 @@ def check_first_darkshore_visit(chapters, ordered):
         raise ValueError(f"{file}: the level 12–14 delivery ends at Gorbold")
     if any("[QA1001]" in row for row in lines):
         raise ValueError(f"{file}: the optional beach hunt ends at Buzzbox 827")
+    # Check the arrival against all visible steps, including the optional
+    # stop at Wizbang. The Ameth'Aran quests share the trip for the tablets.
+    groups = (("[QA963]", "[QA983]", "[QA3524]", "[P Auberdine]", "[QA98025]"),
+              ("[QA954]", "[QA958]"),
+              ("[QC953,2]", "[QC958]", "[QC963]", "[QT953]"),
+              ("[QT4722]", "[QT963]", "[QT4813]"), ("[QT985]", "[QT958]"))
+    for group in groups:
+        previous = None
+        for tag in group:
+            places = [i for i, row in enumerate(lines) if tag in row]
+            if len(places) != 1:
+                raise ValueError(f"{file}: expected one {tag} on the first Darkshore visit")
+            i = places[0]
+            if tag != "[QA983]" and (lines[i] not in required or "[A " in lines[i]):
+                raise ValueError(f"{file}: {tag} belongs to the required first Darkshore visit")
+            if previous is not None and i != previous + 1:
+                raise ValueError(f"{file}: keep these Darkshore steps together: {' '.join(group)}")
+            previous = i
+    before_hearth = after.split("[H][C]", 1)[0]
+    if "[QT958]" not in before_hearth or "[QT963]" not in before_hearth:
+        raise ValueError(f"{file}: turn in the relics and Anaya's pendant before returning to Stormwind")
     local_rows = [row for row in lines if re.search(r"\[[GL][^\]]+ Darkshore\]", row)]
     pickups = {q for row in local_rows for action, q in QUEST.findall(row) if action == "A"}
     returns = {q for row in local_rows for action, q in QUEST.findall(row) if action == "T"}

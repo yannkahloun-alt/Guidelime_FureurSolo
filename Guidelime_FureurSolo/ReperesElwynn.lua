@@ -465,9 +465,10 @@ local function migrate()
     repairSingle(pages[1], progress, notes)
     repairSingle(pages[2], progress, notes)
     repairSingle(pages[3], progress, notes)
-    -- Native GuideLime compares page length and cannot detect the Loch
-    -- turn-ins changing order on a page with the same number of steps.
+    -- GuideLime compares page lengths. Reconnect saved rows when visits
+    -- change order or their directions change on an existing page.
     repairSingle(pages[4], progress, notes)
+    repairSingle(pages[5], progress, notes)
     repairSingle(pages[7], progress, notes)
     moveRegionalPages(progress, notes)
     if pages.loch then keepLochNotes(pages.loch, notes) end
