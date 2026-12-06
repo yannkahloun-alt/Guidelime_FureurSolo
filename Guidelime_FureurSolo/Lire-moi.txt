@@ -27,6 +27,9 @@ Mise à jour 1.6.29 — Progression et donjons
 Si tu as fait HoT avant « Dungar Longdrink », termine tranquillement la chaîne des courriers Osric → Dungar → Lewis ; ne refais pas HoT. Passe ensuite au chapitre 16–18 « Loch Modan et le barrage ».
 Après le premier Westfall (14–15), le guide propose maintenant un lien facultatif vers « 15–20 Ruines de Lordaeron facultatif », dès le niveau 15 avec un groupe de cinq. La boucle des sept échouages de Sombrivage, le rendu de « Making Do » et Ambidextrie restent dans un chapitre distinct « 20–21 Retour à Sombrivage et échouages ». Après le second Westfall/Carmines (18–20), le parcours normal mène directement à ce chapitre Sombrivage ; les Ruines ne sont plus un donjon imposé. La quête secondaire du donjon peut se jouer avant ou après HoT, et les liens de retour vers la route normale sont présents.
 
+Mise à jour 1.6.31 — Première milice entre les deux puits
+Pendant le circuit des fermes de Westfall : prélève l’eau du puits de Molsen, récupère la montre dans l’armoire de Furlbrow, puis termine les 15 trappeurs et 15 contrebandiers Défias de la première mission de milice dans les champs autour de Furlbrow. Ensuite seulement, pars au puits de Jansen. Garde les bandanas rouges pour Galiaan et évite les combats contre plusieurs adversaires.
+
 Mise à jour 1.6.30 — Préparation intégrale des Mortemines
 La Salle des Thanes (HoT) ne contient plus les quêtes de Gnoarn. « Find Bingles » (2039) et « Speak with Shoni » (2041, niveau 15 minimum) sont prises auprès de Gnoarn à Forgefer au départ du chapitre 16-18 « Loch Modan et le barrage », avant le vol pour Thelsamar. La lettre de Gnoarn est remise à Shoni lors du passage dans le quartier des Nains de Hurlevent dans le chapitre 18-20. La chaîne de Shoni est indépendante de HoT : un HoT déjà terminé ne bloque plus ces quêtes.
 Le chapitre 20-22 « Les Mortemines » vérifie les SIX quêtes à avoir dans le journal avant l'entrée : Underground Assault (2040, Shoni), Collecting Memories (168, Wilder), Oh Brother... (167, Wilder), The Defias Brotherhood (166, Gryan), Red Silk Bandanas (214, Riell), Destruction in Deadmines (92753, Alba). Les deux quêtes de Wilder sont à faire dans les galeries mortes avant le portail. Le guide ajoute l'étape de loot de la lettre de VanCleef : The Unsent Letter (373), septième quête, se rend à Baros. Les suites après la sortie (explosifs d'Alba, récompenses des Sentinelles, Shoni, Wilder, Baros) restent couvertes. La quête de classe du paladin est hors périmètre de ce guide Guerrier.
@@ -59,7 +62,7 @@ Trier les sacs
 Sur ton guerrier humain, survole un objet suivi dans tes sacs. Son infobulle indique son usage ou le nombre d’exemplaires jetables. Après une remise suivie, la discussion nomme les objets concernés encore dans tes sacs et précise la quantité disponible. Pour revoir la liste complète, ouvre « Aide » puis « Trier les sacs ». Les quantités portent sur l’ensemble des sacs portés. Pour un lot de pages, la quantité conseillée peut correspondre à une fraction de la pile. L’indication « vendre ou envoyer » tient compte de l’utilité des doubles pour un autre personnage.
 Les règles se basent sur les quêtes rendues par ce personnage. Une quête abandonnée reste un motif de conservation. Seuls les objets documentés portent une annotation. Le tri, l’envoi et la vente sont manuels.
 
-Version 1.6.30 • WoW Forever 1.60.1 • 6 décembre 2026.
+Version 1.6.31 • WoW Forever 1.60.1 • 6 décembre 2026.
 Les formats et les identifiants ont été vérifiés hors jeu. Le temps de parcours et les gains d’XP dépendent de ton personnage.
 
 Références
