@@ -3,9 +3,12 @@ Guerrier humain, Fureur ambidextre • GuideLime • Français
 
 Installation
 1. Active Questie et GuideLime pour WoW Forever. Le pack ajoute ses guides à GuideLime.
-2. Ferme le jeu. Extrais le dossier Guidelime_FureurSolo dans World of Warcraft\_forever_\Interface\AddOns\.
-3. Vérifie que Guidelime_FureurSolo.toc se trouve directement dans le dossier Guidelime_FureurSolo.
-4. Connecte ton guerrier. Tape /lime pour ouvrir GuideLime. Dans le sélecteur de guides, cherche « Fureur solo - Forever ». Choisis « 1-6 Comté-du-Nord » ou le chapitre de ta tranche si tu reprends un reroll.
+2. Ferme complètement le jeu. Supprime les anciens dossiers Guidelime_FureurSolo et GuideLime_TUGs_Forever dans World of Warcraft\_forever_\Interface\AddOns\. Extrais ensuite uniquement le dossier GuideLime_TUGs_Forever contenu dans cette archive à cet emplacement.
+3. Vérifie que GuideLime_TUGs_Forever.toc se trouve directement dans le dossier GuideLime_TUGs_Forever. Ne conserve pas l’ancien dossier Guidelime_FureurSolo : les deux packs publient les mêmes chapitres.
+4. Connecte ton guerrier. Tape /fureurversion : il doit répondre 1.6.17. Tape /lime pour ouvrir GuideLime. Dans le sélecteur de guides, cherche « Fureur solo - Forever ». Choisis « 1-6 Comté-du-Nord » ou le chapitre de ta tranche si tu reprends un reroll.
+
+Au retour à Comté-du-Lac au niveau 14 : dans le chapitre « 14-15 Haggard et la marche de l’Ouest », prends A Free Lunch, Messenger to Stormwind et Hilary's Necklace, termine le collier puis rends le déjeuner à Parker sur la route vers Haggard. Prends Visit the Herbalist chez Parker pour plus tard. Le courrier de Solomon est remis à Marcus Jonathan lors de la tournée à Hurlevent.
+Si les nouvelles lignes n’apparaissent pas en cours de progression, sélectionne à nouveau le chapitre « 14-15 Haggard et la marche de l’Ouest » dans /lime et vérifie que tu n’as pas l’ancien addon activé.
 
 Le parcours
 En Elwynn et pendant le premier circuit nain, la flèche suit l’étape principale. Les emplacements des détours facultatifs apparaissent sur la carte. À Fondugouffre et à Jaspe, suis la flèche jusqu’à l’entrée, puis le repère intérieur jusqu’à la galerie de reconnaissance. Si la flèche TomTom est activée dans GuideLime, elle utilise les mêmes destinations.
@@ -36,7 +39,7 @@ Trier les sacs
 Sur ton guerrier humain, survole un objet suivi dans tes sacs. Son infobulle indique son usage ou le nombre d’exemplaires jetables. Après une remise suivie, la discussion nomme les objets concernés encore dans tes sacs et précise la quantité disponible. Pour revoir la liste complète, ouvre « Aide » puis « Trier les sacs ». Les quantités portent sur l’ensemble des sacs portés. Pour un lot de pages, la quantité conseillée peut correspondre à une fraction de la pile. L’indication « vendre ou envoyer » tient compte de l’utilité des doubles pour un autre personnage.
 Les règles se basent sur les quêtes rendues par ce personnage. Une quête abandonnée reste un motif de conservation. Seuls les objets documentés portent une annotation. Le tri, l’envoi et la vente sont manuels.
 
-Version 1.6.15 • WoW Forever 1.60.1 • 6 décembre 2026.
+Version 1.6.17 • WoW Forever 1.60.1 • 6 décembre 2026.
 Les formats et les identifiants ont été vérifiés hors jeu. Le temps de parcours et les gains d’XP dépendent de ton personnage.
 
 Références
