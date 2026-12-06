@@ -34,6 +34,7 @@ Chez Verna [G59.9,19.4,12 Westfall], prends « Poor Old Blanchy ». Ramasse les 
 À côté de Verna, prends « The Forgotten Heirloom » chez Farmer Furlbrow. Il cherche sa montre dans l’armoire de son ancienne ferme, à l’ouest. Nous y passerons pendant les enquêtes d’Alba. [G59.9,19.4,12 Westfall][QA64]
 Entre dans la maison de la ferme Saldean. Donne la recette à Salma [G56.4,30.5,12 Westfall]. [QT36]
 À la même ferme, prends « The Killing Fields » auprès du fermier Saldean [G56.0,31.2,12 Westfall]. Il demande 20 moissonneurs mécaniques. Commence à tuer ceux que tu croises isolés pendant nos trajets dans les champs, sans t'arrêter pour tout terminer maintenant. [QA9]
+Dans la grange à l’ouest de la ferme Saldean, prends « Harvesting the Harvesters » auprès d’Ozwin Ironsprocket [G51.6,32.2,12 Westfall]. Récupère 14 *Golem Isosprings* et 5 *Harvester Gyrostabilizers* sur les moissonneurs tués pour « The Killing Fields » et pendant nos autres trajets. Le butin est aléatoire : ne t’arrête pas pour le farmer. [QA92909]
 Sur le chemin de la colline des Sentinelles, fais un détour vers la ferme Alexston, à l’ouest. Dans la maison brûlée sans toit, monte par la rampe côté est, ouvre le *coffre d’Alexston* et récupère la boussole. Évite les Défias en groupe [G36.2,54.5,12 Westfall]. [QC399]
 [OC]À la colline des Sentinelles, entre dans l’auberge [L52.7,53.8 Westfall]. Le tome de Rumi est sur la table entre les lits. [CI208860,1 -]
 À la colline des Sentinelles, parle à Heather dans l’auberge pour y fixer ta pierre [G52.9,53.7,15 Westfall][S][C].
@@ -76,6 +77,8 @@ Dans la mine de Jangolode, tue quatre terrassiers kobolds près de l’entrée [
 À la carrière de la côte de l’Or, complète les six mineurs gnolls [G29.3,46.1,35 Westfall]. [QC92745,2]
 Au retour près de la ferme Saldean, termine les 20 moissonneurs de « The Killing Fields » si les ennemis sont verts ou jaunes et faciles à isoler. Compte ceux déjà tués pendant nos trajets ; ne provoque pas de combat contre plusieurs machines. Conserve les flasques d’huile obtenues pour le phare. [O][G54.4,32.2,50 Westfall][QC9]
 Si tu as terminé les 20 moissonneurs, rends « The Killing Fields » au fermier Saldean, sur notre trajet [O][G56.0,31.2,15 Westfall][QT9]. Sinon, garde la quête et continue la progression.
+[O]Si tu as récupéré 14 *Golem Isosprings* et 5 *Harvester Gyrostabilizers* pendant les combats, valide « Harvesting the Harvesters » ; sinon, conserve la quête sans farming supplémentaire. [QC92909]
+[O]Seulement si les composants sont réunis, repasse dans la grange d’Ozwin Ironsprocket et rends « Harvesting the Harvesters » [G51.6,32.2,12 Westfall]. Sinon, poursuis notre circuit. [QT92909]
 Au sud-ouest de la colline, attaque les pillards et les saccageurs Défias depuis le bord des fermes. Coupe la ligne de vue pour attirer les lanceurs de sorts seuls. [G38.8,56.9,70 Westfall][QC13]
 Rends les deux exploitations à Alba. [G52.5,53.0,15 Westfall][QT92745]
 Chez Alba, prends la recherche de preuves à Ruisselune [G52.5,53.1,12 Westfall]. Tu les ramasseras en allant vers les Défias. [QA92747]
