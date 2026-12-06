@@ -7,6 +7,7 @@ addon.EnregistrerGuide([=[
 [GG OFF][GL OFF]
 En rentrant de Sombrivage, rends « Expanding Horizons » à Baros Alexston [G57.7,47.9,12 Stormwind City]. [QT97914]
 Prends « Making Do » chez Baros [G57.7,47.9,12 Stormwind City]. Garde sa réponse jusqu’au passage obligatoire à Auberdine pour les Ruines de Lordaeron au niveau 20. [QA97926]
+Chez Baros Alexston, prends aussi « Humble Beginnings » : récupère sa boussole dans le coffre de l’ancienne ferme Alexston, à l’ouest de la colline des Sentinelles [G57.7,47.9,12 Stormwind City]. [QA399]
 Rejoins Dungar, le maître des griffons de Hurlevent [G71.0,72.5,12 Stormwind City][C]. Si tu découvres son relais, reparle-lui pour ouvrir la carte des vols.
 Prends le vol pour Comté-du-Lac chez Dungar [L71.0,72.5 Stormwind City][F Lakeshire][C]. Si le vol est inaccessible, suis la route de Comté-de-l’Or vers le camp de bûcherons du val d’Est.
 Depuis le griffon des Carmines, suis la route vers Elwynn par les Trois chemins. Au val d’Est, parle au maréchal Haggard dans le manoir à l’est du camp [G84.6,69.4,12 Elwynn Forest]. [QT1666]
@@ -23,6 +24,7 @@ Chez Verna [G59.9,19.4,12 Westfall], prends aussi l’avoine pour la jument. [QA
 Fouille les sacs le long des clôtures et des granges, à l’ouest du chariot [G54.9,18.2,70 Westfall]. Si besoin, continue vers la ferme des Furlbrow [L48.8,20.4 Westfall] jusqu’à huit poignées d’avoine. [QC151]
 Rapporte l’avoine à Verna, au chariot [G59.9,19.4,12 Westfall]. [QT151]
 Entre dans la maison de la ferme Saldean. Donne la recette à Salma [G56.4,30.5,12 Westfall]. [QT36]
+Sur le chemin de la colline des Sentinelles, fais un détour vers la ferme Alexston, à l’ouest. Dans la maison brûlée sans toit, monte par la rampe côté est, ouvre le *coffre d’Alexston* et récupère la boussole. Évite les Défias en groupe [G36.2,54.5,12 Westfall]. [QC399]
 [OC]À la colline des Sentinelles, entre dans l’auberge [L52.7,53.8 Westfall]. Le tome de Rumi est sur la table entre les lits. [CI208860,1 -]
 À la colline des Sentinelles, parle à Heather dans l’auberge pour y fixer ta pierre [G52.9,53.7,15 Westfall][S][C].
 Monte à la tour prendre la lettre de l’intendant Lewis [G56.8,47.3,14 Westfall]. [QA6181]
@@ -37,6 +39,7 @@ Avant de quitter l’armurerie, prends la caisse d’Osric pour le maître des g
 [O]Remets le journal à Garion dans la tour [L48.9,86.5 Stormwind City]. [QT79092]
 [O]Si tu as le tome de Rumi, prends sa quête chez Garion Wendell, dans la tour du quartier des Mages [L48.9,86.5 Stormwind City]. [QA79093]
 [O]Donne le tome de Rumi à Garion [L48.9,86.5 Stormwind City]. [QT79093]
+Avant le retour aux griffons, passe chez Baros Alexston dans le quartier de la Cathédrale et rends-lui sa boussole [G57.7,47.9,12 Stormwind City]. [QT399]
 Au quartier commerçant, apporte la caisse à Dungar Longdrink, auprès des griffons [G71.0,72.5,14 Stormwind City]. [QT6261]
 Prends son envoi pour Lewis auprès de Dungar [G71.0,72.5,14 Stormwind City]. [QA6285]
 Reparle à Dungar pour le vol de retour, ou utilise ta pierre si elle est liée à la colline des Sentinelles. Rends la caisse à Lewis dans la tour [G56.8,47.3,14 Westfall]. [QT6285]

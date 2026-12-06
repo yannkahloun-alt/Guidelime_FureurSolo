@@ -54,6 +54,7 @@ addon.objets = {
     [2856] = {"quest", 89}, -- Iron Pike
     [2874] = {"chain", 373, "Lis la lettre de VanCleef puis apporte-la à Baros Alexston à Hurlevent."},
     [2925] = {"quest", 385}, -- Crocolisk Skin
+    [2998] = {"quest", 399}, -- A Simple Compass
     [3014] = {"quest", 20}, -- Battleworn Axe
     [3117] = {"quest", 417}, -- Hildelve's Journal
     [3183] = {"quest", 417}, -- Mangy Claw

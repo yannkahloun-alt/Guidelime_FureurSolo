@@ -510,6 +510,12 @@ def main():
     check_tram_transition(ordered)
     check_first_darkshore_visit(chapters, ordered)
     check_required_dungeons(ordered)
+    early_westfall = next((lines for _, _, _, _, lines in ordered.values() if any("[QA1667]" in row for row in lines)), None)
+    if not early_westfall: raise ValueError("Missing Haggard and Westfall chapter")
+    checks = ("[QA97926]", "[QA399]", "[QT36]", "[QC399]", "[QA6181]", "[QT6281]", "[QT399]", "[QT6261]")
+    locations = [next((i for i, row in enumerate(early_westfall) if tag in row), -1) for tag in checks]
+    if -1 in locations or locations != sorted(locations):
+        raise ValueError("Humble Beginnings must be picked up with Making Do, looted before couriers and handed in on Stormwind return")
     level20 = next((lines for _, _, _, _, lines in ordered.values() if any("[QT3765]" in row for row in lines)), None)
     if not level20: raise ValueError("Missing Auberdine level-20 transit")
     for quest in (4725,4727,4728,4730,4731,4732,4733):

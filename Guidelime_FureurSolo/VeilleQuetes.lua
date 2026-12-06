@@ -197,6 +197,7 @@ for etape, quetes in pairs({
     ["la chasse aux espions de Farsen"] = {96408, 96392, 96390},
     ["la salle des Thanes"] = {96394, 96395, 96403, 98423},
     ["les courriers entre Sombrivage et Hurlevent"] = {97914, 97926},
+    ["la boussole d’Alexston"] = {399},
     ["les échouages repris au niveau 20"] = {4725, 4727, 4728, 4730, 4731, 4732, 4733},
     ["le premier passage à Sombrivage"] = {3524, 4681, 4722, 4723, 4811, 4812, 4813, 984, 985, 4761, 4762, 954, 955, 956, 958, 963, 2118, 2138, 953, 98025},
     ["le circuit du Loch Modan"] = {224, 237, 263, 267, 1339, 307, 436, 297, 298, 257, 258, 385, 86758, 2039, 2038, 250, 199, 301},
