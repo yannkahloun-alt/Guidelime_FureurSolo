@@ -1,0 +1,26 @@
+local _, addon = ...
+addon.EnregistrerGuide([=[
+[N 20-22 Les Mortemines]
+[D Donjon à cinq. Rendez-vous à Ruisselune, détour chez les mineurs morts avant le portail, puis la fonderie et VanCleef.]
+[GA Human,Warrior,Forever]
+[NX 21-23 Sombre-Comté]
+[GG OFF][GL OFF]
+À Hurlevent, vérifie les missions de Shoni et de Wilder. Aux Sentinelles, vérifie la tête de VanCleef, les bandanas et les explosifs d’Alba. Si tu reprends le guide ici et qu’il manque une préparation, tu la trouveras dans « La Confrérie défias et les Carmines ». Prends le griffon vers la colline des Sentinelles. Rassemble un groupe de cinq pour les *Mortemines*. Rendez-vous devant le bâtiment de Ruisselune [G42.5,71.7,18 Westfall]. Deux objectifs de Wilder se font avant le portail.
+Descends par le bâtiment avec le groupe. Dans les galeries extérieures, prends la galerie sud des morts-vivants. Les quatre cartes de membre du syndicat se ramassent sur les mineurs morts. Cherche aussi le contremaître pendant le nettoyage. [QC168]
+Au fond de la galerie sud, tue le contremaître mort-vivant avec le groupe. Fouille-le pour l’insigne de la Ligue des explorateurs, puis reviens à l’embranchement et suis la galerie ouest vers le portail. [QC167]
+Dans les Mortemines, ramasse les bandanas rouges sur les Défias tout au long de la sortie. Après Rhahk’Zor, tue le déchiqueteur de Sneed et son pilote. Fouille la machine pour l’indicateur Gnoam. [QC2040]
+À la fonderie, élimine Gilnid avec le groupe. Près de la forge au centre de la salle, utilise les explosifs d’Alba et vérifie la validation dans ton journal. [UI254553 -][QC92753]
+Prends la poudre à canon défias sur le côté de la galerie, puis utilise le canon face à la porte. Au quai, passe M. Châtiment et monte sur le navire. Terrasse Edwin VanCleef dans sa cabine et prends sa tête. Si sa *Lame de cruauté* tombe, compare-la à tes armes à une main. [QC166]
+[A IT2874>0]Ouvre dans ton sac la lettre trouvée sur VanCleef. Elle est destinée à l’architecte de Hurlevent. [UI2874 -][QA373]
+Avant de quitter le navire, vérifie tes dix bandanas de soie rouge. S’il en manque, termine les Défias du quai, du bateau ou des galeries avec ton groupe. [QC214]
+Prends la sortie arrière au-delà du navire. Dans les collines derrière Ruisselune, Alba t’attend à la sortie de la mine [G38.7,83.7,12 Westfall]. [QT92753]
+Laisse Alba terminer son dialogue, puis prends la dernière étape sur place [G38.7,83.7,12 Westfall]. [QA92819]
+Actionne le détonateur à côté d’Alba [G38.7,83.6,10 Westfall]. [QC92819]
+Reparle à Alba après l’explosion [G38.7,83.7,12 Westfall]. [QT92819]
+Retourne à la tour de la colline des Sentinelles. Donne la tête de VanCleef à Gryan [G56.3,47.5,12 Westfall]. Compare les chausses de la marche de l’Ouest à tes jambières actuelles. [QT166]
+À l’étage de la tour, rends les dix bandanas à Riell [G56.7,47.4,12 Westfall]. Compare ses armes à une main à ce que tu as trouvé dans le donjon. [QT214]
+Reprends le griffon pour Hurlevent. Dans le quartier des Nains, rends l’indicateur à Shoni [G62.6,34.1,12 Stormwind City]. [QT2040]
+Rends les quatre cartes à Wilder à l’est du quartier [G70.3,40.8,12 Stormwind City]. [QT168]
+Donne-lui aussi l’insigne de son frère [G70.3,40.8,12 Stormwind City]. [QT167]
+[A IT2874>0]Dans le quartier de la Cathédrale, remets la lettre de VanCleef à Baros Alexston [G57.7,47.9,12 Stormwind City]. [QT373]
+]=], "Fureur solo - Forever")

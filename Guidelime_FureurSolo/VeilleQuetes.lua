@@ -2,6 +2,7 @@ local _, addon = ...
 local groupe = "Fureur solo - Forever"
 local chapitres, remises, ids = {}, {}, {}
 local guides = {}
+local liaisons, destinations = {}, {}
 local dialogue, dernierMessage, recherche
 
 -- Le moteur conserve le texte du guide dès l'enregistrement, avant de charger les étapes.
@@ -11,8 +12,15 @@ function addon.IndexerRemises(guide)
     if not chapitre or chapitres[guide.name] then return end
     chapitres[guide.name] = chapitre
     guides[chapitre] = guide
+    local sorties = {}
+    liaisons[chapitre] = sorties
+    destinations = {}
     for line in guide.text:gmatch("[^\r\n]+") do
         line = line:gsub("%-%-.*$", "")
+        for suivant in line:gmatch("%[NX%s+([^%]]+)%]") do sorties[suivant] = true end
+        for lien in line:gmatch("%[LI%s+([^%]]+)%]") do
+            if lien:find(" Renfort ", 1, true) then sorties[lien] = true end
+        end
         for id in line:gmatch("%[QT(%d+)") do
             id = tonumber(id)
             if not remises[id] then
@@ -37,17 +45,28 @@ local function nomQuete(id, titre)
     return nom and nom ~= "" and (nom .. " (#" .. id .. ")") or ("Quête #" .. id)
 end
 
+-- Deux circuits du même niveau peuvent se suivre. L'ordre vient des boutons
+-- de chapitre et des détours proposés à leur sortie.
+local function accessibles(depart)
+    if destinations[depart] then return destinations[depart] end
+    local vus = {}
+    local function visiter(nom)
+        if vus[nom] then return end
+        vus[nom] = true
+        for suivant in pairs(liaisons[nom] or {}) do visiter(suivant) end
+    end
+    visiter(depart)
+    destinations[depart] = vus
+    return vus
+end
+
 local function lieuRemise(id, chapitre)
     if remises[id][chapitre] then return "Remise prévue · " .. chapitre .. "." end
     local avant, apres, renfort = {}, {}, {}
-    local debut = tonumber(chapitre:match("^(%d+)"))
-    local enRenfort = chapitre:find(" Renfort ", 1, true)
+    local suite = accessibles(chapitre)
     for nom in pairs(remises[id]) do
-        local debutCible, finCible = nom:match("^(%d+)%-(%d+)")
         local detour = nom:find(" Renfort ", 1, true)
-        -- Un renfort s'ouvre à la fin du chapitre principal de la même tranche.
-        local derriere = tonumber(finCible) <= debut or (enRenfort and not detour and tonumber(debutCible) == debut)
-        local liste = (derriere and avant) or (detour and renfort) or apres
+        local liste = not suite[nom] and avant or (detour and renfort) or apres
         liste[#liste + 1] = nom
     end
     if #apres > 0 then

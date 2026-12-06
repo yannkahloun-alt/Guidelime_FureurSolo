@@ -3,6 +3,6 @@ addon.EnregistrerGuide([=[
 [N 12-18 Renfort au Loch Modan]
 [D Reprise du parcours pour une ancienne installation.]
 [GA Human,Warrior,Forever]
-[NX 12-18 Marche de l’Ouest et Carmines]
-Les deux circuits du Loch font maintenant partie des chapitres 6–12 et 12–18. Reprends le parcours avec le bouton du chapitre suivant. Tes quêtes déjà rendues y sont reconnues.
+[NX 16-18 Loch Modan et le barrage]
+Les deux circuits du Loch font partie du parcours principal. Si tu viens de terminer la salle des Thanes, ouvre le chapitre suivant pour rejoindre Thelsamar. Pour ta première visite depuis Dun Morogh, choisis « Loch Modan et la vallée des Rois » dans GuideLime.
 ]=], "Fureur solo - Forever")

@@ -1,0 +1,27 @@
+local _, addon = ...
+addon.EnregistrerGuide([=[
+[N 10-12 Loch Modan et la vallée des Rois]
+[D Premier passage au Loch. Défends la vallée, ouvre le relais de Thelsamar et rapporte les caisses de Ruisselant à Foudrepique.]
+[GA Human,Warrior,Forever]
+[NX 12-15 Haggard et la marche de l’Ouest]
+[GG OFF][GL OFF]
+Depuis le poste de la porte Nord, reviens à la fourche et prends la route du sud vers la porte Sud. Traverse le tunnel vers le Loch Modan et, à la sortie, entre dans la vallée des Rois [G21.0,75.7,35 Loch Modan][C].
+Près de la tour, prends « À la défense des terres du roi » auprès du montagnard Cobbleflint [G22.1,73.1,12 Loch Modan]. [QA224]
+Monte dans la tour prendre la chasse aux dents de troggs auprès du capitaine Rugelfuss [G23.2,73.8,12 Loch Modan]. [QA267]
+À l’est de la tour, attire dix *Troggs Brisepierre* un par un [G30.9,68.5,45 Loch Modan]. Fouille-les pour les dents de pierre. [QC224,1]
+Si tu es encore niveau 10, reste sur les troggs ordinaires jusqu’au niveau 11 [G30.9,68.5,45 Loch Modan]. [XP11]
+Complète les dix *Éclaireurs Brisepierre* à la lisière du camp [G31.4,71.6,45 Loch Modan]. [QC224,2]
+Vérifie les huit dents de pierre dans tes sacs. S’il t’en manque, termine sur les troggs ordinaires près du camp [G30.9,68.5,45 Loch Modan]. [QC267]
+Retourne à la tour et rends la première défense à Cobbleflint [G22.1,73.1,12 Loch Modan]. [QT224]
+Prends la deuxième défense chez le montagnard Gravelgaw à côté de la tour [G23.4,76.2,18 Loch Modan]. Garde-la pour ton retour au Loch après les Thanes. [QA237]
+Donne les huit dents à Rugelfuss dans la tour [G23.2,73.8,12 Loch Modan]. [QT267]
+Suis la route du nord jusqu’à Thelsamar. Découvre le griffon de Thorgrum [G33.9,50.9,12 Loch Modan]. Si tu le connais déjà, coche cette étape. [P Thelsamar]
+Prends le message pour Foudrepique auprès du montagnard Kadrell. Il patrouille sur la route de Thelsamar [G32.8,49.6,30 Loch Modan]. [QA1339]
+Continue au nord jusqu’à la station d’Algaz. Monte à l’étage remettre le message de Kadrell au montagnard Foudrepique [G24.8,18.4,12 Loch Modan]. [QT1339]
+Remets aussi à Foudrepique le colis que Grimand Elmore t’a confié à Hurlevent [G24.8,18.4,12 Loch Modan]. [QT353]
+Prends la récupération du matériel des mineurs auprès de Foudrepique [G24.8,18.4,12 Loch Modan]. [QA307]
+À la mine de Ruisselant [G35.9,18.2,35 Loch Modan], ouvre les caisses de la Ligue des mineurs dans les galeries jusqu’à avoir quatre lots de matériel. [QC307]
+Remonte à l’étage de la station et rends les quatre lots à Foudrepique [G24.8,18.4,12 Loch Modan]. [QT307]
+Prends sa commande pour Furen, à Hurlevent [G24.8,18.4,12 Loch Modan]. [QA1338]
+Si tu n’as pas encore atteint le niveau 12, chasse les kobolds isolés près de l’entrée de la mine [G35.9,18.2,35 Loch Modan]. [XP12]
+]=], "Fureur solo - Forever")

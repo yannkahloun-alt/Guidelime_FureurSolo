@@ -78,7 +78,12 @@ function addon.TexteParcoursEnLigne(text, guideGroup)
     if guideGroup ~= group then return text end
     -- Attach the native guide callback to metadata, keeping playable lines
     -- identical so saved completions, skips and notes still match.
-    return (text:gsub("(%[N [^%]\r\n]+%])", "%1 --OnLoad,OnStepUpdate>>AfficherParcoursEnLigne", 1))
+    local title = text:match("%[N ([^%]\r\n]+)%]")
+    local split = addon.chapitresDecoupes and addon.chapitresDecoupes[title]
+    -- A space after the tag produces an empty playable checkbox. Keep the
+    -- legacy metadata byte-for-byte in chapters that already have saved notes.
+    local spacer = split and "" or " "
+    return (text:gsub("(%[N [^%]\r\n]+%])", "%1" .. spacer .. "--OnLoad,OnStepUpdate>>AfficherParcoursEnLigne", 1))
 end
 
 local events = CreateFrame("Frame")

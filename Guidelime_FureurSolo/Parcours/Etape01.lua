@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 1-6 Comté-du-Nord]
 [D Guerrier Fureur ambidextre • extérieur et quêtes solo • objectifs suivis avec Questie.]
 [GA Human,Warrior,Forever]
-[NX 6-12 Elwynn et Hurlevent]
+[NX 6-8 Comté-de-l’Or et Fondugouffre]
 *Préparation du reroll.* Avec dix points disponibles, je choisirais cinq en Bien reposé puis cinq en Talent pour avancer les paliers Fureur. Si tu enchaînes les longues sessions, la route fonctionne aussi avec tes avantages actuels. Ouvre Aide → Forge pour voir les composants de l’épée courte en cuivre du niveau 4. [O]
 Avant le niveau 20, garde ta meilleure arme à une main et équipe un bouclier dès que tu en as un.
 À l’abbaye de Comté-du-Nord, parle à Willem. [QA783]

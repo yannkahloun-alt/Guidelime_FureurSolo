@@ -3,10 +3,29 @@ local elwynn = "Fureur solo - Forever 6-12 Elwynn et Hurlevent"
 local westfall = "Fureur solo - Forever 12-18 Marche de l’Ouest et Carmines"
 local duskwood = "Fureur solo - Forever 18-23 Comté-du-Lac et Sombre-Comté"
 local oldLoch = "Fureur solo - Forever 12-18 Renfort au Loch Modan"
-local chapters = {
-    ["Fureur solo - Forever 1-6 Comté-du-Nord"] = true,
-    [elwynn] = true, [westfall] = true, [duskwood] = true,
+local group = "Fureur solo - Forever "
+local abbey = group .. "1-6 Comté-du-Nord"
+local sections = {
+    "6-8 Comté-de-l’Or et Fondugouffre",
+    "8-10 Jaspe et le val d’Est",
+    "10-11 Hurlevent et Dun Morogh",
+    "10-12 Loch Modan et la vallée des Rois",
+    "12-15 Haggard et la marche de l’Ouest",
+    "15-16 Salle des Thanes",
+    "16-18 Loch Modan et le barrage",
+    "18-20 La Confrérie défias et les Carmines",
+    "20-21 Ruines de Lordaeron",
+    "20-22 Les Mortemines",
+    "21-23 Sombre-Comté",
 }
+-- Each former chapter occupies a contiguous set of pages. Two pages span
+-- the old chapter boundaries, at the first militia and the horseshoe delivery.
+local ranges = {[elwynn] = {1, 5}, [westfall] = {5, 8}, [duskwood] = {8, 11}}
+local joins = {[5] = "[QA12]", [8] = "[QT118]"}
+local pages = {}
+local sectionNumber = {}
+for i, title in ipairs(sections) do sectionNumber[title] = i end
+addon.chapitresDecoupes = sectionNumber
 
 -- Older versions tracked these journeys and training reminders as plain text.
 local oldTravel = {
@@ -21,6 +40,10 @@ local oldTravel = {
 local function actionKey(text)
     if type(text) ~= "string" then return nil end
     if oldTravel[text] then return oldTravel[text] end
+    if text:match("^À Hurlevent, vérifie les missions de Shoni et de Wilder") then
+        return "[Rendez-vous Mortemines]"
+    end
+    if text:match("^Les deux circuits du Loch ") then return "[Reprise Loch]" end
     -- Keep the older unqualified keys for binding at Sentinel Hill and returning to Goldshire.
     local zone = text:match("%[G[%d.,]+ ([^%]]+)%]")
     if text:find("[T]", 1, true) and zone then return "[T " .. zone .. "]" end
@@ -99,36 +122,6 @@ local function reconnect(saved, chapter, steps, wasRewarded)
     if changed then saved[chapter] = updated end
 end
 
--- Quests from the retired Loch route are now split between the two main
--- chapters. The magistrate's reply also changed chapters. Only quest actions
--- move across guides; skipping the old navigation never skips a dungeon.
-local function moveQuests(saved, source, chapter, steps, wasRewarded)
-    local previous = saved and saved[source]
-    if not previous then return end
-    local fromLoch = source == oldLoch
-    for line, entry in pairs(previous) do
-        local tag = entry.stepText and entry.stepText:match("%[(Q[ACT]%d+)%]")
-        if tag and (fromLoch or tag == "QT121") then
-            local target = steps["[" .. tag .. "]"]
-            -- The old combined hunt is split into two tracked objectives. Attach
-            -- its note to the first. The current quest log handles both counters.
-            if not target and tag == "QC224" and not wasRewarded and entry.text then
-                target = steps["[QC224,1]"]
-            end
-            if target then
-                local rows = saved[chapter] or {}
-                local present = rows[target.line]
-                if not present then
-                    rows[target.line] = copyEntry(entry, target, wasRewarded, fromLoch)
-                elseif entry.text and present.text and entry.text ~= present.text then
-                    present.text = present.text .. "\n" .. entry.text
-                end
-                saved[chapter], previous[line] = rows, nil
-            end
-        end
-    end
-end
-
 -- Keep personal notes from the retired navigation together on its return page.
 -- Its old checkbox state must never advance the new main route.
 local function keepLochNotes(guide, notes)
@@ -144,7 +137,7 @@ local function keepLochNotes(guide, notes)
     -- chapter link. Re-registration can also find the current return-page note.
     for line, entry in pairs(rows) do
         local source = entry.stepText or ""
-        if entry.text and (source == target.text or source:match("^Renfort pour les niveaux") or
+        if entry.text and (source:match("^Les deux circuits du Loch ") or source:match("^Renfort pour les niveaux") or
                 source:match("^Si le niveau 18 te manque") or source:find("[LI18-23 ", 1, true)) then
             messages[#messages + 1] = {line = line, entry = entry}
             rows[line] = nil
@@ -163,48 +156,239 @@ local function keepLochNotes(guide, notes)
     rows[target.line], notes[oldLoch] = kept, rows
 end
 
--- GuideLime matches saved skips and notes against the complete source line,
--- including its old coordinates. Reconnect the affected chapters at registration,
--- before GuideLime loads the active guide or reads the saved row numbers.
-function addon.RaccorderReperesElwynn(guide)
-    local chapter = guide.name
-    if chapter == oldLoch then
-        keepLochNotes(guide, GuidelimeData and GuidelimeData.notes)
-        return
+local function indexStep(index, step)
+    local key = actionKey(step.text)
+    index[step.text] = step
+    if key and key ~= step.text then
+        if index[key] == nil then index[key] = step else index[key] = false end
     end
-    if not chapters[chapter] then return end
-    local progress = GuidelimeDataChar and GuidelimeDataChar.progress
-    local notes = GuidelimeData and GuidelimeData.notes
-    local source
-    if chapter == elwynn or chapter == westfall then source = oldLoch
-    elseif chapter == duskwood then source = westfall end
-    if not ((progress and (progress[chapter] or progress[source])) or
-            (notes and (notes[chapter] or notes[source]))) then return end
-    local steps = {}
-    for _, step in ipairs(guide.steps or {}) do
-        local key = actionKey(step.text)
-        if key then
-            if key ~= step.text then steps[step.text] = step end
-            if steps[key] == nil then steps[key] = step else steps[key] = false end
+end
+
+local function link(title)
+    return "[LI" .. title .. "]"
+end
+
+-- Keep the user's localized surrounding text in GuideLime's generated next
+-- link. Native matching uses that full string when the new guide first opens.
+local function replaceLink(rows, old, new)
+    for _, entry in pairs(rows or {}) do
+        if entry.stepText and entry.stepText:find(link(old), 1, true) then
+            entry.stepText = entry.stepText:gsub("%[LI[^%]]+%]", function() return link(new) end, 1)
         end
     end
-    -- The former combined well and mine objectives each gained two distinct
-    -- map targets. Keep the original entry on the first stop in travel order.
-    if chapter == westfall then
-        steps["[QC92742]"] = steps["[QC92742,2]"]
-        steps["[QC92745]"] = steps["[QC92745,1]"]
+end
+
+local function sectionIndex(source)
+    local index = {}
+    for i = ranges[source][1], ranges[source][2] do
+        local guide = pages[i]
+        for _, step in ipairs(guide.steps) do
+            indexStep(index, step)
+        end
     end
-    -- GuideLime appends this chapter's single next-guide link at guide.lines
-    -- when it loads the full chapter. Its displayed text is localized.
-    if guide.next and guide.next[1] and guide.lines then
-        local key = "[LI" .. guide.next[1] .. "]"
-        if steps[key] == nil then steps[key] = {line = guide.lines} end
+    return index
+end
+
+local function transfer(saved, source, index, notes, wasRewarded)
+    local rows = saved and saved[source]
+    if not rows then return end
+    for line, entry in pairs(rows) do
+        local text = entry.stepText or ""
+        local key = actionKey(text)
+        local target = index[text] or index[key]
+        if target then
+            local chapter = target.guide.name
+            local dest = saved[chapter] or {}
+            local present = dest[target.line]
+            if not present then
+                dest[target.line] = copyEntry(entry, target, wasRewarded, source == oldLoch)
+            elseif notes and entry.text and present.text ~= entry.text then
+                present.text = present.text and (present.text .. "\n" .. entry.text) or entry.text
+            end
+            saved[chapter], rows[line] = dest, nil
+        end
     end
-    local wasRewarded = C_QuestLog and C_QuestLog.IsQuestFlaggedCompleted or IsQuestFlaggedCompleted
-    reconnect(progress, chapter, steps, wasRewarded)
-    reconnect(notes, chapter, steps)
-    if source then
-        moveQuests(progress, source, chapter, steps, wasRewarded)
-        moveQuests(notes, source, chapter, steps)
+    if not next(rows) then saved[source] = nil end
+end
+
+local completedQuests
+local function rewarded(quest)
+    local api = C_QuestLog and C_QuestLog.IsQuestFlaggedCompleted or IsQuestFlaggedCompleted
+    if api then
+        local ok, value = pcall(api, quest)
+        if ok and value ~= nil then return value end
+    end
+    -- Some clients expose only the bulk query that GuideLime itself uses.
+    if completedQuests == nil then
+        local bulk = GetQuestsCompleted or (C_QuestLog and C_QuestLog.GetAllCompletedQuestIDs)
+        local ok, result
+        if bulk then ok, result = pcall(bulk) end
+        completedQuests = false
+        if ok and type(result) == "table" then
+            if GetQuestsCompleted then completedQuests = result
+            else
+                completedQuests = {}
+                for _, id in ipairs(result) do completedQuests[id] = true end
+            end
+        end
+    end
+    if completedQuests then return completedQuests[quest] == true end
+end
+
+local function logContains(quest)
+    if C_QuestLog and C_QuestLog.IsOnQuest then return C_QuestLog.IsOnQuest(quest) end
+    local api = C_QuestLog and C_QuestLog.GetLogIndexForQuestID or GetQuestLogIndexByID
+    local index = api and api(quest)
+    return index and index > 0
+end
+
+local function done(step, checked)
+    local text = step.text
+    if checked and (checked.skip or checked.completed) then return true end
+    if text:find("[O]", 1, true) or text:find("[OC]", 1, true) then return true end
+    local item, minimum = text:match("^%[A IT(%d+)>(%d+)%]")
+    if item and GetItemCount and GetItemCount(tonumber(item)) <= tonumber(minimum) then return true end
+    local action, id = text:match("%[Q([ACT])(%d+)")
+    if id then
+        id = tonumber(id)
+        if rewarded(id) then return true end
+        if action == "A" then return logContains(id) end
+        local complete = C_QuestLog and C_QuestLog.IsComplete or IsQuestComplete
+        return action == "C" and complete and complete(id)
+    end
+    local level = text:match("%[XP(%d+)%]")
+    return level and UnitLevel("player") >= tonumber(level)
+end
+
+-- The native client has no saved cursor. Locate the earliest unfinished
+-- compulsory action in the former active chapter, including quests that
+-- GuideLime completes directly from the journal without saving a checkbox.
+local function resume(source)
+    local range = ranges[source]
+    local progress = GuidelimeDataChar.progress or {}
+    for i = range[1], range[2] - 1 do
+        local guide = pages[i]
+        local rows = progress[guide.name] or {}
+        local started = i ~= range[1] or not joins[i]
+        for _, step in ipairs(guide.steps) do
+            if not started and step.text:find(joins[i], 1, true) then started = true end
+            local header = step.text:match("^%[([A-Z]+) ")
+            if started and header ~= "N" and header ~= "NX" and header ~= "D" and header ~= "GA" and header ~= "GG" then
+                if not done(step, rows[step.line]) then return guide.name end
+            end
+        end
+    end
+    return pages[range[2]].name
+end
+
+local function split(progress, notes)
+    local indices = {}
+    for _, source in ipairs({elwynn, westfall, duskwood}) do
+        indices[source] = sectionIndex(source)
+    end
+    -- Before 1.5.0 the reply to the magistrate was in the Westfall chapter.
+    indices[westfall]["[QT121]"] = indices[duskwood]["[QT121]"]
+    indices[westfall]["[QC92742]"] = indices[westfall]["[QC92742,2]"]
+    indices[westfall]["[QC92745]"] = indices[westfall]["[QC92745,1]"]
+    for _, source in ipairs({elwynn, westfall, duskwood}) do
+        local index = indices[source]
+        local nextTitle = source == elwynn and westfall or source == westfall and duskwood
+        if not nextTitle then
+            -- Still the final transition to the same 23–27 chapter.
+            local guide = pages[#sections]
+            index[link(guide.next[1])] = {guide = guide, line = guide.lines}
+        end
+        local header = "[N " .. source:sub(#group + 1) .. "] "
+        if progress and progress[source] then
+            -- A checked heading or retired link carries no gameplay state.
+            for line, entry in pairs(progress[source]) do
+                if entry.stepText == header or
+                   (nextTitle and actionKey(entry.stepText) == link(nextTitle:sub(#group + 1))) then
+                    progress[source][line] = nil
+                end
+            end
+        end
+        transfer(progress, source, index, false, rewarded)
+        if nextTitle then
+            -- These former links now fall in the middle of a page. Keep notes
+            -- on the first action after the old boundary, never skip that action.
+            index[link(nextTitle:sub(#group + 1))] = index[joins[ranges[source][2]]]
+        end
+        -- Old title callbacks left a single space and appeared as an empty
+        -- playable line. Keep a note there with the first quest of that block.
+        local opening = source == elwynn and "[QT96627]" or joins[ranges[source][1]]
+        index[header] = index[opening]
+        transfer(notes, source, index, true)
+    end
+    -- In 1.4.x the Loch detour held quest entries archived under a fourth
+    -- title. Navigation checkboxes from that obsolete detour do not carry over.
+    local loch = {}
+    for _, i in ipairs({4, 7}) do
+        for _, step in ipairs(pages[i].steps) do
+            local key = actionKey(step.text)
+            if key and key:match("^%[Q[ACT]%d") then loch[key] = step end
+        end
+    end
+    transfer(progress, oldLoch, loch, false, rewarded)
+    loch["[QC224]"] = loch["[QC224,1]"]
+    transfer(notes, oldLoch, loch, true)
+end
+
+local function repairSingle(guide, progress, notes)
+    local index = {}
+    for _, step in ipairs(guide.steps or {}) do indexStep(index, step) end
+    local nextTitle = guide.next and guide.next[1]
+    if nextTitle then
+        local old = guide.name == abbey and elwynn or westfall
+        for _, data in pairs({progress = progress, notes = notes}) do
+            replaceLink(data[guide.name], old:sub(#group + 1), nextTitle)
+        end
+        index[link(nextTitle)] = {line = guide.lines}
+    end
+    reconnect(progress, guide.name, index, rewarded)
+    reconnect(notes, guide.name, index)
+end
+
+-- All guide files have registered by PLAYER_LOGIN. Quest flags are accessible
+-- then, and GuideLime has not yet loaded the character's selected guide.
+local function migrate()
+    completedQuests = nil
+    local char = GuidelimeDataChar
+    local progress = char and char.progress
+    local notes = GuidelimeData and GuidelimeData.notes
+    if pages.abbey then repairSingle(pages.abbey, progress, notes) end
+    if not pages[#sections] then return end
+    for i = 1, #sections do if not pages[i] then return end end
+    if pages.loch then keepLochNotes(pages.loch, notes) end
+    for _, old in ipairs({elwynn, westfall, duskwood, oldLoch}) do
+        if (progress and progress[old]) or (notes and notes[old]) then
+            split(progress, notes)
+            break
+        end
+    end
+    if pages.loch then repairSingle(pages.loch, progress, notes) end
+    if char and ranges[char.currentGuide] then char.currentGuide = resume(char.currentGuide) end
+end
+
+local waiting
+function addon.RaccorderReperesElwynn(guide)
+    local i = sectionNumber[guide.name:sub(#group + 1)]
+    if i then pages[i] = guide
+    elseif guide.name == abbey then pages.abbey = guide
+    elseif guide.name == oldLoch then pages.loch = guide
+    else return end
+    if IsLoggedIn and not IsLoggedIn() then
+        if waiting then return end
+        waiting = CreateFrame("Frame")
+        waiting:RegisterEvent("PLAYER_LOGIN")
+        waiting:SetScript("OnEvent", function(self)
+            self:UnregisterEvent("PLAYER_LOGIN")
+            waiting = nil
+            migrate()
+        end)
+    elseif i == #sections or guide.name == oldLoch then
+        migrate()
+    elseif guide.name == abbey then
+        repairSingle(guide, GuidelimeDataChar and GuidelimeDataChar.progress, GuidelimeData and GuidelimeData.notes)
     end
 end

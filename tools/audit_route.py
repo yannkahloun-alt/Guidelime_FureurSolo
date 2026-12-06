@@ -32,6 +32,37 @@ def load_chapters(addon):
     return chapters
 
 
+def main_chapters(chapters):
+    starts = [name for name, chapter in chapters.items() if chapter[1] == 1]
+    if len(starts) != 1:
+        raise ValueError("Expected one level-1 entry chapter")
+    name = starts[0]
+    ordered = {}
+    while name:
+        if name not in chapters or name in ordered:
+            raise ValueError(f"Broken main-route transition to {name}")
+        ordered[name] = chapters[name]
+        name = chapters[name][3]
+    if next(reversed(ordered.values()))[2] != 60:
+        raise ValueError("The main route must reach level 60 without a detour")
+    return ordered
+
+
+def chapter_interval(ordered, first, last):
+    """Keep file and line numbers when a quest circuit spans several chapters."""
+    inside = False
+    records = []
+    for file, _, _, _, lines in ordered.values():
+        for number, line in enumerate(lines, 1):
+            if first in line:
+                inside = True
+            if inside:
+                records.append((file, number, line))
+                if last in line:
+                    return records
+    raise ValueError(f"Missing main-route interval from {first} through {last}")
+
+
 def routes(chapters, name, visited=()):
     if name in visited:
         raise ValueError(f"Cyclic route at {name}")
@@ -131,27 +162,25 @@ def load_levels(addon):
             re.findall(r"^\s*\[(\d+)\]\s*=\s*(-?\d+)", table[1], re.M)}
 
 
-def check_elwynn_waypoints(addon):
+def check_elwynn_waypoints(ordered):
     """An unfinished optional GOTO wins the arrow over later required steps in GuideLime 6.026."""
-    path = addon / "Parcours" / "Etape02.lua"
-    text = path.read_text(encoding="utf-8")
-    if "[GG OFF]" not in text or "[GL OFF]" not in text:
-        raise ValueError(f"{path.name}: automatic coordinates can override the authored route")
-    lines = text.splitlines()
+    records = chapter_interval(ordered, "[QT96627]", "[QT6285]")
+    lines = [line for _, _, line in records]
+    text = "\n".join(lines)
     # Both travel options join at the camp. Taking the mine quest after
     # visiting Jasperlode passes the general quest audit but costs a return trip.
     camp_tags = ("[QA5545]", "[QA91732]", "[QA91733]")
     for tag in camp_tags:
         if text.count(tag) != 1:
-            raise ValueError(f"{path.name}: expected one camp or bridge approach pickup for {tag}")
+            raise ValueError(f"Early route: expected one camp or bridge approach pickup for {tag}")
     pickups = [i for i, line in enumerate(lines) if any(tag in line for tag in camp_tags)]
     bridge = next((i for i, line in enumerate(lines) if "[QT35]" in line), -1)
     mine = next((i for i, line in enumerate(lines) if "[QC76]" in line), -1)
     if len(pickups) != len(camp_tags) or not (0 < min(pickups) <= max(pickups) < bridge < mine):
-        raise ValueError(f"{path.name}: take the Eastvale and Ormin quests before Thomas and the mine")
+        raise ValueError("Early route: take the Eastvale and Ormin quests before Thomas and the mine")
     fire = lines[min(pickups) - 1]
     if not all(tag in fire for tag in ("[A Softcore]", "[OC]", "[L64.5,56.6 Elwynn Forest]")):
-        raise ValueError(f"{path.name}: the optional Softcore shortcut must expire at the first Eastvale pickup")
+        raise ValueError("Early route: the optional Softcore shortcut must expire at the first Eastvale pickup")
     # The eastern loop ends at the flight master. The report anchors the
     # hearth step even if the player already gave William his candles.
     eastern_loop = ("[QC91733,3]", "[QC88]", "[QT91724]", "[QT52]", "[QA39]",
@@ -160,7 +189,7 @@ def check_elwynn_waypoints(addon):
     for tag in eastern_loop:
         at = text.find(tag, offset)
         if at < 0:
-            raise ValueError(f"{path.name}: eastern loop missing or out of order at {tag}")
+            raise ValueError(f"Early route: eastern loop missing or out of order at {tag}")
         offset = at + len(tag)
     for sequence in (
         ("[CI6256,1 -]", "[CI6325,1 -]", "[SK Fishing 1 -]", "[QC97920]", "[CI6291,19 -]",
@@ -174,8 +203,9 @@ def check_elwynn_waypoints(addon):
          "[QA97918]", "[QC97918]", "[QT97918]"),
         ("[QT61]", "[S]", "[QT1665]", "[QA1666]", "[QT1666]"),
         ("[QT1097]", "[QA353]", "[QT6661]", "[P Ironforge]", "[QA314]", "[QC314]", "[QT314]",
-         "[QT96408]", "[QT96392]", "[QA96390]", "[QT433]", "[QA96391]", "[QT96391]", "[QA96393]",
-         "[QT417]", "[QA224]", "[QA267]", "[QC224,1]", "[XP11]", "[QC224,2]", "[QT224]",
+         "[QT96408]", "[QT96392]", "[QA96390]", "[QC96390]", "[QA96391]", "[QT96390]", "[QT96391]",
+         "[QA96393]", "[QA433]", "[QA432]", "[QC432]", "[QC433]", "[QT432]", "[QT433]", "[QA419]", "[QT417]",
+         "[QA224]", "[QA267]", "[QC224,1]", "[XP11]", "[QC224,2]", "[QT224]",
          "[QA237]", "[QT267]", "[P Thelsamar]", "[QA1339]", "[QT1339]", "[QT353]", "[QT307]",
          "[QA1338]", "[XP12]", "[H][C]", "[QT95065]", "[QT1338]", "[F Lakeshire]", "[QT1666]",
          "[QA1667]", "[QC1667]", "[QT1667]", "[QT59]", "[QA36]"),
@@ -184,36 +214,36 @@ def check_elwynn_waypoints(addon):
         for tag in sequence:
             at = text.find(tag, offset)
             if at < 0:
-                raise ValueError(f"{path.name}: route action missing or out of order at {tag}")
+                raise ValueError(f"Early route: route action missing or out of order at {tag}")
             offset = at + len(tag)
     coordinate = re.compile(r"([GL])(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)(?:,(\d+))? "
                             r"(Elwynn Forest|Stormwind City|Westfall|Redridge Mountains|Ironforge|Dun Morogh|Loch Modan)")
     total = 0
-    for number, line in enumerate(lines, 1):
+    for file, number, line in records:
         optional = "[O]" in line or "[OC]" in line
         if optional and any(q in {"91775", "91777"} for _, q in QUEST.findall(line)):
-            raise ValueError(f"{path.name}:{number}: Paxton's book chain must stay on the main route")
+            raise ValueError(f"{file}:{number}: Paxton's book chain must stay on the main route")
         gotos = 0
         for raw in re.findall(r"\[([GL](?=[\d,])[^\]]*)\]", line):
             m = coordinate.fullmatch(raw)
             if not m or not (0 < float(m[2]) < 100 and 0 < float(m[3]) < 100):
-                raise ValueError(f"{path.name}:{number}: invalid map coordinate [{raw}]")
+                raise ValueError(f"{file}:{number}: invalid map coordinate [{raw}]")
             if m[1] == "G":
                 gotos += 1
             elif m[4] is not None:
-                raise ValueError(f"{path.name}:{number}: a location marker cannot have an arrival radius")
+                raise ValueError(f"{file}:{number}: a location marker cannot have an arrival radius")
             total += 1
         if optional and gotos:
-            raise ValueError(f"{path.name}:{number}: unfinished optional step would take the arrow")
+            raise ValueError(f"{file}:{number}: unfinished optional step would take the arrow")
         # The unmapped tram interior uses Monty and the rats on the Ironforge platform.
         if any(int(q) == 6661 for _, q in QUEST.findall(line)) and gotos:
-            raise ValueError(f"{path.name}:{number}: do not send the player outside the tram for Monty")
+            raise ValueError(f"{file}:{number}: do not send the player outside the tram for Monty")
         if not optional and any(int(q) != 6661 for _, q in QUEST.findall(line)) and gotos != 1:
-            raise ValueError(f"{path.name}:{number}: expected one arrow target for this quest step")
+            raise ValueError(f"{file}:{number}: expected one arrow target for this quest step")
     return total
 
 
-def check_required_dungeons(chapters):
+def check_required_dungeons(ordered):
     expected = {
         "Salle des Thanes": (96393, 96394, 96403, 96395, 98423),
         "Ruines de Lordaeron": (95250, 95189, 95195, 92415, 95161),
@@ -221,9 +251,7 @@ def check_required_dungeons(chapters):
         "Dun Morogh et Loch Modan": (314, 96390, 96391, 267, 237, 263, 1339, 307, 436,
                                      297, 298, 301, 257, 258, 385, 86758, 2039, 2038, 250, 199),
     }
-    ordered = sorted((info for info in chapters.values() if info[0].startswith("Etape")),
-                     key=lambda info: info[0])
-    actions = [tag for _, _, _, _, lines in ordered for line in lines
+    actions = [tag for _, _, _, _, lines in ordered.values() for line in lines
                if "[O]" not in line and "[OC]" not in line
                for tag in re.findall(r"\[(Q[ACT]\d+)\b", line)]
     for name, quests in expected.items():
@@ -237,9 +265,14 @@ def check_required_dungeons(chapters):
         if action not in actions[offset:]:
             raise ValueError(f"Missing or out-of-order main-route action: {action}")
         offset = actions.index(action, offset) + 1
-    for info in ordered[2:4]:
-        if "[GG OFF][GL OFF]" not in info[4] or any("[GG ON]" in line or "[GL ON]" in line for line in info[4]):
-            raise ValueError(f"{info[0]}: automatic coordinates can point outside an instance")
+    # GuideLime applies GG/GL to the whole chapter. Check every chapter with
+    # hand-authored routing in this stretch, including both sides of each split.
+    covered = {file for file, _, _ in chapter_interval(ordered, "[QT96627]", "[QT240]")}
+    for file, _, _, _, lines in ordered.values():
+        if file not in covered:
+            continue
+        if "[GG OFF][GL OFF]" not in lines or any("[GG ON]" in line or "[GL ON]" in line for line in lines):
+            raise ValueError(f"{file}: automatic coordinates can override authored waypoints or point outside an instance")
 
 
 def grey_estimates(chapters, levels):
@@ -268,27 +301,28 @@ def main():
     parser.add_argument("--show-forecasts", action="store_true",
                         help="Print possible historical-grey turn-ins at the chapter bounds")
     args = parser.parse_args()
-    print(f"{check_elwynn_waypoints(args.addon)} authored waypoints checked in the level 6-12 chapter.")
     chapters = load_chapters(args.addon)
-    check_required_dungeons(chapters)
-    # Players with the old Loch supplement selected must rejoin the main chapter.
+    ordered = main_chapters(chapters)
+    print(f"{check_elwynn_waypoints(ordered)} authored waypoints checked from Sam's camp in Elwynn "
+          "through the first Sentinel Hill deliveries.")
+    check_required_dungeons(ordered)
+    # The old Loch supplement stays available by name exclusively for upgrades.
     legacy = chapters.pop("12-18 Renfort au Loch Modan", None)
-    if not legacy or legacy[3] != "12-18 Marche de l’Ouest et Carmines" or any(
-            QUEST.search(line) for line in legacy[4]):
-        raise ValueError("The legacy Loch chapter must return to the 12-18 main route")
+    if not legacy or legacy[3] not in ordered or any(QUEST.search(line) for line in legacy[4]):
+        raise ValueError("The legacy Loch chapter must return to the main route")
+    destination = "\n".join(ordered[legacy[3]][4])
+    if "[QT237]" not in destination or "[QT301]" not in destination:
+        raise ValueError("The legacy Loch chapter must rejoin the second Loch Modan visit")
     pickup_windows = {f"{file}:{number}" for file, _, _, _, lines in chapters.values()
                       for number, line in enumerate(lines, 1) if "[OC]" in line and "[QA" in line}
     alternate_pickups = alternate_item_pickups(chapters)
-    starts = [name for name, chapter in chapters.items() if chapter[1] == 1]
-    if len(starts) != 1:
-        raise ValueError("Expected one level-1 entry chapter")
     levels = load_levels(args.addon)
     requirements = load_prerequisites(levels.keys())
     issues = defaultdict(set)
     quest_ids = set()
     seen_chapters = set()
     path_count = 0
-    for path, events in routes(chapters, starts[0]):
+    for path, events in routes(chapters, next(iter(ordered))):
         path_count += 1
         seen_chapters.update(path)
         quest_ids.update(e[1] for e in events)
