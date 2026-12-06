@@ -4,9 +4,9 @@ addon.EnregistrerGuide([=[
 [D Fabrication, maîtres et paliers 1 à 300. Les paliers suivent la compétence du personnage.]
 [GA Forever]
 Ouvre Aide → Ingénierie à l’atelier. Ton chapitre de quêtes reste ouvert. Suis ta compétence jusqu’à 85 pour fabriquer le leurre, puis jusqu’à 175 pour les grenades en fer.
-Apprends le métier lors de ton premier passage à Hurlevent. Sprite Jumpsprocket et Lilliam Sparkspindle se trouvent ensemble dans le quartier des Nains [L61.9,30.6 Stormwind City]. Prends un marteau de forgeron chez le marchand de fournitures et garde-le dans ton sac. [SK Engineering 1]
+Apprends le métier chez Fée Dérailleur (Sprite Jumpsprocket) dans le quartier des Nains de Hurlevent [L61.9,30.6 Stormwind City]. Prends un marteau de forgeron chez le marchand de fournitures et garde-le dans ton sac. [SK Engineering 1]
 Pour les matières premières, utilise ton stock, l’HV, un échange ou ton reroll. Compare le prix des composants déjà fabriqués à celui des matières si tu veux uniquement produire tes consommables.
-Compétence 1–30. Prépare de la poudre d’explosion basique avec les pierres brutes, une par fabrication. Garde la poudre pour tes bombes. [SK Engineering 30]
+Compétence 1–30. Avec 19 pierres brutes, fabrique 19 poudres d’explosion basiques pour atteindre 20. Si tu as pris l’initiation de Sam Salsepareille, rends-la à Fée Dérailleur pour apprendre le Robot vendeur de composants. Continue la poudre jusqu’à 30 et garde-la pour tes bombes. [SK Engineering 30]
 30–50. Fabrique des poignées de boulons en cuivre avec une barre de cuivre par poignée. Garde-les pour les bombes, les modulateurs et les leurres. [SK Engineering 50]
 Dès le niveau de personnage 10 et Ingénierie 50, apprends Compagnon chez Lilliam Sparkspindle à Hurlevent. Ton plafond passe à 150. À Forgefer, Trixie Quikswitch enseigne aussi ce rang.
 50–65. Fabrique une seule clé plate avec six barres de cuivre et conserve-la. Continue avec les bombes grossières en cuivre à l’enclume. Chaque fabrication consomme une barre de cuivre, une poignée de boulons, deux poudres basiques et une étoffe de lin. [SK Engineering 65]

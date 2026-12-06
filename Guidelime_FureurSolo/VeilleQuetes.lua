@@ -153,6 +153,7 @@ end
 local livraisons = {
     [59] = "Apporte le jeton de Dughan à Sara Timberlain au camp de bûcherons du val d’Est.",
     [1097] = "Parle à Grimand Elmore au quartier des Nains, en allant chez Fée Dérailleur.",
+    [1666] = "Rends visite au maréchal Haggard au manoir du val d’Est. Sara habite dans le même camp.",
     [353] = "Remets le colis de Grimand à Foudrepique à l’étage de la station d’Algaz.",
     [1338] = "Remets la commande de Foudrepique à Furen au quartier des Nains de Hurlevent.",
     [6661] = "Attire cinq rats avec la flûte de Monty sur le quai côté Forgefer.",
