@@ -323,6 +323,8 @@ def check_first_darkshore_visit(chapters, ordered):
     if any("[QA1002]" in row for row in lines):
         raise ValueError(f"{file}: the optional beach hunt ends at Buzzbox 411")
     check_buzzbox_411(file, lines)
+    if not any("[QA97914]" in row for row in lines):
+        raise ValueError(f"{file}: Expanding Horizons must be collected during the first visit")
     # Check the arrival against all visible steps, including the optional
     # stop at Wizbang. The Ameth'Aran quests share the trip for the tablets.
     groups = (("[QA963]", "[QA983]", "[QA3524]", "[P Auberdine]", "[QA98025]"),
@@ -499,6 +501,10 @@ def main():
     check_tram_transition(ordered)
     check_first_darkshore_visit(chapters, ordered)
     check_required_dungeons(ordered)
+    courier = chapter_interval(ordered, "[QA97914]", "[QT97926]")
+    actions = [f"Q{a}{q}" for _, _, row in courier for a, q in QUEST.findall(row) if q in ("97914", "97926")]
+    if actions != ["QA97914", "QT97914", "QA97926", "QT97926"]:
+        raise ValueError(f"Courier order incorrect: {actions}")
     check_dun_morogh_drops(chapters, ordered)
     # The old Loch supplement stays available by name exclusively for upgrades.
     legacy = chapters.pop("12-18 Renfort au Loch Modan", None)

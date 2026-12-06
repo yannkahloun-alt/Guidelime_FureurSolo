@@ -26,6 +26,7 @@ Dans la partie est d’Auberdine, prends le piège de Tharnariun pour capturer u
 [O][A IT6948<0]En allant de Terenthis à Thundris, parle à Gorbold Steelhand pour rendre « Business in Auberdine » [L38.1,41.2 Darkshore]. Garde la visite des deux épaves pour plus tard. [QT97894]--OnLoad,OnStepUpdate>>VerifierLivraisonAuberdine,rendu
 Au nord du village, prends l’enquête sur Bashal’Aran chez Thundris [G37.4,40.1,12 Darkshore]. [QA954]
 Avant de quitter Thundris, prends aussi « Les outils des Bien-nés » [G37.4,40.1,12 Darkshore]. Ramasse les reliques sur les fantômes en allant d’une tablette à l’autre à Ameth’Aran. Si tu croises Anaya en chemin, tue-la et prends son pendentif. [QA958]
+Chez Thundris, prends « Expanding Horizons » pour Baros Alexston à Hurlevent [G37.4,40.1,12 Darkshore]. Niveau 13 minimum ; si tu es encore 12, finis ton niveau avant le dernier passage chez Thundris. [QA97914]
 [OC][A IT5385<6]En allant vers la créature échouée, tue les *clampants des marées pygmées* que tu croises sur la plage [L35.9,48.3 Darkshore]. Ramasse leurs pattes. Si tu en as moins de six à la carcasse, poursuis la reconnaissance des furbolgs. [QC983]--OnLoad,OnStepUpdate>>VerifierBigobox,collecte
 Sors par la plage au sud d’Auberdine. Écarte le murloc le plus proche et fouille la grande créature échouée au bord de l’eau pour son os [G36.4,50.9,12 Darkshore]. [QC3524]
 De la grève, remonte vers les arbres à l’est. Approche le camp des furbolgs Noirbois jusqu’à ce que la reconnaissance des furbolgs se valide [G39.0,54.1,25 Darkshore]. [QC984]

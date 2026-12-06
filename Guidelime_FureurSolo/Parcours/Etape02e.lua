@@ -5,6 +5,8 @@ addon.EnregistrerGuide([=[
 [GA Human,Warrior,Forever]
 [NX 15-16 Salle des Thanes]
 [GG OFF][GL OFF]
+En rentrant de Sombrivage, rends « Expanding Horizons » à Baros Alexston [G57.7,47.9,12 Stormwind City]. [QT97914]
+Prends « Making Do » chez Baros [G57.7,47.9,12 Stormwind City]. Garde sa réponse jusqu’au passage obligatoire à Auberdine pour les Ruines de Lordaeron au niveau 20. [QA97926]
 Rejoins Dungar, le maître des griffons de Hurlevent [G71.0,72.5,12 Stormwind City][C]. Si tu découvres son relais, reparle-lui pour ouvrir la carte des vols.
 Prends le vol pour Comté-du-Lac chez Dungar [L71.0,72.5 Stormwind City][F Lakeshire][C]. Si le vol est inaccessible, suis la route de Comté-de-l’Or vers le camp de bûcherons du val d’Est.
 Depuis le griffon des Carmines, suis la route vers Elwynn par les Trois chemins. Au val d’Est, parle au maréchal Haggard dans le manoir à l’est du camp [G84.6,69.4,12 Elwynn Forest]. [QT1666]

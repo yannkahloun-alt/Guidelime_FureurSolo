@@ -171,6 +171,8 @@ end
 -- Pour ces étapes, la couleur du journal ne mesure aucun combat à livrer.
 local livraisons = {
     [97894] = "Dès le niveau 13, Borgus te confie cette livraison au quartier des Nains. Parle à Gorbold en passant chez Thundris à Auberdine.",
+    [97914] = "Prends chez Thundris au niveau 13 et rends à Baros à Hurlevent après Sombrivage.",
+    [97926] = "Prends chez Baros à Hurlevent. Rends à Thundris durant le transit obligatoire par Auberdine vers Lordaeron au niveau 20 pour la sacoche de composants.",
     [59] = "Apporte le jeton de Dughan à Sara Timberlain au camp de bûcherons du val d’Est.",
     [1097] = "Parle à Grimand Elmore au quartier des Nains, en allant chez Fée Dérailleur.",
     [1666] = "Rends visite au maréchal Haggard au manoir du val d’Est. Sara habite dans le même camp.",
@@ -194,6 +196,7 @@ for etape, quetes in pairs({
     ["Vagash"] = {314},
     ["la chasse aux espions de Farsen"] = {96408, 96392, 96390},
     ["la salle des Thanes"] = {96394, 96395, 96403, 98423},
+    ["les courriers entre Sombrivage et Hurlevent"] = {97914, 97926},
     ["le premier passage à Sombrivage"] = {3524, 4681, 4722, 4723, 4811, 4812, 4813, 984, 985, 4761, 4762, 954, 955, 956, 958, 963, 2118, 2138, 953, 98025},
     ["le circuit du Loch Modan"] = {224, 237, 263, 267, 1339, 307, 436, 297, 298, 257, 258, 385, 86758, 2039, 2038, 250, 199, 301},
     ["les ruines de Lordaeron"] = {95250, 95195, 95189, 92415, 95161, 3765},

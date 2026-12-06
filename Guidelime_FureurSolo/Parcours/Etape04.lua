@@ -12,6 +12,7 @@ Chez Ilsa Corbin, en Vieille ville [G80.4,59.8,12 Stormwind City], apprends *Amb
 Au Parc, près du puits de lune [G36.2,67.6,15 Stormwind City], prends « La dépravation au loin » chez Argos Nightwhisper. S’il manque au Parc, cherche-le aussi sur le quai d’Auberdine en gagnant le port. Si tu as déjà commencé « Recherches sur la corruption », passe le courrier et son rendu. [QA3765]
 Au port de Hurlevent, prends le bateau pour *Auberdine* [G21.8,56.9,15 Stormwind City]. [C]
 À Auberdine, quitte la jetée et porte le message d’Argos à son frère *Gershala Nightwhisper* [G38.4,43.0,12 Darkshore]. Laisse la suite pour Brassenoire. [QT3765]
+Avant de reprendre le bateau, rapporte « Making Do » à Thundris [G37.4,40.1,12 Darkshore]. Récupère la *Shipwright’s Satchel*, une sacoche de composants. [QT97926]
 À Auberdine, change de bateau sur la jetée sud [G32.3,44.1,15 Darkshore]. Reste à bord à Menethil et descends à *Austrivage*, l’escale suivante. [C]
 À Austrivage, parle à Darla Harris au nord du village [G49.3,52.3,12 Hillsbrad Foothills] pour découvrir le griffon. Si tu le connais déjà, coche cette étape. [P Southshore]
 Depuis Austrivage, remonte la route vers les champs de Hautebrande, puis contourne Dalaran pour atteindre le lac Lordamere. Nage vers le nord, en direction des remparts. Contourne-les par l’extérieur jusqu’à la grande porte qui fait face à Brill.
