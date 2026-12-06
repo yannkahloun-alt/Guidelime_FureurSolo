@@ -16,8 +16,7 @@ Sur le chemin de l’auberge, montre les huit fournitures à Alba [G52.5,53.1,12
 Alba t’envoie chez l’ingénieure du quartier des Nains à Hurlevent [G52.5,53.1,12 Westfall]. Garde de la poudre d’explosion basique et un peu de lin pour sa commande. [QA92748]
 Si tu as déjà cinq flasques d’huile, passe au phare. Prends la commande du capitaine Grayson avec les cinq flasques sur toi. [O][L30.0,86.0 Westfall][QA103]
 Remets les cinq flasques directement à Grayson avant de repartir vers les Sentinelles. [O][L30.0,86.0 Westfall][QT103]
-Gryan te charge de trouver Wiley aux Carmines. [G56.3,47.5,15 Westfall][QA65]
-À la colline des Sentinelles, prends chez Thor le vol pour Comté-du-Lac [L56.5,52.6 Westfall][F Lakeshire][C]. Si le trajet est encore inconnu, rejoins Comté-du-Lac par la route qui traverse Elwynn.
+Pour « The Defias Brotherhood », acceptée chez Gryan dès la première milice au niveau 14–15, rejoins maintenant Wiley aux Carmines. À la colline des Sentinelles, prends chez Thor le vol pour Comté-du-Lac [L56.5,52.6 Westfall][F Lakeshire][C]. Si le trajet est encore inconnu, rejoins Comté-du-Lac par la route qui traverse Elwynn.
 À Comté-du-Lac, passe à la mairie rendre la réponse du général Marcus Jonathan au magistrat Solomon [G24.9,44.5,15 Redridge Mountains]. [QT121]
 À Comté-du-Lac, monte à l’étage de l’auberge et parle à Wiley le Noir [G21.4,45.4,12 Redridge Mountains]. [QT65]
 Prends la note de Wiley pour Gryan [G21.4,45.4,12 Redridge Mountains]. Garde-la pendant les courses autour du lac. [QA132]
