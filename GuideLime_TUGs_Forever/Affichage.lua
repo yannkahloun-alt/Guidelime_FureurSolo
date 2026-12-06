@@ -1,13 +1,5 @@
 local _, addon = ...
 local group = "Fureur solo - Forever"
--- Diagnostic léger : confirme quel paquet est effectivement chargé par le client.
-SLASH_FUREURSOLOVERSION1 = "/fureurversion"
-SlashCmdList["FUREURSOLOVERSION"] = function()
-    DEFAULT_CHAT_FRAME:AddMessage("Fureur Solo 1.6.17 - GuideLime_TUGs_Forever - Carmines : A Free Lunch, Messenger to Stormwind, Hilary's Necklace")
-    if IsAddOnLoaded and IsAddOnLoaded("Guidelime_FureurSolo") then
-        DEFAULT_CHAT_FRAME:AddMessage("ATTENTION : l'ancien addon Guidelime_FureurSolo est aussi charge. Supprime son dossier et redemarre le jeu.")
-    end
-end
 local activeGuide, previousMode, hookedHost
 local loggingOut = false
 local hookedBoxes = setmetatable({}, {__mode = "k"})
