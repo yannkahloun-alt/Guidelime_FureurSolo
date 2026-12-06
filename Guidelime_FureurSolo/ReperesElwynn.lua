@@ -1,5 +1,8 @@
 local _, addon = ...
-local chapter = "Fureur solo - Forever 6-12 Elwynn et Hurlevent"
+local chapters = {
+    ["Fureur solo - Forever 6-12 Elwynn et Hurlevent"] = true,
+    ["Fureur solo - Forever 12-18 Marche de l’Ouest et Carmines"] = true,
+}
 
 -- These travel steps gained a native hearth, bind or level condition in 1.4.3.
 local oldTravel = {
@@ -14,7 +17,7 @@ local function actionKey(text)
     local actions = {}
     for tag in text:gmatch("%[([^%]]+)%]") do
         if tag:match("^Q[ACT]%d") or tag:match("^CI%d") or tag:match("^SK ") or
-           tag:match("^XP%d") or tag:match("^LI") or tag == "H" or tag == "S" then
+           tag:match("^XP%d") or tag:match("^LI") or tag:match("^[PF] ") or tag == "H" or tag == "S" then
             actions[#actions + 1] = "[" .. tag .. "]"
         end
     end
@@ -26,7 +29,7 @@ local function actionKey(text)
     return text
 end
 
-local function reconnect(saved, steps)
+local function reconnect(saved, chapter, steps)
     local previous = saved and saved[chapter]
     if not previous then return end
     local updated, changed = {}, false
@@ -48,10 +51,11 @@ local function reconnect(saved, steps)
 end
 
 -- GuideLime matches saved skips and notes against the complete source line,
--- including its old coordinates. Reconnect only this chapter, at registration,
+-- including its old coordinates. Reconnect the affected chapters at registration,
 -- before GuideLime loads the active guide or reads the saved row numbers.
 function addon.RaccorderReperesElwynn(guide)
-    if guide.name ~= chapter then return end
+    local chapter = guide.name
+    if not chapters[chapter] then return end
     local progress = GuidelimeDataChar and GuidelimeDataChar.progress
     local notes = GuidelimeData and GuidelimeData.notes
     if not ((progress and progress[chapter]) or (notes and notes[chapter])) then return end
@@ -68,6 +72,6 @@ function addon.RaccorderReperesElwynn(guide)
         local key = "[LI" .. guide.next[1] .. "]"
         if steps[key] == nil then steps[key] = {line = guide.lines} end
     end
-    reconnect(progress, steps)
-    reconnect(notes, steps)
+    reconnect(progress, chapter, steps)
+    reconnect(notes, chapter, steps)
 end

@@ -151,6 +151,7 @@ end
 
 -- Pour ces étapes, la couleur du journal ne mesure aucun combat à livrer.
 local livraisons = {
+    [1097] = "Parle à Grimand Elmore au quartier des Nains, en allant chez Fée Dérailleur.",
     [91740] = "Porte la tête de Coassie à Merell Ross, dans la tour de la Crête.",
     [61] = "Apporte le colis de William à Morgan Pestle dans le quartier commerçant de Hurlevent.",
     [40] = "Porte le message de Remy à Dughan, de l’autre côté du carrefour.",

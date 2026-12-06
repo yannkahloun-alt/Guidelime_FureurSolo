@@ -70,7 +70,25 @@ def load_prerequisites(quest_ids):
     return {int(quest): groups for quest, groups in data["prerequisites"].items()}
 
 
-def validate(events, required_only, requirements, pickup_windows=()):
+def alternate_item_pickups(chapters):
+    """Adjacent offers for the same quest can cover complementary inventory states."""
+    guard = re.compile(r"\[A IT(\d+)([<>])(\d+)\]")
+    pairs = set()
+    for file, _, _, _, lines in chapters.values():
+        for number, (first, second) in enumerate(zip(lines, lines[1:]), 1):
+            quest = QUEST.findall(first)
+            if len(quest) != 1 or quest[0][0] != "A" or QUEST.findall(second) != quest:
+                continue
+            a, b = guard.search(first), guard.search(second)
+            if not a or not b or a[1] != b[1] or a[2] == b[2]:
+                continue
+            greater, less = (a, b) if a[2] == ">" else (b, a)
+            if int(greater[3]) + 1 == int(less[3]):
+                pairs.add((f"{file}:{number}", f"{file}:{number + 1}"))
+    return pairs
+
+
+def validate(events, required_only, requirements, pickup_windows=(), alternate_pickups=()):
     open_quests = {}
     finished = set()
     issues = set()
@@ -89,10 +107,11 @@ def validate(events, required_only, requirements, pickup_windows=()):
                 issues.add(f"#{quest} taken at {here} before any alternative turn-in {alternatives}")
             # A required pickup can repeat a time-limited offer a player passed.
             # If already in the log, GuideLime completes that pickup immediately.
-            if quest in open_quests and (optional or open_quests[quest] not in pickup_windows):
-                issues.add(f"#{quest} taken again at {here}; already taken at {open_quests[quest]}")
-            else:
-                open_quests[quest] = here
+            previous = open_quests.get(quest)
+            if previous and (previous, here) not in alternate_pickups:
+                if optional or previous not in pickup_windows:
+                    issues.add(f"#{quest} taken again at {here}; already taken at {previous}")
+            open_quests[quest] = here
         elif quest not in open_quests:
             issues.add(f"#{quest} Q{action} at {here} has no earlier pickup")
         elif action == "T":
@@ -133,8 +152,18 @@ def check_elwynn_waypoints(addon):
     fire = lines[min(pickups) - 1]
     if not all(tag in fire for tag in ("[A Softcore]", "[OC]", "[L64.5,56.6 Elwynn Forest]")):
         raise ValueError(f"{path.name}: the optional Softcore shortcut must expire at the first Eastvale pickup")
+    # The eastern loop ends at the flight master. The report anchors the
+    # hearth step even if the player already gave William his candles.
+    eastern_loop = ("[QC91733,3]", "[QC88]", "[QT91724]", "[QT52]", "[QA39]",
+                    "[QT91733]", "[QT91740]", "[P Lakeshire]", "[H][C]", "[QT39]")
+    offset = 0
+    for tag in eastern_loop:
+        at = text.find(tag, offset)
+        if at < 0:
+            raise ValueError(f"{path.name}: eastern loop missing or out of order at {tag}")
+        offset = at + len(tag)
     coordinate = re.compile(r"([GL])(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)(?:,(\d+))? "
-                            r"(Elwynn Forest|Stormwind City|Westfall)")
+                            r"(Elwynn Forest|Stormwind City|Westfall|Redridge Mountains)")
     total = 0
     for number, line in enumerate(lines, 1):
         optional = "[O]" in line or "[OC]" in line
@@ -185,6 +214,7 @@ def main():
     chapters = load_chapters(args.addon)
     pickup_windows = {f"{file}:{number}" for file, _, _, _, lines in chapters.values()
                       for number, line in enumerate(lines, 1) if "[OC]" in line and "[QA" in line}
+    alternate_pickups = alternate_item_pickups(chapters)
     starts = [name for name, chapter in chapters.items() if chapter[1] == 1]
     if len(starts) != 1:
         raise ValueError("Expected one level-1 entry chapter")
@@ -199,7 +229,7 @@ def main():
         seen_chapters.update(path)
         quest_ids.update(e[1] for e in events)
         for mode, only_required in (("all pickups", False), ("required steps only", True)):
-            for issue in validate(events, only_required, requirements, pickup_windows):
+            for issue in validate(events, only_required, requirements, pickup_windows, alternate_pickups):
                 issues[issue].add(mode)
     if set(chapters) != seen_chapters:
         raise ValueError("Unreachable chapters: " + ", ".join(sorted(set(chapters) - seen_chapters)))
