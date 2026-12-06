@@ -5,6 +5,8 @@ addon.EnregistrerGuide([=[
 [GA Human,Warrior,Forever]
 [NX 18-20 La Confrérie défias et les Carmines]
 [GG OFF][GL OFF]
+À Forgefer, avant le vol pour Thelsamar, passe chez Gnoarn à Brikabrok [G69.2,50.5,15 Ironforge]. Prends « Find Bingles » pour la livraison prévue sur la rive du Loch, même si tu as déjà terminé HoT. Si la quête a déjà été rendue, passe cette étape. [QA2039]
+Chez le même Gnoarn, prends « Speak with Shoni » (ou « Allez voir Shoni », niveau 15 minimum) [G69.2,50.5,15 Ironforge]. Tu la rendras à Shoni à Hurlevent pendant la préparation des Mortemines, indépendamment de HoT. Si tu l'as déjà terminée, passe cette étape. [QA2041]
 À la Grande Forge, rejoins Gryth [G55.5,47.7,12 Ironforge][C]. Si tu découvres son relais, reparle-lui pour ouvrir la carte des vols.
 Prends le griffon pour Thelsamar [L55.5,47.7 Ironforge][F Thelsamar][C]. Si le trajet manque, sors de Forgefer, traverse Dun Morogh vers l’est et passe par la porte Sud.
 À Thelsamar, prends chez Jern le message pour les fouilles de Baguefer [G37.2,47.4,15 Loch Modan]. [QA436]

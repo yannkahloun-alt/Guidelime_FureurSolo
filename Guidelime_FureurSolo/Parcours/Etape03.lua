@@ -6,8 +6,7 @@ addon.EnregistrerGuide([=[
 [NX 16-18 Loch Modan et le barrage]
 [GG OFF][GL OFF]
 Si tu as déjà terminé la *Salle des Thanes* avant la chaîne « Dungar Longdrink », ne retourne pas dans ce donjon. Les courriers Osric → Dungar → Lewis peuvent être terminés séparément ; poursuis ensuite au second Loch Modan. [LI 16-18 Loch Modan et le barrage]
-Si tu ne l'as pas faite, monte un groupe de cinq pour la *salle des Thanes (HoT)*. La carte sombrefer sert uniquement à la quête de la tête de Durgen. Chez Thor à la colline des Sentinelles, prends le griffon pour Forgefer. Si Forgefer est inaccessible, vole à Hurlevent et prends le tram au quartier des Nains. À Brikabrok, demande à Gnoarn « Allez voir Shoni » [G69.2,50.5,15 Ironforge]. Cette livraison prépare les Mortemines. Si tu as déjà pris la quête de Shoni « Assaut souterrain », coche cette étape. [QA2041]
-Chez Gnoarn à Brikabrok [G69.2,50.5,15 Ironforge], prends aussi le message pour Bingles. Tu le trouveras au bord du Loch. Si tu as déjà pris « Les fournitures perdues de Bingles », coche cette ligne. [QA2039]
+Si tu ne l'as pas faite, monte un groupe de cinq pour la *salle des Thanes (HoT)*. La carte sombrefer sert uniquement à la quête de la tête de Durgen. Chez Thor à la colline des Sentinelles, prends le griffon pour Forgefer. Si Forgefer est inaccessible, vole à Hurlevent et prends le tram au quartier des Nains. Les courriers de Gnoarn sont traités dans le chapitre suivant, au départ pour le Loch Modan : concentre-toi ici sur le donjon. [C]
 Depuis la Grande Forge, dirige-toi vers la salle du trône [G44.6,49.2,15 Ironforge][C]. Une fois sous l’arche, prends la porte ouverte immédiatement à gauche et descends dans le Vieux Forgefer.
 Au-dessus de la porte du donjon, accepte « Les morts sans repos » auprès d’Afadra [G33.6,48.6,18 Ironforge]. [QA96394]
 Sur le pont devant le portail, prends « Précieux héritages » auprès de Thom Filch [G32.6,44.6,15 Ironforge]. Entre avec le groupe. [QA96403]
