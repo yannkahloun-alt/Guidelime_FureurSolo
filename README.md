@@ -4,6 +4,8 @@ Guide de progression du niveau 1 au niveau 60 sur WoW Forever, pour un guerrier 
 
 Le parcours privilégie les chasses à compteur fixe sur des ennemis verts, les livraisons et les objets à emplacement connu. Les boucles facultatives indiquent ce que débloque un prérequis gris ou une collecte longue. Pour Dunston, par exemple, le guide explique le détour des peaux de lions avant de proposer la masse.
 
+Au premier passage à Comté-de-l’Or, le chapitre 6–12 passe par le feu de Sam Salsepareille, les maîtres de Cuisine, de Secourisme et de Pêche et le marchand de cannes. Il revient chez Sam après les apprentissages pour ses quêtes de camping, puis chez chaque maître pour la remise. L’initiation d’Ingénierie s’insère dans les trajets à Hurlevent.
+
 ## Installation
 
 1. Installe GuideLime et Questie pour WoW Forever, puis ferme le jeu.
@@ -24,6 +26,6 @@ Les commandes `/armesfury`, `/quetesfury`, `/sacguide` et `/retourfury` restent 
 
 ## Vérification du parcours
 
-Depuis la racine du dépôt, exécute `python3 tools/audit_route.py`. L’audit parcourt les liens entre chapitres et les détours, contrôle les prises et remises dans l’ordre de jeu, puis les prérequis positifs (tous nécessaires ou au moins un) du jeu de données Forever. Il rejoue chaque chemin avec les étapes facultatives, puis avec les seules étapes obligatoires. Dans la version 1.3.1, ce contrôle couvre 302 quêtes et 16 combinaisons de détours.
+Depuis la racine du dépôt, exécute `python3 tools/audit_route.py`. L’audit parcourt les liens entre chapitres et les détours, contrôle les prises et remises dans l’ordre de jeu, puis les prérequis positifs (tous nécessaires ou au moins un) du jeu de données Forever. Il rejoue chaque chemin avec les étapes facultatives, puis avec les seules étapes obligatoires. Dans la version 1.4.0, ce contrôle couvre 307 quêtes et 16 combinaisons de détours.
 
 L’option `--show-forecasts` signale les remises qui pourraient devenir grises vers la borne haute d’un chapitre selon le barème historique. En jeu, `/quetesfury` consulte la couleur de la quête pour le personnage courant quand le client la fournit.
