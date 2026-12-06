@@ -118,10 +118,21 @@ def check_elwynn_waypoints(addon):
     text = path.read_text(encoding="utf-8")
     if "[GG OFF]" not in text or "[GL OFF]" not in text:
         raise ValueError(f"{path.name}: automatic coordinates can override the authored route")
+    lines = text.splitlines()
+    # Both travel options join at the camp. Taking the mine quest after
+    # visiting Jasperlode passes the general quest audit but costs a return trip.
+    pickups = [i for i, line in enumerate(lines) if "[QA5545]" in line or "[QA91732]" in line]
+    bridge = next((i for i, line in enumerate(lines) if "[QT35]" in line), -1)
+    mine = next((i for i, line in enumerate(lines) if "[QC76]" in line), -1)
+    if len(pickups) != 2 or not (0 < min(pickups) <= max(pickups) < bridge < mine):
+        raise ValueError(f"{path.name}: take both Eastvale quests before Thomas and the mine")
+    fire = lines[min(pickups) - 1]
+    if not all(tag in fire for tag in ("[A Softcore]", "[OC]", "[L64.5,56.6 Elwynn Forest]")):
+        raise ValueError(f"{path.name}: the optional Softcore shortcut must expire at the first Eastvale pickup")
     coordinate = re.compile(r"([GL])(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)(?:,(\d+))? "
                             r"(Elwynn Forest|Stormwind City|Westfall)")
     total = 0
-    for number, line in enumerate(text.splitlines(), 1):
+    for number, line in enumerate(lines, 1):
         optional = "[O]" in line or "[OC]" in line
         gotos = 0
         for raw in re.findall(r"\[([GL](?=[\d,])[^\]]*)\]", line):

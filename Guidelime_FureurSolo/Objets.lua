@@ -78,6 +78,7 @@ addon.objets = {
     [11834] = {"quest", 4504}, -- Super Sticky Tar
     [12366] = {"quest", 3783}, -- Thick Yeti Fur
     [12367] = {"quest", 977}, -- Pristine Yeti Horn
+    [13872] = {"quest", 5545}, -- Bundle of Wood
     [18959] = {"quest", 7728}, -- Smithing Tuyere
     [18960] = {"quest", 7728}, -- Lookout's Spyglass
     [20519] = {"quest", 8365}, -- Southsea Pirate Hat
