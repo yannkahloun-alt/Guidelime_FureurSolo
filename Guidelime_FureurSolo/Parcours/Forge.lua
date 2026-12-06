@@ -1,0 +1,15 @@
+local _, addon = ...
+addon.EnregistrerGuide([=[
+[N Forge pour le guerrier]
+[D Commande à ton autre personnage • armes à une main, pierres et composants par exemplaire.]
+[GA Forever]
+Sur le forgeron, prépare une expédition par palier et envoie-la au guerrier. Les niveaux indiqués sont ceux du porteur. Les composants couvrent un exemplaire, à doubler uniquement si tes deux mains ont réellement besoin du même remplacement.
+*Niveau 4 • Épée courte en cuivre*, objet 2847. Forge 25, maître de métier. 6 barres de cuivre, 1 catalyseur léger et 2 étoffes de lin. 5,4 DPS. Une seule suffit avec le bouclier. Si tu as déjà une bonne arme enchantée, garde tes barres.
+*Niveaux 19–20 • Épée courte en bronze*, objet 2850. Forge 95, maître de métier. 5 barres de bronze, 4 catalyseurs légers et 2 cuirs moyens. 12,2 DPS. Prépare la deuxième main avant la visite au maître guerrier du niveau 20. Garde ta meilleure arme équipée si elle dépasse déjà ce palier.
+*Niveau 27 • Épée courte en fer trempé*, objet 3849. Forge 135. Les plans sont vendus à Hurlevent par la marchande de fournitures de forge, et à Baie-du-Butin par Jutak. 6 barres de fer, 2 catalyseurs puissants, 1 silex à aiguiser lourd, 2 pierres de lune inférieures et 3 cuirs lourds. 16,7 DPS. Elle peut remplacer la plus faible de tes deux armes.
+*Niveaux 37–44 • Récompenses des Rives Claires.* Compare le Couperet de Kurty et la Découpeuse du Crépuscule à tes armes avant toute commande en mithril. Puis compare l’Écrase-Ogre de Dunston, la masse obtenue en extérieur. Le parcours te conduit à ces remises.
+*Niveau 41 • Grande masse noire*, objet 7945. Forge 205, recette de maître. 16 barres de mithril, 1 perle noire, 4 gemmes « Œil ténébreux », 1 silex à aiguiser solide et 2 cuirs épais. 27,3 DPS. Je la réserverais à une deuxième main à la traîne, surtout si ton forgeron a déjà la perle. Si tes récompenses suffisent, garde le mithril pour tes composants d’ingénierie.
+*Niveau 50 • Courroux de l’aube (Dawn’s Edge)*, objet 12774. Hache à une main, 36,4 DPS, liée quand équipée. Pour la fabriquer, ton forgeron doit être maître fabricant de haches, avoir Forge 250 et connaître les plans. Pour la porter, ton guerrier a besoin du niveau 50 et du maniement des haches à une main. Compte 30 barres de thorium, 4 barres de thorium enchanté, 4 rubis étoilés, 4 saphirs bleus, 2 silex à aiguiser denses et 4 cuirs robustes. Vu les gemmes, compare aux deux armes que tu portes avant de la commander.
+*Pierres pour les deux mains.* Envoie des pierres à aiguiser pour les épées, haches et dagues, des pierres de lest pour les masses. Mets une pierre sur chaque arme qui peut la recevoir. Ce sont des améliorations temporaires. Les silex à aiguiser des recettes sont des composants de fabrication distincts.
+À partir du niveau 15, les pierres à aiguiser lourdes sont un envoi simple si ton forgeron a de la pierre lourde. Aux niveaux supérieurs, ouvre l’infobulle de la pierre solide puis dense pour vérifier son niveau requis et le coût. Réapprovisionne au courrier de tes arrêts plutôt que de revenir en capitale.
+]=], "Fureur solo - Forever")
