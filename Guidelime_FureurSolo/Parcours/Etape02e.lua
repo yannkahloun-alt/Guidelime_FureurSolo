@@ -10,7 +10,14 @@ Prends « Making Do » chez Baros [G57.7,47.9,12 Stormwind City]. Garde sa répo
 Chez Baros Alexston, prends aussi « Humble Beginnings » : récupère sa boussole dans le coffre de l’ancienne ferme Alexston, à l’ouest de la colline des Sentinelles [G57.7,47.9,12 Stormwind City]. [QA399]
 Rejoins Dungar, le maître des griffons de Hurlevent [G71.0,72.5,12 Stormwind City][C]. Si tu découvres son relais, reparle-lui pour ouvrir la carte des vols.
 Prends le vol pour Comté-du-Lac chez Dungar [L71.0,72.5 Stormwind City][F Lakeshire][C]. Si le vol est inaccessible, suis la route de Comté-de-l’Or vers le camp de bûcherons du val d’Est.
-Depuis le griffon des Carmines, suis la route vers Elwynn par les Trois chemins. Au val d’Est, parle au maréchal Haggard dans le manoir à l’est du camp [G84.6,69.4,12 Elwynn Forest]. [QT1666]
+À Comté-du-Lac, prends le déjeuner du garde Parker chez Darcy, au rez-de-chaussée de l’auberge [G21.5,44.3,15 Redridge Mountains]. [QA129]
+À la mairie de Comté-du-Lac, prends « Messenger to Stormwind » auprès du magistrat Solomon. Tu porteras son rapport lors de notre passage déjà prévu à Hurlevent [G24.9,44.5,15 Redridge Mountains]. [QA120]
+Au bord du lac, prends « Hilary's Necklace » auprès de Shawn [G24.2,53.6,15 Redridge Mountains]. [QA3741]
+Dans les eaux peu profondes devant Comté-du-Lac, cherche le monticule de boue brillant. Examine-le pour retrouver le collier ; longe d’abord les berges et évite les créatures aquatiques [G29.0,53.4,35 Redridge Mountains]. [QC3741]
+Reviens sur la berge auprès d’Hilary et rends-lui son collier [G24.1,53.6,15 Redridge Mountains]. [QT3741]
+Sur la route du sud-ouest, apporte le déjeuner au garde Parker aux Trois chemins [G10.4,71.3,12 Redridge Mountains]. [QT129]
+Chez Parker, prends « Visit the Herbalist » pour notre prochain passage à Comté-du-Lac : ne fais pas d’aller-retour maintenant [G10.4,71.3,12 Redridge Mountains]. [QA130]
+Depuis les Trois chemins, suis la route vers Elwynn. Au val d’Est, parle au maréchal Haggard dans le manoir à l’est du camp [G84.6,69.4,12 Elwynn Forest]. [QT1666]
 Chez Haggard, prends « Jack Dent-Morte » [G84.6,69.4,12 Elwynn Forest]. Il veut récupérer sa plaque. [QA1667]
 Au sud-est du manoir, attire les gardes isolés, puis tue *Jack Dent-Morte*, niveau 11. Prends sa clé et ouvre le coffre dans son camp [G89.3,78.9,15 Elwynn Forest] pour récupérer la plaque. [QC1667]
 Rapporte la plaque à Haggard dans le manoir [G84.6,69.4,12 Elwynn Forest]. Compare l’arme proposée à ta main droite. Sa dague peut aussi servir en main gauche quand tu apprendras Ambidextrie. [QT1667]
@@ -30,7 +37,9 @@ Sur le chemin de la colline des Sentinelles, fais un détour vers la ferme Alexs
 Monte à la tour prendre la lettre de l’intendant Lewis [G56.8,47.3,14 Westfall]. [QA6181]
 Descends voir Thor, le maître des griffons [G56.5,52.6,12 Westfall]. Découvre le trajet et remets-lui la lettre. [QT6181]
 Prends chez Thor [G56.5,52.6,12 Westfall] le message pour Osric. Reparle à Thor pour acheter le vol vers Hurlevent. [QA6281]
-Depuis l’arrivée des griffons à Hurlevent [L71.0,72.5 Stormwind City], gagne l’armurerie de la Vieille ville. Donne le message à Osric Strang [G77.2,61.0,12 Stormwind City]. [QT6281]
+Depuis l’arrivée des griffons à Hurlevent [L71.0,72.5 Stormwind City], remets le rapport de Solomon au général Marcus Jonathan, à l’entrée de la ville [G69.2,82.7,12 Stormwind City]. [QT120]
+Prends la réponse de Marcus Jonathan pour le magistrat Solomon. Tu la rendras lors de notre prochain passage à Comté-du-Lac [G69.2,82.7,12 Stormwind City]. [QA121]
+Gagne ensuite l’armurerie de la Vieille ville. Donne le message à Osric Strang [G77.2,61.0,12 Stormwind City]. [QT6281]
 Avant de quitter l’armurerie, prends la caisse d’Osric pour le maître des griffons [G77.2,61.0,12 Stormwind City]. [QA6261]
 [OC]Si tu as atteint le niveau 14, passe chez Ilsa Corbin, juste à côté de l’armurerie [L80.4,59.8 Stormwind City]. Apprends *Cri démoralisant* et *Revanche* pour la salle des Thanes.
 [O][A Engineering20]Au quartier des Nains, rends l’initiation à Fée Dérailleur [L61.9,30.6 Stormwind City] pour apprendre à fabriquer le *Robot vendeur de composants*. [QT97918]
