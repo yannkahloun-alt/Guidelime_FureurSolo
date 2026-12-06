@@ -17,6 +17,7 @@ Dans les eaux peu profondes devant Comté-du-Lac, cherche le monticule de boue b
 Reviens sur la berge auprès d’Hilary et rends-lui son collier [G24.1,53.6,15 Redridge Mountains]. [QT3741]
 Sur la route du sud-ouest, apporte le déjeuner au garde Parker aux Trois chemins [G10.4,71.3,12 Redridge Mountains]. [QT129]
 Chez Parker, prends « Visit the Herbalist » pour notre prochain passage à Comté-du-Lac : ne fais pas d’aller-retour maintenant [G10.4,71.3,12 Redridge Mountains]. [QA130]
+Toujours chez Parker, prends « Encroaching Gnolls ». Garde le message pour le remettre à Feldon lors de notre retour aux Carmines vers le niveau 18–20 ; ne remonte pas au pont maintenant [G10.4,71.3,12 Redridge Mountains]. [QA244]
 Depuis les Trois chemins, suis la route vers Elwynn. Au val d’Est, parle au maréchal Haggard dans le manoir à l’est du camp [G84.6,69.4,12 Elwynn Forest]. [QT1666]
 Chez Haggard, prends « Jack Dent-Morte » [G84.6,69.4,12 Elwynn Forest]. Il veut récupérer sa plaque. [QA1667]
 Au sud-est du manoir, attire les gardes isolés, puis tue *Jack Dent-Morte*, niveau 11. Prends sa clé et ouvre le coffre dans son camp [G89.3,78.9,15 Elwynn Forest] pour récupérer la plaque. [QC1667]
