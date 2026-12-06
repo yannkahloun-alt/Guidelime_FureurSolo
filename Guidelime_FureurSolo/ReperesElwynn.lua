@@ -5,10 +5,12 @@ local duskwood = "Fureur solo - Forever 18-23 Comté-du-Lac et Sombre-Comté"
 local oldLoch = "Fureur solo - Forever 12-18 Renfort au Loch Modan"
 local group = "Fureur solo - Forever "
 local abbey = group .. "1-6 Comté-du-Nord"
+local eastvale = group .. "8-10 Jaspe et le val d’Est"
+local mixed = group .. "10-11 Hurlevent et Dun Morogh"
 local sections = {
     "6-8 Comté-de-l’Or et Fondugouffre",
-    "8-10 Jaspe et le val d’Est",
-    "10-11 Hurlevent et Dun Morogh",
+    "8-10 Elwynn et Hurlevent",
+    "10-11 Forgefer et Dun Morogh",
     "10-12 Loch Modan et la vallée des Rois",
     "12-15 Haggard et la marche de l’Ouest",
     "15-16 Salle des Thanes",
@@ -20,7 +22,10 @@ local sections = {
 }
 -- Each former chapter occupies a contiguous set of pages. Two pages span
 -- the old chapter boundaries, at the first militia and the horseshoe delivery.
-local ranges = {[elwynn] = {1, 5}, [westfall] = {5, 8}, [duskwood] = {8, 11}}
+local ranges = {
+    [elwynn] = {1, 5}, [westfall] = {5, 8}, [duskwood] = {8, 11},
+    [eastvale] = {2, 2}, [mixed] = {2, 3},
+}
 local joins = {[5] = "[QA12]", [8] = "[QT118]"}
 local pages = {}
 local sectionNumber = {}
@@ -264,6 +269,40 @@ local function done(step, checked)
     return level and UnitLevel("player") >= tonumber(level)
 end
 
+local function isAction(step)
+    local header = step.text:match("^%[([A-Z]+) ")
+    return header ~= "N" and header ~= "NX" and header ~= "D" and header ~= "GA" and header ~= "GG"
+end
+
+local function startedDunMorogh(progress)
+    local rows = progress[pages[3].name] or {}
+    for _, step in ipairs(pages[3].steps) do
+        local id = tonumber(step.text:match("%[Q[ACT](%d+)"))
+        if id and (rewarded(id) or logContains(id)) then return true end
+        local row = rows[step.line]
+        if row and (row.skip or row.completed) and isAction(step)
+                and not step.text:find("[O]", 1, true) and not step.text:find("[OC]", 1, true)
+                and not step.text:find("[LI", 1, true) then return true end
+    end
+end
+
+-- A character could open the former mixed page directly. Keep its old start
+-- at Argus on this visit even if there is no saved Jaspe progress. Native
+-- chapter selection clears 'completed' and keeps the player's own skip flags.
+local function resumeAtCapital(progress)
+    local guide = pages[2]
+    local rows = progress[guide.name] or {}
+    for _, step in ipairs(guide.steps) do
+        if step.text:find("[QA1097]", 1, true) then break end
+        if isAction(step) and not done(step, rows[step.line]) then
+            local row = rows[step.line] or {stepText = step.text}
+            row.completed = true
+            rows[step.line] = row
+        end
+    end
+    progress[guide.name] = rows
+end
+
 -- The native client has no saved cursor. Locate the earliest unfinished
 -- compulsory action in the former active chapter, including quests that
 -- GuideLime completes directly from the journal without saving a checkbox.
@@ -273,11 +312,11 @@ local function resume(source)
     for i = range[1], range[2] - 1 do
         local guide = pages[i]
         local rows = progress[guide.name] or {}
-        local started = i ~= range[1] or not joins[i]
+        local opening = source == mixed and "[QA1097]" or joins[i]
+        local started = i ~= range[1] or not opening
         for _, step in ipairs(guide.steps) do
-            if not started and step.text:find(joins[i], 1, true) then started = true end
-            local header = step.text:match("^%[([A-Z]+) ")
-            if started and header ~= "N" and header ~= "NX" and header ~= "D" and header ~= "GA" and header ~= "GG" then
+            if not started and step.text:find(opening, 1, true) then started = true end
+            if started and isAction(step) then
                 if not done(step, rows[step.line]) then return guide.name end
             end
         end
@@ -338,12 +377,37 @@ local function split(progress, notes)
     transfer(notes, oldLoch, loch, true)
 end
 
+-- The last human errands and the tram used to open the Dun Morogh page.
+-- Its old entry link now falls immediately before Argus in the middle of
+-- Elwynn. Keep notes there without making its checkbox skip Argus's quest.
+local function moveCapital(progress, notes)
+    for _, source in ipairs({eastvale, mixed}) do
+        if (progress and progress[source]) or (notes and notes[source]) then
+            local index = sectionIndex(source)
+            if source == mixed then
+                local guide = pages[3]
+                index[link(sections[4])] = {guide = guide, line = guide.lines}
+            end
+            local oldLink = link(mixed:sub(#group + 1))
+            if source == eastvale then
+                for line, entry in pairs(progress and progress[source] or {}) do
+                    if actionKey(entry.stepText) == oldLink then progress[source][line] = nil end
+                end
+            end
+            transfer(progress, source, index, false, rewarded)
+            if source == eastvale then index[oldLink] = index["[QA1097]"] end
+            transfer(notes, source, index, true)
+        end
+    end
+end
+
 local function repairSingle(guide, progress, notes)
     local index = {}
     for _, step in ipairs(guide.steps or {}) do indexStep(index, step) end
     local nextTitle = guide.next and guide.next[1]
     if nextTitle then
         local old = guide.name == abbey and elwynn or guide.name == oldLoch and westfall
+            or guide == pages[1] and eastvale
         if old then
             for _, data in pairs({progress = progress, notes = notes}) do
                 replaceLink(data[guide.name], old:sub(#group + 1), nextTitle)
@@ -387,8 +451,13 @@ local function migrate()
     for i = 1, #sections do if not pages[i] then return end end
     -- Align existing 1.6.0 saves before merging any older rows whose page
     -- titles changed in 1.6.0. New keg and boss rows must start independently.
+    repairSingle(pages[1], progress, notes)
     repairSingle(pages[3], progress, notes)
+    -- Native GuideLime compares page length and cannot detect the Loch
+    -- turn-ins changing order on a page with the same number of steps.
+    repairSingle(pages[4], progress, notes)
     repairSingle(pages[6], progress, notes)
+    moveCapital(progress, notes)
     if pages.loch then keepLochNotes(pages.loch, notes) end
     for _, old in ipairs({elwynn, westfall, duskwood, oldLoch}) do
         if (progress and progress[old]) or (notes and notes[old]) then
@@ -398,7 +467,18 @@ local function migrate()
     end
     if pages.loch then repairSingle(pages.loch, progress, notes) end
     restoreDurgenKill(pages[6], progress)
-    if char and ranges[char.currentGuide] then char.currentGuide = resume(char.currentGuide) end
+    if char and ranges[char.currentGuide] then
+        local source = char.currentGuide
+        if source == mixed and startedDunMorogh(progress or {}) then
+            char.currentGuide = pages[3].name
+        else
+            char.currentGuide = resume(source)
+            if source == mixed and char.currentGuide == pages[2].name then
+                char.progress = progress or {}
+                resumeAtCapital(char.progress)
+            end
+        end
+    end
 end
 
 local waiting

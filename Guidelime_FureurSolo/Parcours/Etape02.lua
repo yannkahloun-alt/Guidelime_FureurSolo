@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 6-8 Comté-de-l’Or et Fondugouffre]
 [D Le lac de Cristal, les métiers, les fermes et la première mine de kobolds.]
 [GA Human,Warrior,Forever]
-[NX 8-10 Jaspe et le val d’Est]
+[NX 8-10 Elwynn et Hurlevent]
 [GG OFF][GL OFF]
 *Hurlevent.* Apprends Ingénierie au quartier des Nains. Mets de côté cuivre, pierre brute et lin. Ton forgeron peut envoyer les premières armes et pierres pour lames ou masses. Ouvre Aide → Ingénierie pour les recettes. [O]
 Sur le chemin de Comté-de-l’Or, quitte la route au feu de Sam Salsepareille [G45.0,63.3,15 Elwynn Forest]. Présente-toi à lui. [QT96627]

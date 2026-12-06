@@ -208,8 +208,8 @@ def check_elwynn_waypoints(ordered):
          "[QT96408]", "[QT96392]", "[QA96390]", "[QA433]", "[QA432]", "[QC96390]", "[QA96391]",
          "[QC432]", "[QC433]", "[QA95213]", "[QT95213]",
          "[QT432]", "[QT433]", "[QT96390]", "[QT96391]", "[QA96393]", "[QA419]", "[QT417]",
-         "[QA224]", "[QA267]", "[QC224,1]", "[XP11]", "[QC224,2]", "[QT224]",
-         "[QA237]", "[QT267]", "[P Thelsamar]", "[QA1339]", "[QT1339]", "[QT353]", "[QT307]",
+         "[QA224]", "[QA267]", "[QC224,1]", "[XP11]", "[QC224,2]", "[QC267]", "[QT267]",
+         "[QT224]", "[QA237]", "[P Thelsamar]", "[QA1339]", "[QT1339]", "[QT353]", "[QT307]",
          "[QA1338]", "[XP12]", "[H][C]", "[QT95065]", "[QT1338]", "[F Lakeshire]", "[QT1666]",
          "[QA1667]", "[QC1667]", "[QT1667]", "[QT59]", "[QA36]"),
     ):
@@ -219,6 +219,12 @@ def check_elwynn_waypoints(ordered):
             if at < 0:
                 raise ValueError(f"Early route: route action missing or out of order at {tag}")
             offset = at + len(tag)
+    # Two hand-ins in one visit: go straight to Rugelfuss when the teeth
+    # are ready, then turn in the first defense before accepting the next.
+    tower = chapter_interval(ordered, "[QC267]", "[QA237]")
+    if [QUEST.findall(line) for _, _, line in tower] != [
+            [("C", "267")], [("T", "267")], [("T", "224")], [("A", "237")]]:
+        raise ValueError("At the Valley of Kings tower, turn in eight teeth and the first defense before leaving")
     coordinate = re.compile(r"([GL])(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)(?:,(\d+))? "
                             r"(Elwynn Forest|Stormwind City|Westfall|Redridge Mountains|Ironforge|Dun Morogh|Loch Modan)")
     total = 0
@@ -244,6 +250,27 @@ def check_elwynn_waypoints(ordered):
         if not optional and any(int(q) != 6661 for _, q in QUEST.findall(line)) and gotos != 1:
             raise ValueError(f"{file}:{number}: expected one arrow target for this quest step")
     return total
+
+
+def check_tram_transition(ordered):
+    # Follow the playable route across chapter boundaries. The tram has no
+    # mapped interior: keep boarding in Stormwind and all of Monty's quest on
+    # the Ironforge side, then enter Loch Modan after the pilot's hand-in.
+    legs = defaultdict(list)
+    for file, _, line in chapter_interval(ordered, "[QC88]", "[QA224]"):
+        if QUEST.search(line) or re.search(r"\[G\d", line):
+            legs[file].append(line)
+    if len(legs) != 3:
+        raise ValueError("Expected three consecutive chapters for Elwynn, Dun Morogh and Loch Modan")
+    elwynn, dun_morogh, loch = legs.values()
+    books_returned = any("[QT91777]" in line for line in elwynn)
+    board_tram = re.search(r"\[G[^\]]+ Stormwind City\]\[C\]", elwynn[-1])
+    if not (books_returned and board_tram):
+        raise ValueError("Keep the abbey hand-in and the Stormwind tram entrance in the Elwynn chapter")
+    if "[QA6661]" not in dun_morogh[0] or "[QT417]" not in dun_morogh[-1]:
+        raise ValueError("Start the Dun Morogh chapter at Monty and finish it with Hammerfoot")
+    if not re.search(r"\[G[^\]]+ Loch Modan\]\[C\]", loch[0]):
+        raise ValueError("Start the Loch Modan chapter at the passage into the Valley of Kings")
 
 
 def check_dun_morogh_drops(chapters, ordered):
@@ -339,6 +366,7 @@ def main():
     ordered = main_chapters(chapters)
     print(f"{check_elwynn_waypoints(ordered)} authored waypoints checked from Sam's camp in Elwynn "
           "through the first Sentinel Hill deliveries.")
+    check_tram_transition(ordered)
     check_required_dungeons(ordered)
     check_dun_morogh_drops(chapters, ordered)
     # The old Loch supplement stays available by name exclusively for upgrades.
