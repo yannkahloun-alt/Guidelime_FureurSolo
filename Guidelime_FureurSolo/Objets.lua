@@ -10,6 +10,7 @@ addon.objets = {
     [829] = {"quest", 153}, -- Red Leather Bandana
     [884] = {"quest", 133}, -- Ghoul Rib
     [981] = {"quest", 87}, -- Bernice's Necklace
+    [1006] = {"quest", 88}, -- Brass Collar
     [1013] = {"quest", 89}, -- Iron Rivet
     [1309] = {"quest", 125}, -- Oslow's Toolbox
     [1519] = {"quest", 189}, -- Bloodscalp Ear

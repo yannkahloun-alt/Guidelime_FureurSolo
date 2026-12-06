@@ -31,7 +31,7 @@ Trier les sacs
 Sur ton guerrier humain, survole un objet suivi dans tes sacs. Son infobulle indique son usage ou le nombre d’exemplaires jetables. Après une remise suivie, la discussion nomme les objets concernés encore dans tes sacs et précise la quantité disponible. Pour revoir la liste complète, ouvre « Aide » puis « Trier les sacs ». Les quantités portent sur l’ensemble des sacs portés. Pour un lot de pages, la quantité conseillée peut correspondre à une fraction de la pile. L’indication « vendre ou envoyer » tient compte de l’utilité des doubles pour un autre personnage.
 Les règles se basent sur les quêtes rendues par ce personnage. Une quête abandonnée reste un motif de conservation. Seuls les objets documentés portent une annotation. Le tri, l’envoi et la vente sont manuels.
 
-Version 1.4.1 • WoW Forever 1.60.1 • 6 décembre 2026.
+Version 1.4.2 • WoW Forever 1.60.1 • 6 décembre 2026.
 Les formats et les identifiants ont été vérifiés hors jeu. Le temps de parcours et les gains d’XP dépendent de ton personnage.
 
 Références

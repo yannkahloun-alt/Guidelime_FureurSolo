@@ -30,6 +30,6 @@ Les commandes `/armesfury`, `/quetesfury`, `/sacguide` et `/retourfury` restent 
 
 ## Vérification du parcours
 
-Depuis la racine du dépôt, exécute `python3 tools/audit_route.py`. L’audit parcourt les liens entre chapitres et les détours, contrôle les prises et remises dans l’ordre de jeu, puis les prérequis positifs (tous nécessaires ou au moins un) du jeu de données Forever. Il rejoue chaque chemin avec les étapes facultatives, puis avec les seules étapes obligatoires. Dans la version 1.4.1, ce contrôle couvre 319 quêtes et 16 combinaisons de détours.
+Depuis la racine du dépôt, exécute `python3 tools/audit_route.py`. L’audit parcourt les liens entre chapitres et les détours, contrôle les prises et remises dans l’ordre de jeu, puis les prérequis positifs (tous nécessaires ou au moins un) du jeu de données Forever. Il rejoue chaque chemin avec les étapes facultatives, puis avec les seules étapes obligatoires. Dans la version 1.4.2, ce contrôle couvre 320 quêtes et 16 combinaisons de détours.
 
 L’option `--show-forecasts` signale les remises qui pourraient devenir grises vers la borne haute d’un chapitre selon le barème historique. En jeu, `/quetesfury` consulte la couleur de la quête pour le personnage courant quand le client la fournit.
