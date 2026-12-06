@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""Audit GuideLime's authored pickup and turn-in routes. Run from the repository root."""
+import argparse
+import hashlib
+import json
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+
+QUEST = re.compile(r"\[Q([ACT])(\d+)\b")
+LINK = re.compile(r"\[LI\s*([^\]]+)\]")
+HISTORICAL_GREEN_RANGES = (4, 4, 5, 5, 6, 6, 7, 7, 8, 9, 10, 11, 12)
+
+
+def load_chapters(addon):
+    chapters = {}
+    for file in sorted((addon / "Parcours").glob("*.lua")):
+        text = file.read_text(encoding="utf-8")
+        title = re.search(r"\[N\s+(\d+)-(\d+)\s+([^\]]+)\]", text)
+        if not title:
+            continue  # Profession notebooks do not belong to the leveling route.
+        name = title.group(0)[3:-1].strip()
+        next_title = re.search(r"\[NX\s+([^\]]+)\]", text)
+        if name in chapters:
+            raise ValueError(f"Duplicate chapter name: {name}")
+        chapters[name] = (file.name, int(title[1]), int(title[2]),
+                          next_title[1].strip() if next_title else None, text.splitlines())
+    if not chapters:
+        raise ValueError(f"No leveling chapters found under {addon}")
+    return chapters
+
+
+def routes(chapters, name, visited=()):
+    if name in visited:
+        raise ValueError(f"Cyclic route at {name}")
+    visited = (*visited, name)
+    file, _, _, successor, lines = chapters[name]
+    events = []
+    for number, line in enumerate(lines, 1):
+        for action, quest_id in QUEST.findall(line):
+            events.append((action, int(quest_id), "[O]" in line, f"{file}:{number}"))
+        for target in LINK.findall(line):
+            target = target.strip()
+            if target not in chapters:
+                raise ValueError(f"Unknown route link at {file}:{number}: {target}")
+            for path, rest in routes(chapters, target, visited):
+                yield path, events + rest
+    if successor:
+        if successor not in chapters:
+            raise ValueError(f"Unknown next chapter in {file}: {successor}")
+        for path, rest in routes(chapters, successor, visited):
+            yield path, events + rest
+    else:
+        yield visited, events
+
+
+def load_prerequisites(quest_ids):
+    # Snapshot of QuestieDB's Forever data and correction layers on 2026-12-06:
+    # https://github.com/Questie/QuestieDB/tree/master/src/corrections/Forever
+    # Positive preQuestGroup IDs must ALL be rewarded, preQuestSingle needs ANY.
+    # Keep alternatives outside the guide: the audited route must still satisfy
+    # at least one. Faction/class access, items, reputation and level are separate.
+    data = json.loads(Path(__file__).with_name("prerequis_forever.json").read_text(encoding="utf-8"))
+    coverage = ",".join(str(quest) for quest in sorted(quest_ids)).encode("ascii")
+    if hashlib.sha256(coverage).hexdigest() != data["questIdsSha256"]:
+        raise ValueError("Quest ID coverage changed. Refresh the Forever prerequisite snapshot.")
+    return {int(quest): groups for quest, groups in data["prerequisites"].items()}
+
+
+def validate(events, required_only, requirements):
+    open_quests = {}
+    finished = set()
+    issues = set()
+    for action, quest, optional, here in events:
+        if required_only and optional:
+            continue
+        if quest in finished:
+            continue  # GuideLime recognizes previously rewarded one-time quests on a rejoin.
+        if action == "A":
+            groups = requirements.get(quest, {})
+            missing = sorted(set(groups.get("all", ())) - finished)
+            if missing:
+                issues.add(f"#{quest} taken at {here} before required turn-ins {missing}")
+            alternatives = groups.get("any", ())
+            if alternatives and finished.isdisjoint(alternatives):
+                issues.add(f"#{quest} taken at {here} before any alternative turn-in {alternatives}")
+            if quest in open_quests:
+                issues.add(f"#{quest} taken again at {here}; already taken at {open_quests[quest]}")
+            else:
+                open_quests[quest] = here
+        elif quest not in open_quests:
+            issues.add(f"#{quest} Q{action} at {here} has no earlier pickup")
+        elif action == "T":
+            del open_quests[quest]
+            finished.add(quest)
+    for quest, here in open_quests.items():
+        issues.add(f"#{quest} taken at {here} has no reachable turn-in")
+    return issues
+
+
+def load_levels(addon):
+    text = (addon / "NiveauxQuetes.lua").read_text(encoding="utf-8")
+    table = re.search(r"addon\.niveauxQuetes\s*=\s*\{([^}]*)\}", text, re.S)
+    if not table:
+        raise ValueError("Missing addon.niveauxQuetes table")
+    return {int(quest): int(level) for quest, level in
+            re.findall(r"^\s*\[(\d+)\]\s*=\s*(-?\d+)", table[1], re.M)}
+
+
+def grey_estimates(chapters, levels):
+    # Historical quest-specific green range from CMaNGOS, src/game/Tools/Formulas.h,
+    # GetQuestGreenRange. Questie's QuestieLib.lua uses gap > range to estimate grey.
+    # Forever's native per-quest result can disagree. Estimates cover the chapter
+    # bounds; they do not predict an exact character level for each turn-in.
+    for file, low, high, _, lines in chapters.values():
+        for number, line in enumerate(lines, 1):
+            for action, raw_id in QUEST.findall(line):
+                if action != "T":
+                    continue
+                quest = int(raw_id)
+                level = levels[quest]
+                if level <= 0:  # Scaling quests have no fixed forecast.
+                    continue
+                for player in range(1, high + 1):
+                    if player - level > HISTORICAL_GREEN_RANGES[player // 5]:
+                        yield (file, number, quest, level, player, low, high)
+                        break
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--addon", type=Path, default=Path("Guidelime_FureurSolo"))
+    parser.add_argument("--show-forecasts", action="store_true",
+                        help="Print possible historical-grey turn-ins at the chapter bounds")
+    args = parser.parse_args()
+    chapters = load_chapters(args.addon)
+    starts = [name for name, chapter in chapters.items() if chapter[1] == 1]
+    if len(starts) != 1:
+        raise ValueError("Expected one level-1 entry chapter")
+    levels = load_levels(args.addon)
+    requirements = load_prerequisites(levels.keys())
+    issues = defaultdict(set)
+    quest_ids = set()
+    seen_chapters = set()
+    path_count = 0
+    for path, events in routes(chapters, starts[0]):
+        path_count += 1
+        seen_chapters.update(path)
+        quest_ids.update(e[1] for e in events)
+        for mode, only_required in (("all pickups", False), ("required steps only", True)):
+            for issue in validate(events, only_required, requirements):
+                issues[issue].add(mode)
+    if set(chapters) != seen_chapters:
+        raise ValueError("Unreachable chapters: " + ", ".join(sorted(set(chapters) - seen_chapters)))
+    missing = quest_ids - levels.keys()
+    if missing:
+        raise ValueError(f"Missing quest levels: {sorted(missing)}")
+    extra = levels.keys() - quest_ids
+    if extra:
+        raise ValueError(f"Level snapshot has IDs without route steps: {sorted(extra)}")
+    forecasts = list(grey_estimates(chapters, levels))
+    print(f"{len(chapters)} chapters, {path_count} paths, {len(quest_ids)} unique quest IDs. "
+          "Each path checked with all steps and with required steps only.")
+    print(f"{len(forecasts)} turn-in lines can reach the historical grey threshold "
+          "within their chapter bands. The client determines the actual colour.")
+    if args.show_forecasts:
+        for file, line, quest, level, first, low, high in forecasts:
+            print(f"  {file}:{line}  #{quest} (Q{level})  estimated grey at player "
+                  f"{first}, chapter {low}-{high}")
+    for issue, modes in sorted(issues.items()):
+        print(f"  {issue} [{', '.join(sorted(modes))}]")
+    print(f"{len(requirements)} positive prerequisite records checked. {len(issues)} distinct route issues.")
+    return int(bool(issues))
+
+
+if __name__ == "__main__":
+    try:
+        result = main()
+    except (OSError, ValueError) as error:
+        print(f"Audit could not run: {error}", file=sys.stderr)
+        result = 2
+    raise SystemExit(result)

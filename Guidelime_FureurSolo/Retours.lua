@@ -9,7 +9,10 @@ local pageSize = 12
 -- step objects active. Keep the chapter reference, never cache its steps.
 function addon.EnregistrerGuide(text, group)
     local guide = Guidelime.registerGuide(text, group)
-    if guide and group == groupName and guide.name then guides[guide.name] = guide end
+    if guide and group == groupName and guide.name then
+        guides[guide.name] = guide
+        if addon.IndexerRemises then addon.IndexerRemises(guide) end
+    end
     return guide
 end
 
@@ -265,6 +268,7 @@ local function attachToolbar()
     toolbar:SetSize(152, 24)
     toolbar:SetClampedToScreen(true)
     local function showForChapter()
+        if addon.ActualiserVeilleQuetes then addon.ActualiserVeilleQuetes() end
         toolbar:SetShown(GuidelimeDataChar ~= nil and guides[GuidelimeDataChar.currentGuide] ~= nil)
     end
     local function position()

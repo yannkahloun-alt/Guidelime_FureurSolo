@@ -3,105 +3,62 @@ addon.EnregistrerGuide([=[
 [N 57-60 Mont Hyjal et Silithus]
 [D Guerrier Fureur ambidextre • extérieur et quêtes solo • objectifs suivis avec Questie.]
 [GA Human,Warrior,Forever]
-[G61.0,37.8 Winterspring] Départ à Long-Guet. Pour un guerrier solo, pars vers Hyjal autour de 57 avec la potion d’Evie. Si tu reprends ici, termine d’abord sa quête de fourrures de chimères et de plumes de chouettes (92859).
-[G62.0,69.0 Winterspring] Suis la route vers le sud. Laisse de l’espace aux géants élites. Bois la potion au début de la gorge du Sombre murmure. Elle réduit la détection pendant dix minutes. Les démons peuvent toujours te voir.
-[G51.0,83.5 Winterspring] Reste en selle et attends un passage entre les patrouilles avant de prendre le tunnel vers l’ouest. Si le passage est bloqué, attends le retour de la patrouille. Garde le vol de Long-Guet pour les prochains voyages.
-[QA94479] Dans les contreforts d’Hyjal, ramasse le rouage au sol [G75.3,77.4 Mount Hyjal].
-[QT94479] Apporte-le à Ketharas dans la grotte [G73.3,81.9 Mount Hyjal].
-[O][QT91952] Donne-lui les nouvelles de Greta si tu as pris sa quête à Gangrebois.
-[QA95568] Prends sa récolte de graines.
-[QA95569] Prends aussi le sauvetage des œufs pour faire les deux sur la même boucle.
-[QA96796] Conserve le rouage pour l’atelier de Kaylaena.
-[QC95569] Suis la lisière au nord et à l’est de la grotte. Surveille le pied des arbres pour les nids abandonnés.
-[QC95568] Rassemble dix graines intactes au cours du même circuit.
-[QT95569] Rapporte les œufs à Ketharas.
-[QT95568] Remets-lui les graines.
-[QA93747] Prends les graines enchantées à planter sur les machines.
-[QA93759] Prends les ingrédients du ragoût.
-[QC93747] Utilise les graines près de la baliste, de la catapulte et de la machine volante en ruines.
-[QC93759] Cherche deux morceaux de venaison sur les cerfs sains et six tubercules sur la même pente.
-[QT93747] Retourne chez l’ermite.
-[QT93759] Rends les ingrédients du ragoût.
-[QA95611] Accepte d’enterrer les restes.
-[QC95611] Va jusqu’au sanctuaire de Ketharas et utilise les restes.
-[QT95611] Reviens dans la grotte.
-[QA90487] Rends visite aux anciens dans le camp suivant.
-[G55.1,82.5 Mount Hyjal] Au bord de la route, parle à Bluebell pour le vol des contreforts. Tu peux désormais revenir depuis Long-Guet sans retraverser les démons.
-[QT90487] Rencontre Fraxinus, juste au sud du vol.
-[QA91754] Prends la première commande de Hyacinth.
-[QA91755] Ajoute les feuilles pour le même circuit.
-[QC91754] Réunis les composants de terre que demande Hyacinth dans les contreforts.
-[QC91755] Ramasse douze feuilles sur les buissons corrompus en revenant vers le camp.
-[QT91754] Remets la terre à Hyacinth.
-[QT91755] Remets les feuilles.
-[QA91770] Prends son cataplasme.
-[QC91770] Cible Fraxinus et applique le soin.
-[QT91770] Parle à Fraxinus. Les deux contrats d’élite des anciens peuvent rester au camp.
-[O][QA95766] S’il te propose le contact avec le corbeau, prends cette course vers l’ouest.
-[O][QT95766] Rencontre le corbeau vers [G48.3,85.7 Mount Hyjal] sur le trajet vers les furbolgs.
-[G20.6,71.7 Mount Hyjal] Suis les chemins vers le terrier de l’ouest. Parle à Brerufa avant de t’approcher des autres furbolgs.
-[QA93952] Brerufa veut neuf gardiens du repaire des Mort-bois.
-[QC93952] Seuls les gardiens Mort-bois comptent. Garde les perles tribales et évite de frapper les furbolgs du terrier que tu veux aider.
-[QT93952] Retourne à Brerufa.
-[QA92111] Va trouver Osi dans le terrier.
-[QT92111] Parle à Osi vers [G21.1,80.2 Mount Hyjal].
-[QA93831] Prends sa recette de confiture.
-[QC93831] Récolte les trente baies sur les buissons d’Hyjal. Concentre-toi sur les poches de végétation en bord de route.
-[QT93831] Rends les baies à Osi.
-[QA91697] Rends visite aux deux anciens du terrier.
-[QC91697] Parle à chacun dans les galeries indiquées sur ta carte.
-[QT91697] Retrouve Osi pour l’informer.
-[QA93825] Prends la récolte de mousse auprès de Suma.
-[QA93826] Prends chez l’ancien la chasse aux Mort-bois pour le même secteur.
-[QC93825] Récupère douze touffes de mousse en traversant la forêt.
-[QC93826] Isole les Mort-bois visés par le journal. Élimine les soigneurs un à un.
-[QT93826] Remets le rapport au terrier.
-[QT93825] Rends la mousse à Suma.
-[O][QA93828] Si Fennar te propose sa collecte d’herbes, ramasse les dix bouquets suspendus du terrier.
-[O][QC93828] Inspecte les parois et les abords des salles.
-[O][QT93828] Rapporte-les à Fennar.
-[O][QA93834] Dala peut ajouter une collecte de morceaux de scarabée.
-[O][QC93834] Rassemble dix morceaux dans les galeries et les environs.
-[O][QT93834] Retourne voir Dala.
-[QT96796] Rejoins l’atelier de Kaylaena vers [G60.1,61.4 Mount Hyjal] avec le rouage.
-[QA92008] Prends la commande de pièces pour Nami à Long-Guet.
-[G68.6,44.1 Mount Hyjal] Monte au Sommet de l’éternité par la route, puis active le deuxième vol auprès de Fayran. Reste sur le chemin dans Dae’gun.
-[QA93197] À l’auberge, Sebelia te confie le courrier de Long-Guet. Garde ta pierre disponible ou utilise le vol.
-[QT93197] Remets les colis à Vizzie, à l’auberge de Long-Guet.
-[QA93406] Elle te demande quatre plis manquants.
-[QC93406] Récupère les quatre plis sur les yétis indiqués par le suivi de quête, puis reviens à Long-Guet.
-[QT93406] Ramène le courrier à Vizzie.
-[QA93269] Prends les lettres pour le sommet.
-[QT92008] Avant de repartir, demande à Nami la commande de Kaylaena.
-[QA92009] Prends sa caisse fragile en dernier. Évite les chutes pendant le transport. Les pièces doivent arriver avant expiration.
-[QT92009] Reviens par le vol des contreforts et livre la caisse à l’atelier de Kaylaena.
-[QA92011] Prends sa mission de récupération dans les décombres.
-[QC92011] Suis ses repères pour les pièces manquantes puis reviens à l’atelier.
-[QT92011] Livre les éléments à Kaylaena.
-[QA92328] Inspecte le lance-glaives.
-[QC92328] Tourne les deux engrenages et branche les bornes de batterie des deux côtés.
-[QT92328] Retourne auprès de Kaylaena. Le contrat suivant est élite. Si tu retournes plus tard avec un partenaire, il propose le Glaive Thrower Muffler, masse à une main adaptée à la Force.
-[QT93269] Rapporte le courrier à Sebelia au sommet pour le sac de dix-huit places et le bijou.
-Si tu es sous 60, complète d’abord les missions ordinaires encore visibles au terrier et au camp du sommet. Pour une dernière boucle sans élites, le Fort cénarien de Silithus offre les contrats qui suivent. Tu peux arrêter le guide dès le passage à 60.
-[O][QA8280] Au Fort cénarien, prends la première chasse aux vers de sable.
-[O][QA8284] Ajoute la demande de fragments de tablette de la géologue.
-[O][QA8277] Chez Beetix, ajoute la collecte de venins des scorpides et des araignées.
-[O][QC8280] Tue les fouisseurs autour du fort en te dirigeant vers le nord-ouest.
-[O][QC8284] Ramasse huit fragments dans le camp du Crépuscule au nord-ouest. Travaille depuis son périmètre.
-[O][QC8277] Termine les premiers dards et crochets autour des vers du nord.
-[O][QT8277] Rapporte-les à Beetix.
-[O][QA8278] Prends sa deuxième collecte, qui vise d’autres espèces au sud du fort.
-[O][QT8284] Retourne auprès de la géologue.
-[O][QT8280] Rends les fouisseurs.
-[O][QA8281] Prends le deuxième contrat de sécurité.
-[O][QA8285] La géologue te remet la tablette pour l’ermite Ortell. Emporte-la sur la boucle du sud.
-[O][QC8281] Chasse les grands vers sur terrain ouvert. Les ruches élites peuvent être contournées.
-[O][QC8278] Termine les trois lots de venins en passant des vers aux scorpides et aux araignées dans le sud.
-[O][QT8285] Remets la tablette à l’ermite Ortell dans sa grotte, à l’est de la zone.
-[O][QT8278] Rends les venins chez Beetix.
-[O][QA8282] Noggle cherche sa sacoche dans les collines du sud. Garde cette course pour tes derniers pourcentages d’XP.
-[O][QC8282] Récupère la sacoche au sol dans les collines en contournant les patrouilles élites.
-[O][QT8282] Rapporte son bien à Noggle.
-[O][QT8281] Rends le contrat au Fort cénarien.
-S’il reste de l’XP, continue sur les vers et les créatures extérieures jaunes ou vertes, ou reviens aux Mort-bois d’Hyjal pour la réputation. [XP60] Atteins le niveau 60 pour terminer l’itinéraire.
+Depuis Long-Guet, commence par l’enquête de Jaron dans le Berceau. Deux objets fixes terminent les deux étapes. À partir de 58, la chasse de Silithus propose un compteur de quinze morts. Les Tombe-hiver et les fouisseurs peuvent compléter les barres entre ces circuits. Si tu choisis Hyjal à la place de Silithus, saute la prise de la prime du fort (#8280) et passe aux lignes de la visite. Si tu as pris la lettre de Greta, son destinataire Ketharas se trouve dans la visite facultative d’Hyjal.
+[QA4861] À Pluie-d’Étoiles au nord-ouest de Long-Guet, parle à Jaron Sculptepierre [G52.1,30.4 Winterspring]. Il te demande d’inspecter son camp au sud. La quête est de niveau 59, mais son objectif est une caisse.
+[O][QA4842] Si tu as apporté le message de Krakle au chapitre précédent (#980), Donova aux sources chaudes [G31.3,45.2 Winterspring] te propose aussi la reconnaissance de la gorge. Prends-la avant de descendre vers le camp de Jaron.
+[QT4861] Au sud de Long-Guet, inspecte la caisse endommagée près de la route [G59.0,59.8 Winterspring]. Attends qu’une patrouille s’écarte avant de cliquer si elle occupe le camp.
+[QA4863] Prends sur la caisse la recherche du chariot de Jaron.
+[QT4863] Examine le chariot à la lisière du fourré [G61.4,60.7 Winterspring]. Les deux remises sont terminées. Laisse sur le chariot la demande de gemme des Indomptables.
+[O][QC4842] Si tu as la reconnaissance, poursuis par la route sud et le pont jusqu’à l’entrée de la gorge du Sombre murmure [G59.8,74.2 Winterspring]. Rebrousse chemin dès que la découverte se valide. Laisse passer les patrouilles de géants et de démons.
+[O][QT4842] Reviens chez Donova aux sources chaudes pour rendre la reconnaissance.
+[O] Si tu es resté dans les Maleterres après le circuit des chaudrons ou si tu veux une chasse verte au 58–59, fais celle de Tirion. Depuis le camp du Noroît, suis la route vers l’est puis longe la rive de la Thondroril du côté des Maleterres de l’Est. Si tu es en Kalimdor, le circuit du Berceau puis de Silithus t’épargne la traversée.
+[O][QA5543] Chez Tirion Fordring, près de la rivière [G5.2,35.6 Eastern Plaguelands], prends la chasse aux trente chauves-souris pestiférées. Les cibles ordinaires sont de niveau 53 à 55. Choisis les 53–54 au 57 pour rester sur du vert. Dès 58, même les 55 sont vertes.
+[O][QC5543] Descends vers les terrains ouverts du sud-ouest [G11.8,64.2 Eastern Plaguelands]. Tire les chauves-souris une par une, à distance des autres ennemis en cas de peur. Arrête-toi à trente sur le compteur.
+[O][QT5543] Rapporte la chasse à Tirion près de la rivière. Tu peux quitter les Maleterres ici sans prendre ses contrats de chiens ni de vers.
+S’il te manque de l’XP après les remises au niveau 57, retourne aux sources de Donova à l’ouest de Long-Guet. Chasse les pisteurs Tombe-hiver 53–54 sur les bords du camp. Ils sont verts et chaque mort rapporte de l’XP. Si le camp est occupé, les Mort-bois 54–55 près du tunnel, côté Gangrebois, offrent une deuxième boucle. Choisis les individus verts et isolés.
+À 58–59, rejoins le Fort cénarien en Silithus. Si tu n’as pas le vol, prends celui du refuge des Marshal dans Un’Goro, puis gagne la sortie nord-ouest et suis la route vers le fort. Active le vol.
+[QA8280] Dès 58, prends la première prime de sécurité au Fort, si elle est encore verte ou jaune. Elle demande exactement quinze fouisseurs. Les individus 55 sont déjà verts à 58. Les 56 le deviennent à 59.
+[QC8280] Sors du fort vers le nord ou le nord-ouest. Tue quinze fouisseurs, en vérifiant que le compteur avance. Évite les ruches et les groupes du Crépuscule.
+[QT8280] Rapporte les quinze morts au donneur de la prime au Fort cénarien dès que le compteur est plein.
+[O][QA8284] Si la zone nord-ouest est dégagée, la géologue cherche huit fragments de tablette au sol au camp du Crépuscule. Ne prends cette sortie que si tu comptes rapporter les fragments sur ce circuit.
+[O][QC8284] Depuis le bord du camp, ramasse les fragments visibles. Les cadavres des cultistes ne sont pas nécessaires.
+[O][QT8284] Rends les huit fragments au fort. Le trajet suivant va à l’ermite Ortell.
+[O][QA8285] Si tu veux une livraison fixe sur la route du sud, prends la tablette de la géologue pour Ortell.
+[O][QT8285] Remets-la à l’ermite dans sa grotte dans l’est de la zone. Contourne les élites sur le trajet.
+Pour finir au 59, reste sur les fouisseurs ordinaires 55–56 près du Fort. Lorsque les apparitions se raréfient, les gardiens de tanière Tombe-hiver 55–56 constituent une alternative verte à l’ouest de Long-Guet. La seconde prime de Silithus vise des vers 57–58, souvent jaunes à 59. Accepte-la seulement si tu veux ces combats.
+[O][QA8281] Facultatif après la première prime : accepte le deuxième contrat de sécurité si tu comptes finir le nombre indiqué dans ton journal.
+[O][QC8281] Cherche les grands vers plus au sud, sur terrain ouvert. Isole-les hors des ruches.
+[O][QT8281] Rapporte ton compteur au donneur de la prime au Fort avant de terminer le guide.
+[O] Visite d’Hyjal. Tu peux la faire directement depuis Long-Guet dès 57 si tu as choisi les potions d’Evie (quête 92859) ou si le vol est déjà ouvert. Les étapes qui suivent sont facultatives. Si tu suis le parcours vert, continue les fouisseurs jusqu’à 60.
+[O] Si tu dois entrer à cheval, suis la route de Long-Guet vers le sud du Berceau. Bois la potion au début de la gorge du Sombre murmure. Elle diminue la détection pendant dix minutes. Les géants élites et les démons restent dangereux. Garde tes distances et attends un passage entre les patrouilles avant le tunnel ouest (51,0 / 83,5 dans le Berceau).
+[O][QA94479] Dans les contreforts d’Hyjal, ramasse le rouage au sol près de 75,3 / 77,4. Si tu veux consacrer ce trajet à l’atelier, il ouvre la première livraison.
+[O][QT94479] Apporte le rouage à Ketharas dans sa grotte (73,3 / 81,9).
+[O][QT91952] Si tu as apporté la lettre de Greta, livre-la également à Ketharas.
+[O][QA96796] Transporte le rouage à l’atelier de Kaylaena. Laisse à Ketharas les graines et les récoltes de l’ermite.
+[O] Ouvre le vol des contreforts chez Bluebell, le long de la route vers 55,1 / 82,5. Tu pourras revenir sans retraverser la gorge.
+[O][QA93952] Si tu visites le terrier occidental, Brerufa propose un contrat de neuf gardiens Mort-bois. Regarde la couleur du premier à la lisière avant de t’y engager.
+[O][QC93952] Tue les neuf gardiens. Les perles éventuelles ne sont pas demandées pour cette prime.
+[O][QT93952] Rapporte le compte à Brerufa près de l’entrée du terrier.
+[O][QA92111] Prends sa présentation pour Osi si tu entres au terrier.
+[O][QT92111] Parle à Osi vers 21,1 / 80,2. Laisse sa demande de trente baies au terrier.
+[O][QT96796] Rejoins l’atelier de Kaylaena vers 60,1 / 61,4 et livre le rouage.
+[O][QA92008] Kaylaena te demande des pièces à Long-Guet. Prends cette livraison si tu comptes revenir à l’atelier. La dernière épreuve de cette suite est élite.
+[O] Monte au Sommet de l’éternité par la route et active le deuxième vol auprès de Fayran vers 68,6 / 44,1. Reste sur le chemin dans Dae’gun.
+[O][QA93197] Exception pour le sac de dix-huit places et le bijou. À l’auberge du sommet, prends le courrier de Sebelia si tu acceptes de récupérer ensuite quatre plis sur les yétis. Si le sac ne t’intéresse pas, passe toute la suite de Vizzie.
+[O][QT93197] Remets les colis à Vizzie à l’auberge de Long-Guet.
+[O][QA93406] Choix du sac : prends les quatre plis. Leur butin dépend des yétis des collines au nord de Long-Guet.
+[O][QC93406] Depuis Long-Guet, monte directement au nord jusqu’aux yétis. Si tu ne veux pas poursuivre les plis, retourne au parcours vert et garde cette suite pour le sac.
+[O][QT93406] Rends les quatre plis à Vizzie.
+[O][QA93269] Prends le courrier pour le sommet. Le prochain aller-retour termine la suite du sac.
+[O][QT92008] Si tu as la livraison de l’atelier, vois aussi Nami à Long-Guet.
+[O][QA92009] Prends la caisse fragile en dernier. Évite les chutes pendant le transport chronométré.
+[O][QT92009] Retourne par le vol des contreforts et livre la caisse à Kaylaena avant expiration.
+[O][QA92011] Accepte l’inspection des décombres pour terminer le travail de l’atelier.
+[O][QC92011] Cherche les pièces aux repères de l’atelier, puis reviens par le chemin dégagé.
+[O][QT92011] Livre les éléments à Kaylaena.
+[O][QA92328] Prends la vérification du lance-glaives.
+[O][QC92328] Tourne les deux engrenages et branche les bornes de batterie des deux côtés.
+[O][QT92328] Fais ton rapport. Sa prochaine mission est élite. Reviens avec un partenaire si tu veux sa masse à une main.
+[O][QT93269] Au sommet, remets le courrier à Sebelia pour le sac de dix-huit places et le bijou.
+[XP60] Rends les contrats que tu as commencés. Si tu reviens d’Hyjal avant 60, reprends les pisteurs 53–54 au 57, puis les fouisseurs de Silithus 55–56 aux niveaux 58–59.
 ]=], "Fureur solo - Forever")

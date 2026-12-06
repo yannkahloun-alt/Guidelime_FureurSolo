@@ -8,42 +8,42 @@ addon.EnregistrerGuide([=[
 [G51.2,82.1 Felwood] Départ au Sanctuaire d’émeraude. Garde une place pour la suite de Linken si tu as son épée.
 [QA5249] Ivy t’envoie à Pluie-d’Étoiles, au Berceau-de-l’Hiver. Conserve cette étape jusqu’au passage des Grumegueules.
 [QA5155] Prends la première mission de Greta contre Jaedenar.
-[QA4421] Eridan cherche à réduire les Jadefeu du sud.
-[QA4101] Sur la route au sud du sanctuaire, accepte la purification de Gangrebois auprès d’Arathandris.
+[O][QA4421] Eridan cherche à réduire les Jadefeu du sud.
+[O][QA4101] Arathandris ouvre l’accès aux baumes de purification après quinze ambres de sang. Prends cette collecte uniquement si tu veux ce service. La chasse aux Mort-bois et le passage par le tunnel en sont indépendants.
 [QA8460] Toujours au sud, parle à Grifleur près de la route avant d’attaquer des furbolgs.
 [QC8460] Nettoie le camp de Mort-bois du sud. Vérifie le nom de la tribu avant d’engager un furbolg.
 [QT8460] Rapporte les morts à Grifleur.
 [QA8462] Emporte son message pour Nafien à l’autre extrémité de Gangrebois.
-[QC4421] Au camp de satyres du sud-ouest, nettoie les groupes par les bords puis isole Xavathras.
+[O][QC4421] Au camp de satyres du sud-ouest, nettoie les groupes par les bords puis isole Xavathras.
 [QC5155] À Jaedenar, avance par la route supérieure. Termine les quatre types d’ennemis sur cette première visite.
-[QT4421] Retourne chez Eridan au Sanctuaire d’émeraude.
-[QA4906] La deuxième troupe de Jadefeu se trouve bien plus au nord. Prends la chasse pour le trajet vers Nafien.
+[O][QT4421] Retourne chez Eridan au Sanctuaire d’émeraude.
+[O][QA4906] Prends cette deuxième chasse uniquement si tu comptes tuer aussi leur chef, Xavaric. Si tu préfères rester sur les Mort-bois verts, laisse la prime ici.
 [QT5155] Fais ton rapport à Greta.
 [QA5157] Prends sa gourde vide avant de repartir vers Jaedenar.
 [QC5157] Remplis la gourde au puits de lune de Jaedenar. Ressors par le chemin dégagé.
-[QC4101] Récupère les quinze ambres de sang sur les créatures de la grotte des Sylvefer au nord de Gangrebois.
-[QC4906] Au nord-ouest, longe le bord du second camp de Jadefeu et termine par Xavaric. Réinitialise le combat s’il vient avec toute son escorte.
+[O][QC4101] Si tu as choisi les baumes, récupère les quinze ambres dans la grotte des Sylvefer. L’accès au Berceau reste ouvert si tu passes cette collecte.
+[O][QC4906] Au nord-ouest, longe le bord du second camp de Jadefeu et termine par Xavaric. Réinitialise le combat s’il vient avec toute son escorte.
 [G62.5,24.2 Felwood] Prends le vol de la Clairière de Griffebranche pendant cette tournée.
 [QT8462] Parle à Nafien près de l’entrée du tunnel.
 [QA8461] Prends sa chasse aux Mort-bois du nord.
 [QC8461] Nettoie les trois types demandés juste à l’ouest du tunnel. Conserve les coiffures de plumes pour Nafien.
 [QT8461] Retourne auprès de Nafien.
 [QA8465] Prends le message à transmettre de l’autre côté du tunnel.
-[QT4906] Retourne au Sanctuaire d’émeraude pour rendre la chasse aux Jadefeu.
+[O][QT4906] Retourne au Sanctuaire d’émeraude pour rendre la chasse aux Jadefeu.
 [QT5157] Donne l’eau corrompue à Greta.
-[QT4101] Rends l’ambre à Arathandris sur la route au sud.
-[O][QA91952] Si tu es déjà 55, Greta te demande de voir Ketharas au mont Hyjal. Garde cette livraison pour le prochain chapitre. L’accès au mont reste ouvert si tu pars avant 55.
-Reviens à l’entrée nord du tunnel. Si les gardiens t’attaquent encore, gagne de la réputation en tuant les Mort-bois juste à l’ouest et en rendant leurs plumes à Nafien. Entre quand les gardiens te laissent passer.
+[O][QT4101] Rends l’ambre à Arathandris sur la route au sud.
+[O][QA91952] À partir de 55, accepte la livraison de Greta pour Ketharas uniquement si tu choisis la visite facultative d’Hyjal au chapitre suivant. Sinon, laisse la lettre ici.
+Reviens à l’entrée nord du tunnel. Si les gardiens t’attaquent encore, tue les Mort-bois juste à l’ouest pour la réputation. Si Nafien accepte déjà tes plumes, rends une pile complète sur place avant de traverser. Entre quand les gardiens te laissent passer.
 [QT8465] Traverse le repaire par la sortie du Berceau-de-l’Hiver et parle à Salfa.
 [QA8464] Prends sa chasse aux Tombe-hiver pour le tour de la zone.
 [QT5249] À Pluie-d’Étoiles, rends l’introduction d’Ivy à Wynd.
 [QA5244] Va à la rencontre de Jaron au village.
 [QT5244] Parle à Jaron.
 [G62.3,36.6 Winterspring] Passe à Long-Guet, apprends le vol Alliance et lie ta pierre à l’auberge. Garde une place de sac pour la potion du dernier chapitre.
-[QA3783] Umi cherche dix fourrures épaisses de yéti.
 [QA6603] Prends chez Meggi le message pour Donova avant de repartir à l’ouest.
 [QT6603] Retrouve Donova aux sources chaudes [G31.3,45.2 Winterspring].
-[O][QT3908] Si tu as apporté l’épée de Linken depuis Un’Goro, remets-la à Donova.
+[QT3908] Remets à Donova l’épée de Linken apportée d’Un’Goro, au même arrêt que la livraison de Meggi. Si tu as commencé le guide après Un’Goro et que tu n’as pas cette quête, passe cette ligne.
+[O][QT980] Si tu as pris la livraison de Krakle après son relevé de température, donne aussi les nouvelles des sources à Donova.
 [QA5082] Prends sa chasse aux Tombe-hiver.
 [QC5082] Fais d’abord les camps de l’ouest pour les pisteurs et les totémiques. Garde les gardiens de tanière en commun avec le contrat de Salfa.
 [QC8464] Termine les trois types demandés dans les camps adaptés à ton niveau. Isole les chamans, qui peuvent soigner leurs voisins.
@@ -51,12 +51,7 @@ Reviens à l’entrée nord du tunnel. Si les gardiens t’attaquent encore, gag
 [QT8464] Rends celle de Salfa à la sortie ouest.
 [O][QA5083] Si tu as obtenu le flacon vide sur un Tombe-hiver, clique-le pour identifier son contenu.
 [O][QT5083] Remets le flacon à Donova.
-[QC3783] Depuis Long-Guet, chasse les yétis des collines du Chardon de glace. Garde l’entrée de la grotte derrière toi pour pouvoir ressortir.
-[QT3783] Rends les dix fourrures à Umi.
-[QA977] Umi demande ensuite deux cornes en parfait état. Les yétis les plus puissants de la même zone les portent.
-[QC977] Recherche les patriarches et matriarches. Essaie les individus isolés avant de poursuivre au fond de la grotte.
-[QT977] Retourne à Long-Guet. La suite exige plusieurs vols entre continents et peut attendre.
-Réserve d’XP si tu veux davantage de quêtes avant Hyjal. Si tu es déjà presque 57, reste à Long-Guet et passe directement à Evie. Sinon, garde ta pierre à Long-Guet et fais une boucle Alliance dans les Maleterres de l’Ouest, accessible depuis Forgefer.
+Pour varier les combats avant 57, garde ta pierre à Long-Guet et rejoins le camp du Noroît dans les Maleterres de l’Ouest. La colline des Chagrins, les loups malades et les ours de Mulgris ont des compteurs fixes. Tu peux aussi rester dans l’ouest du Berceau et alterner les deux chasses de Salfa et Donova.
 [O][QA5090] À Forgefer, prends l’appel aux armes pour le camp du Noroît auprès du messager de l’Aube d’argent. Si tu l’as déjà pris à Hurlevent ou Darnassus, rends ta propre version au commandant et continue.
 [O][QT5090] Rejoins le commandant Ashlam au camp du Noroît. Active le vol Alliance.
 [O][QA5092] Prends la mission de nettoyage de la colline des Chagrins.
@@ -85,8 +80,8 @@ Réserve d’XP si tu veux davantage de quêtes avant Hyjal. Si tu es déjà pre
 [O][QC4985] Tue huit grizzlis en longeant les bois et reviens à la ferme.
 [O][QT4985] Rends la chasse à Mulgris.
 [O][QT5223] Rends le troisième échantillon au camp. Utilise ensuite ta pierre pour rejoindre Long-Guet.
-[QA92859] Dès 55, Evie Whirlbrew à Long-Guet propose une potion pour la traversée des gorges. Obtiens-la dès maintenant.
-[QC92859] Prends cinq fourrures sur les chimères Noroît et cinq plumes sur les chouettes du Berceau-de-l’Hiver.
-[QT92859] Récupère les trois potions auprès d’Evie. Garde-les dans tes sacs pour l’entrée d’Hyjal.
-Si tu es encore 55–56, boucle les Tombe-hiver à l’ouest de Long-Guet. Leurs ennemis isolés rapportent de l’XP, des étoffes et de la réputation. Si ton DPS baisse sur les ennemis jaunes, reviens aux yétis ou aux furbolgs du nord de Gangrebois. Vise le niveau 57 avant la gorge.
+[O][QA92859] Exception pour Hyjal : Evie demande cinq fourrures de chimère et cinq plumes de chouette. Les trois potions diminuent la détection sur le passage des démons. Ne prends cette collecte que si tu choisis Hyjal. Tu peux atteindre 60 dans le Berceau et en Silithus.
+[O][QC92859] Prends cinq fourrures sur les chimères Noroît et cinq plumes sur les chouettes du Berceau-de-l’Hiver.
+[O][QT92859] Récupère les trois potions auprès d’Evie. Garde-les dans tes sacs pour l’entrée d’Hyjal.
+À 53, privilégie les jardiniers et éclaireurs Mort-bois du sud de Gangrebois (48–50). Vers 55–56, passe aux Tombe-hiver isolés près des sources de Donova. Les pisteurs sont 53–54. Si ceux-ci sont encore jaunes et te coûtent trop de vie, reviens aux cibles vertes de Gangrebois. Tu peux atteindre 57 sans les fourrures ni les cornes d’Umi.
 ]=], "Fureur solo - Forever")

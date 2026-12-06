@@ -15,6 +15,14 @@ Au niveau 20, apprends Ambidextrie. Les deux carnets « Forge pour le guerrier �
 Choisir les armes à faire forger
 Sur ton guerrier, clique sur « Armes » près de la fenêtre GuideLime ou tape /armesfury. Compare les armes à une main proposées avec ton équipement. Avant le niveau 20, prépare ta main principale. Une fois Ambidextrie apprise, vérifie aussi la main gauche avant de commander une arme à ton forgeron. Les récompenses de Riverglades figurent dans la comparaison pour t’aider à décider si un craft vaut encore ses composants.
 
+Choisir les quêtes vertes et les remises utiles
+Commence par les quêtes vertes à compteur fixe, les courriers et les objets posés à un emplacement connu. Fais une jaune si tu peux isoler ses cibles et que le trajet ou la récompense vaut le détour. Pour un combat orange ou rouge, la veille te propose de le différer. Une livraison prête peut être rendue tout de suite. La couleur de la quête et celle des ennemis sont indiquées séparément par le jeu. Dans une grotte ou pour une escorte, regarde aussi les groupes sur le chemin.
+Les grandes collectes de butin sur les monstres ont été retirées du parcours principal. Les trois prises obligatoires d’un objet sur une cible nommée concernent Gobbler, le second Snellig et le capitaine Halyndor, aux Paluns. Si tu veux la masse à une main de Dunston, accepte en connaissance de cause le détour des peaux de lions. Avant de quitter une zone, rends les objectifs accomplis. Les boucles d’ennemis verts à la fin des chapitres servent à combler l’XP manquante après les quêtes faciles.
+Tape /quetesfury pour voir les quêtes de ton journal à rendre en priorité et celles que tu conserves pour un autre chapitre. /quetesfury tout affiche chaque remise prévue. Pour vérifier une quête avant de partir, utilise son numéro, par exemple /quetesfury 237 au Loch Modan.
+Sur ton guerrier humain, les alertes fonctionnent quand un chapitre de progression Fureur solo est sélectionné. Le guide consulte la difficulté du client pour ton personnage. Une marge de deux niveaux autour de la plage de trivialité actuelle signale les quêtes à rendre rapidement. Sans plage disponible, le guide prévient dès quatre niveaux d’avance. Si le client n’a pas fourni la couleur, le message l’indique.
+Si une entrée est déjà grise, regarde la suite indiquée. Aux Paluns, les gnolls de Rethiel ouvrent les silex, puis les rampants (niveau de quête 26). Une posture ou une bonne arme à une main peut aussi justifier le détour. Pour une collecte isolée déjà grise, passe la prise dans GuideLime. Maintiens Maj avant de parler au PNJ et pendant le dialogue si tu veux décider toi-même malgré l’acceptation ou la remise automatique de GuideLime.
+En cours de mise à jour, les quêtes déjà rendues sont reconnues par le jeu. Si une quête de la version 1.1 a été retirée et que tu la portes encore, /quetesfury indique son ancienne remise. Certaines consignes manuelles reformulées peuvent réapparaître. Rethiel figure désormais à la fin des Paluns dans le chapitre 23–27.
+
 Signaler une étape en jouant
 Clique sur « Signaler » ou tape /retourfury au moment où tu rencontres le problème. Vérifie la ligne affichée. Les boutons « Préc. » et « Suiv. » permettent de retrouver l’étape que tu viens de terminer. Choisis un motif, ajoute une note si besoin, puis clique sur « Enregistrer ». Le journal conserve le chapitre, la ligne et ses quêtes, ton niveau et ta position à l’ouverture quand le jeu la fournit.
 Tape /retourfury export pour copier les retours de ce personnage et colle-les dans la conversation. Si le journal compte plusieurs pages, copie les pages souhaitées l’une après l’autre.
@@ -23,7 +31,7 @@ Trier les sacs
 Sur ton guerrier humain, survole un objet suivi dans tes sacs. Son infobulle indique son usage ou le nombre d’exemplaires jetables. Tape /sacguide pour afficher les objets que tu peux retirer et la quantité pour chaque objet. Les quantités portent sur l’ensemble des sacs portés. Pour un lot de pages, la quantité conseillée peut correspondre à une fraction de la pile. L’indication « vendre ou envoyer » tient compte de l’utilité des doubles pour un autre personnage.
 Les règles se basent sur les quêtes rendues par ce personnage. Une quête abandonnée reste un motif de conservation. Seuls les objets documentés portent une annotation. Le tri, l’envoi et la vente sont manuels.
 
-Version 1.1.0 • WoW Forever 1.60.1 • 6 décembre 2026.
+Version 1.2.0 • WoW Forever 1.60.1 • 6 décembre 2026.
 Les formats et les identifiants ont été vérifiés hors jeu. Le temps de parcours et les gains d’XP dépendent de ton personnage.
 
 Références
