@@ -40,7 +40,8 @@ def routes(chapters, name, visited=()):
     events = []
     for number, line in enumerate(lines, 1):
         for action, quest_id in QUEST.findall(line):
-            events.append((action, int(quest_id), "[O]" in line, f"{file}:{number}"))
+            optional = "[O]" in line or "[OC]" in line
+            events.append((action, int(quest_id), optional, f"{file}:{number}"))
         for target in LINK.findall(line):
             target = target.strip()
             if target not in chapters:
@@ -69,7 +70,7 @@ def load_prerequisites(quest_ids):
     return {int(quest): groups for quest, groups in data["prerequisites"].items()}
 
 
-def validate(events, required_only, requirements):
+def validate(events, required_only, requirements, pickup_windows=()):
     open_quests = {}
     finished = set()
     issues = set()
@@ -86,7 +87,9 @@ def validate(events, required_only, requirements):
             alternatives = groups.get("any", ())
             if alternatives and finished.isdisjoint(alternatives):
                 issues.add(f"#{quest} taken at {here} before any alternative turn-in {alternatives}")
-            if quest in open_quests:
+            # A required pickup can repeat a time-limited offer a player passed.
+            # If already in the log, GuideLime completes that pickup immediately.
+            if quest in open_quests and (optional or open_quests[quest] not in pickup_windows):
                 issues.add(f"#{quest} taken again at {here}; already taken at {open_quests[quest]}")
             else:
                 open_quests[quest] = here
@@ -165,6 +168,8 @@ def main():
     args = parser.parse_args()
     print(f"{check_elwynn_waypoints(args.addon)} authored waypoints checked in the level 6-12 chapter.")
     chapters = load_chapters(args.addon)
+    pickup_windows = {f"{file}:{number}" for file, _, _, _, lines in chapters.values()
+                      for number, line in enumerate(lines, 1) if "[OC]" in line and "[QA" in line}
     starts = [name for name, chapter in chapters.items() if chapter[1] == 1]
     if len(starts) != 1:
         raise ValueError("Expected one level-1 entry chapter")
@@ -179,7 +184,7 @@ def main():
         seen_chapters.update(path)
         quest_ids.update(e[1] for e in events)
         for mode, only_required in (("all pickups", False), ("required steps only", True)):
-            for issue in validate(events, only_required, requirements):
+            for issue in validate(events, only_required, requirements, pickup_windows):
                 issues[issue].add(mode)
     if set(chapters) != seen_chapters:
         raise ValueError("Unreachable chapters: " + ", ".join(sorted(set(chapters) - seen_chapters)))

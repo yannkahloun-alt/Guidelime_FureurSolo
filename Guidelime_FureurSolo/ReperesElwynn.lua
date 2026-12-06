@@ -18,7 +18,11 @@ local function actionKey(text)
             actions[#actions + 1] = "[" .. tag .. "]"
         end
     end
-    if #actions > 0 then return table.concat(actions) end
+    if #actions > 0 then
+        -- Keep a time-limited opportunity distinct from its later required step.
+        local window = text:find("[OC]", 1, true) and "[OC]" or ""
+        return window .. table.concat(actions)
+    end
     return text
 end
 
