@@ -47,7 +47,7 @@ Rejoins la route des Carmines vers l’est. Aux Trois chemins, suis la route ver
 Utilise ta pierre de foyer pour rentrer à l’auberge de Comté-de-l’Or [G43.8,65.8,18 Elwynn Forest][H][C].
 Au carrefour, rends le rapport de Thomas à Dughan [G42.1,65.9,12 Elwynn Forest]. [QT39]
 Prends « Les armures de cuir et d’étoffe » chez Dughan au carrefour [G42.1,65.9,12 Elwynn Forest]. [QA59]
-[OC]Garde le jeton pour le retour du Loch. Tu passeras chez Sara [L79.5,68.8 Elwynn Forest] en repartant du manoir de Haggard.
+[OC]Garde le jeton pour le retour de Sombrivage. Tu passeras chez Sara [L79.5,68.8 Elwynn Forest] en repartant du manoir de Haggard.
 Rends aussi la reconnaissance de Jaspe à Dughan [G42.1,65.9,12 Elwynn Forest]. [QT76]
 Donne les dix poussières d’or à Remy « Deux fois » [G42.1,67.3,12 Elwynn Forest]. [QT47]
 À l’auberge de Comté-de-l’Or, rends les huit grandes bougies à William [G43.3,65.7,12 Elwynn Forest]. [QT60]
@@ -69,7 +69,7 @@ Affaiblis Bartleby jusqu’à sa reddition dans la taverne [G76.8,52.5,15 Stormw
 Reparle à Bartleby [G76.8,52.5,12 Stormwind City]. [QT1640]
 Prends sa chope [G76.8,52.5,12 Stormwind City]. [QA1665]
 Rends la chope à Harry [G77.1,53.3,12 Stormwind City]. Tu apprends *Posture défensive*, *Provocation* et *Fracasser armure rang 1*. [QT1665]
-Avant de quitter Harry, prends « Maréchal Haggard » [G77.1,53.3,12 Stormwind City]. Tu iras au manoir du val d’Est au niveau 12, avec le jeton pour Sara. [QA1666]
+Avant de quitter Harry, prends « Maréchal Haggard » [G77.1,53.3,12 Stormwind City]. Tu iras au manoir du val d’Est après Sombrivage, avec le jeton pour Sara. [QA1666]
 [O]Si tu veux miner et que tu as manqué Kelsey, apprends le *Minage* chez Gelman Main-de-pierre [L59.2,37.8 Stormwind City]. Sa voisine Brooke vend la pioche. [SK Mining 1 -]
 [O][A Mining1]À la forge du quartier des Nains, utilise *Fondre le cuivre* sur ton minerai pour atteindre *20 en Minage*. Si tu en manques, mine le cuivre de Dun Morogh en chemin. [L59.2,37.8 Stormwind City][SK Mining 20 -]
 [OC][A Mining20]Si tu as l’initiation au minage, rends-la à Gelman Main-de-pierre [L59.2,37.8 Stormwind City]. La *Magnétite* augmente la puissance d’attaque en mêlée quand tu t’assieds au camp. [QT97923]

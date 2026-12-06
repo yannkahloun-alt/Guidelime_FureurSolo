@@ -1,18 +1,10 @@
 local _, addon = ...
 addon.EnregistrerGuide([=[
-[N 12-15 Haggard et la marche de l’Ouest]
-[D Retour du Loch par Hurlevent. Retrouve Haggard et Sara avant de rejoindre Gryan et Alba à la colline des Sentinelles.]
+[N 14-15 Haggard et la marche de l’Ouest]
+[D Après Sombrivage, prends le griffon de Comté-du-Lac. Retrouve Haggard et Sara avant de rejoindre Gryan et Alba à la colline des Sentinelles.]
 [GA Human,Warrior,Forever]
 [NX 15-16 Salle des Thanes]
 [GG OFF][GL OFF]
-Depuis la station d’Algaz, prends ta pierre pour rentrer à la Rose dorée à Hurlevent [G60.4,75.3,15 Stormwind City][H][C]. Si elle recharge, reprends le griffon de Thelsamar pour Forgefer puis le tram. Si tu arrives à Comté-de-l’Or, remonte à pied jusqu’à Hurlevent.
-À ton retour du Loch, passe chez Catherine Leland, au canal du quartier commerçant [G55.1,69.8,12 Stormwind City]. Achète une *Verroterie brillante* pour le pêcheur du port. [CI6529,1 -]
-Chez Catherine, achète aussi trois *Asticots* (Nightcrawlers) pour le même pêcheur [G55.1,69.8,12 Stormwind City]. [CI6530,3 -]
-Au port de Hurlevent, prends la commande d’appâts de Gilbert Gray [G26.2,47.1,12 Stormwind City]. [QA95065]
-Remets-lui la verroterie et les trois appâts sur place [G26.2,47.1,12 Stormwind City]. [QT95065]
-Au quartier des Nains, apporte la commande de Foudrepique à Furen Barbe-longue [G64.6,37.2,12 Stormwind City]. Si tu as encore une initiation de Sam prête, Gelman et Fée sont tout près. [QT1338]
-En Vieille ville, ouvre l’entraînement d’Ilsa Corbin au centre de commandement [G80.4,59.8,12 Stormwind City]. Si tu connais déjà les trois techniques du niveau 12, coche cette étape. [T]
-[OC]Chez Ilsa, apprends *Fulgurance*, *Cri de guerre rang 2* et *Coup de bouclier* (10 pièces d’argent chacun avant remise). Avec ton bouclier équipé, le dernier interrompt les sorts.
 Rejoins Dungar, le maître des griffons de Hurlevent [G71.0,72.5,12 Stormwind City][C]. Si tu découvres son relais, reparle-lui pour ouvrir la carte des vols.
 Prends le vol pour Comté-du-Lac chez Dungar [L71.0,72.5 Stormwind City][F Lakeshire][C]. Si le vol est inaccessible, suis la route de Comté-de-l’Or vers le camp de bûcherons du val d’Est.
 Depuis le griffon des Carmines, suis la route vers Elwynn par les Trois chemins. Au val d’Est, parle au maréchal Haggard dans le manoir à l’est du camp [G84.6,69.4,12 Elwynn Forest]. [QT1666]
@@ -36,6 +28,7 @@ Descends voir Thor, le maître des griffons [G56.5,52.6,12 Westfall]. Découvre 
 Prends chez Thor [G56.5,52.6,12 Westfall] le message pour Osric. Reparle à Thor pour acheter le vol vers Hurlevent. [QA6281]
 Depuis l’arrivée des griffons à Hurlevent [L71.0,72.5 Stormwind City], gagne l’armurerie de la Vieille ville. Donne le message à Osric Strang [G77.2,61.0,12 Stormwind City]. [QT6281]
 Avant de quitter l’armurerie, prends la caisse d’Osric pour le maître des griffons [G77.2,61.0,12 Stormwind City]. [QA6261]
+[OC]Si tu as atteint le niveau 14, passe chez Ilsa Corbin, juste à côté de l’armurerie [L80.4,59.8 Stormwind City]. Apprends *Cri démoralisant* et *Revanche* pour la salle des Thanes.
 [O][A Engineering20]Au quartier des Nains, rends l’initiation à Fée Dérailleur [L61.9,30.6 Stormwind City] pour apprendre à fabriquer le *Robot vendeur de composants*. [QT97918]
 [O][A Mining20]Remets l’initiation au minage à Gelman Main-de-pierre [L59.2,37.8 Stormwind City]. Pour fabriquer ta première *Magnétite*, garde une barre de cuivre et une pierre brute. [QT97923]
 [O]Si tu as le journal de Théocrite, monte à la tour du quartier des Mages. Garion Wendell [L48.9,86.5 Stormwind City] te propose sa quête. [QA79092]

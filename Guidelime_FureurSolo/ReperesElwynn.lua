@@ -7,12 +7,14 @@ local group = "Fureur solo - Forever "
 local abbey = group .. "1-6 Comté-du-Nord"
 local eastvale = group .. "8-10 Jaspe et le val d’Est"
 local mixed = group .. "10-11 Hurlevent et Dun Morogh"
+local oldHaggard = group .. "12-15 Haggard et la marche de l’Ouest"
 local sections = {
     "6-8 Comté-de-l’Or et Fondugouffre",
     "8-10 Elwynn et Hurlevent",
     "10-11 Forgefer et Dun Morogh",
     "10-12 Loch Modan et la vallée des Rois",
-    "12-15 Haggard et la marche de l’Ouest",
+    "12-14 Sombrivage",
+    "14-15 Haggard et la marche de l’Ouest",
     "15-16 Salle des Thanes",
     "16-18 Loch Modan et le barrage",
     "18-20 La Confrérie défias et les Carmines",
@@ -23,10 +25,10 @@ local sections = {
 -- Each former chapter occupies a contiguous set of pages. Two pages span
 -- the old chapter boundaries, at the first militia and the horseshoe delivery.
 local ranges = {
-    [elwynn] = {1, 5}, [westfall] = {5, 8}, [duskwood] = {8, 11},
-    [eastvale] = {2, 2}, [mixed] = {2, 3},
+    [elwynn] = {1, 6}, [westfall] = {6, 9}, [duskwood] = {9, 12},
+    [eastvale] = {2, 2}, [mixed] = {2, 3}, [oldHaggard] = {5, 6},
 }
-local joins = {[5] = "[QA12]", [8] = "[QT118]"}
+local joins = {[6] = "[QA12]", [9] = "[QT118]"}
 local pages = {}
 local sectionNumber = {}
 for i, title in ipairs(sections) do sectionNumber[title] = i end
@@ -193,6 +195,10 @@ local function sectionIndex(source)
         local guide = pages[i]
         for _, step in ipairs(guide.steps) do
             indexStep(index, step)
+            -- Earlier routes ended the Stormwind errands at the port. Their
+            -- hearthstone notes belong to the trip from Algaz, even though
+            -- the new chapter returns to the same inn from Darkshore.
+            if i == 5 and step.text:find("[QT95065]", 1, true) then break end
         end
     end
     return index
@@ -274,15 +280,20 @@ local function isAction(step)
     return header ~= "N" and header ~= "NX" and header ~= "D" and header ~= "GA" and header ~= "GG"
 end
 
-local function startedDunMorogh(progress)
-    local rows = progress[pages[3].name] or {}
-    for _, step in ipairs(pages[3].steps) do
-        local id = tonumber(step.text:match("%[Q[ACT](%d+)"))
-        if id and (rewarded(id) or logContains(id)) then return true end
+local function startedSection(guide, progress)
+    local rows = progress and progress[guide.name] or {}
+    for _, step in ipairs(guide.steps) do
+        -- A quest carried through the previous chapter (Haggard, Sara) is
+        -- only evidence here once turned in. Training can be done elsewhere.
+        local action, id = step.text:match("%[Q([ACT])(%d+)")
+        local optional = step.text:find("[O]", 1, true) or step.text:find("[OC]", 1, true)
+        if id and (guide == pages[3] or not optional) then
+            id = tonumber(id)
+            if rewarded(id) or (action == "A" and logContains(id)) then return true end
+        end
         local row = rows[step.line]
         if row and (row.skip or row.completed) and isAction(step)
-                and not step.text:find("[O]", 1, true) and not step.text:find("[OC]", 1, true)
-                and not step.text:find("[LI", 1, true) then return true end
+                and not optional and not step.text:find("[LI", 1, true) then return true end
     end
 end
 
@@ -366,7 +377,7 @@ local function split(progress, notes)
     -- In 1.4.x the Loch detour held quest entries archived under a fourth
     -- title. Navigation checkboxes from that obsolete detour do not carry over.
     local loch = {}
-    for _, i in ipairs({4, 7}) do
+    for _, i in ipairs({4, 8}) do
         for _, step in ipairs(pages[i].steps) do
             local key = actionKey(step.text)
             if key and key:match("^%[Q[ACT]%d") then loch[key] = step end
@@ -380,13 +391,13 @@ end
 -- The last human errands and the tram used to open the Dun Morogh page.
 -- Its old entry link now falls immediately before Argus in the middle of
 -- Elwynn. Keep notes there without making its checkbox skip Argus's quest.
-local function moveCapital(progress, notes)
-    for _, source in ipairs({eastvale, mixed}) do
+local function moveRegionalPages(progress, notes)
+    for _, source in ipairs({eastvale, mixed, oldHaggard}) do
         if (progress and progress[source]) or (notes and notes[source]) then
             local index = sectionIndex(source)
-            if source == mixed then
-                local guide = pages[3]
-                index[link(sections[4])] = {guide = guide, line = guide.lines}
+            if source ~= eastvale then
+                local guide = pages[ranges[source][2]]
+                index[link(guide.next[1])] = {guide = guide, line = guide.lines}
             end
             local oldLink = link(mixed:sub(#group + 1))
             if source == eastvale then
@@ -407,7 +418,7 @@ local function repairSingle(guide, progress, notes)
     local nextTitle = guide.next and guide.next[1]
     if nextTitle then
         local old = guide.name == abbey and elwynn or guide.name == oldLoch and westfall
-            or guide == pages[1] and eastvale
+            or guide == pages[1] and eastvale or guide == pages[4] and oldHaggard
         if old then
             for _, data in pairs({progress = progress, notes = notes}) do
                 replaceLink(data[guide.name], old:sub(#group + 1), nextTitle)
@@ -452,12 +463,13 @@ local function migrate()
     -- Align existing 1.6.0 saves before merging any older rows whose page
     -- titles changed in 1.6.0. New keg and boss rows must start independently.
     repairSingle(pages[1], progress, notes)
+    repairSingle(pages[2], progress, notes)
     repairSingle(pages[3], progress, notes)
     -- Native GuideLime compares page length and cannot detect the Loch
     -- turn-ins changing order on a page with the same number of steps.
     repairSingle(pages[4], progress, notes)
-    repairSingle(pages[6], progress, notes)
-    moveCapital(progress, notes)
+    repairSingle(pages[7], progress, notes)
+    moveRegionalPages(progress, notes)
     if pages.loch then keepLochNotes(pages.loch, notes) end
     for _, old in ipairs({elwynn, westfall, duskwood, oldLoch}) do
         if (progress and progress[old]) or (notes and notes[old]) then
@@ -466,11 +478,15 @@ local function migrate()
         end
     end
     if pages.loch then repairSingle(pages.loch, progress, notes) end
-    restoreDurgenKill(pages[6], progress)
+    restoreDurgenKill(pages[7], progress)
     if char and ranges[char.currentGuide] then
         local source = char.currentGuide
-        if source == mixed and startedDunMorogh(progress or {}) then
+        if source == mixed and startedSection(pages[3], progress) then
             char.currentGuide = pages[3].name
+        elseif (source == oldHaggard or source == elwynn) and startedSection(pages[6], progress) then
+            char.currentGuide = pages[6].name
+        elseif source == oldHaggard then
+            char.currentGuide = pages[5].name
         else
             char.currentGuide = resume(source)
             if source == mixed and char.currentGuide == pages[2].name then

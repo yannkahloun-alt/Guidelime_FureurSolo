@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 10-12 Loch Modan et la vallée des Rois]
 [D Premier passage au Loch. Défends la vallée, ouvre le relais de Thelsamar et rapporte les caisses de Ruisselant à Foudrepique.]
 [GA Human,Warrior,Forever]
-[NX 12-15 Haggard et la marche de l’Ouest]
+[NX 12-14 Sombrivage]
 [GG OFF][GL OFF]
 Depuis le poste de la porte Nord, reviens à la fourche et prends la route du sud vers la porte Sud. Traverse le tunnel vers le Loch Modan et, à la sortie, entre dans la vallée des Rois [G21.0,75.7,35 Loch Modan][C].
 Près de la tour, prends « À la défense des terres du roi » auprès du montagnard Cobbleflint [G22.1,73.1,12 Loch Modan]. [QA224]

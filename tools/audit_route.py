@@ -210,7 +210,8 @@ def check_elwynn_waypoints(ordered):
          "[QT432]", "[QT433]", "[QT96390]", "[QT96391]", "[QA96393]", "[QA419]", "[QT417]",
          "[QA224]", "[QA267]", "[QC224,1]", "[XP11]", "[QC224,2]", "[QC267]", "[QT267]",
          "[QT224]", "[QA237]", "[P Thelsamar]", "[QA1339]", "[QT1339]", "[QT353]", "[QT307]",
-         "[QA1338]", "[XP12]", "[H][C]", "[QT95065]", "[QT1338]", "[F Lakeshire]", "[QT1666]",
+         "[QA1338]", "[XP12]", "[H][C]", "[CI6529,1 -]", "[CI6530,3 -]", "[T]", "[QT1338]",
+         "[QA95065]", "[QT95065]", "[P Auberdine]", "[F Lakeshire]", "[QT1666]",
          "[QA1667]", "[QC1667]", "[QT1667]", "[QT59]", "[QA36]"),
     ):
         offset = 0
@@ -226,7 +227,7 @@ def check_elwynn_waypoints(ordered):
             [("C", "267")], [("T", "267")], [("T", "224")], [("A", "237")]]:
         raise ValueError("At the Valley of Kings tower, turn in eight teeth and the first defense before leaving")
     coordinate = re.compile(r"([GL])(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)(?:,(\d+))? "
-                            r"(Elwynn Forest|Stormwind City|Westfall|Redridge Mountains|Ironforge|Dun Morogh|Loch Modan)")
+                            r"(Elwynn Forest|Stormwind City|Westfall|Redridge Mountains|Ironforge|Dun Morogh|Loch Modan|Darkshore)")
     total = 0
     for file, number, line in records:
         optional = "[O]" in line or "[OC]" in line
@@ -271,6 +272,49 @@ def check_tram_transition(ordered):
         raise ValueError("Start the Dun Morogh chapter at Monty and finish it with Hammerfoot")
     if not re.search(r"\[G[^\]]+ Loch Modan\]\[C\]", loch[0]):
         raise ValueError("Start the Loch Modan chapter at the passage into the Valley of Kings")
+
+
+def check_first_darkshore_visit(chapters, ordered):
+    # The first visit is part of the human main route. Its quests must close
+    # here even when the player skips the old Darkshore supplement at 18–23.
+    visit = next((c for c in ordered.values() if any("[P Auberdine]" in row for row in c[4])), None)
+    if not visit:
+        raise ValueError("The main route must visit Auberdine after the first Loch Modan chapter")
+    file, _, _, _, lines = visit
+    required = [row for row in lines if "[O]" not in row and "[OC]" not in row]
+    before, _, after = "\n".join(required).partition("[P Auberdine]")
+    if not re.search(r"\[G21\.8,56\.9,\d+ Stormwind City\]\[C\]", before):
+        raise ValueError(f"{file}: give the Stormwind departure pier before Auberdine's flight master")
+    if not any("[H][C]" in row and "Stormwind City]" in row and
+               "[L30.5,40.9 Darkshore]" in row for row in after.splitlines()):
+        raise ValueError(f"{file}: give both the Stormwind hearth and Auberdine's return pier")
+    local_rows = [row for row in lines if re.search(r"\[[GL][^\]]+ Darkshore\]", row)]
+    pickups = {q for row in local_rows for action, q in QUEST.findall(row) if action == "A"}
+    returns = {q for row in local_rows for action, q in QUEST.findall(row) if action == "T"}
+    if pickups != returns:
+        raise ValueError(f"{file}: first Darkshore visit has unmatched quests {sorted(pickups ^ returns)}")
+    if any("[XP14]" in row for row in required):
+        raise ValueError(f"{file}: leave for Haggard at 13 if the Darkshore quests are complete")
+    for quest in ("3524", "953", "4813", "984"):
+        if not any(f"[QT{quest}]" in row for row in required):
+            raise ValueError(f"{file}: missed main-route Darkshore hand-in #{quest}")
+    for chapter, _, _, _, other_lines in chapters.values():
+        if chapter == file:
+            continue
+        repeats = {q for row in other_lines for action, q in QUEST.findall(row) if action == "A"} & pickups
+        if repeats:
+            raise ValueError(f"{chapter}: repeats quests from the first Darkshore visit {sorted(repeats)}")
+    sequence = chapter_interval(ordered, "[QT307]", "[QT98423]")
+    required_text = "\n".join(row for _, _, row in sequence if "[O]" not in row and "[OC]" not in row)
+    # Keep Stormwind as the hearth destination for Haggard. Setting it at
+    # Auberdine would strand the player when following the return instruction.
+    if any("[S]" in row for row in local_rows):
+        raise ValueError(f"{file}: keep the hearthstone in Stormwind during the Darkshore visit")
+    for tag in ("[QA1338]", "[QT95065]", "[P Auberdine]", "[QT4813]", "[F Lakeshire]",
+                "[QT1667]", "[QT59]", "[QT13]", "[QA96394]"):
+        _, found, required_text = required_text.partition(tag)
+        if not found:
+            raise ValueError(f"Missing or misplaced required step on the first Darkshore route: {tag}")
 
 
 def check_dun_morogh_drops(chapters, ordered):
@@ -367,6 +411,7 @@ def main():
     print(f"{check_elwynn_waypoints(ordered)} authored waypoints checked from Sam's camp in Elwynn "
           "through the first Sentinel Hill deliveries.")
     check_tram_transition(ordered)
+    check_first_darkshore_visit(chapters, ordered)
     check_required_dungeons(ordered)
     check_dun_morogh_drops(chapters, ordered)
     # The old Loch supplement stays available by name exclusively for upgrades.
