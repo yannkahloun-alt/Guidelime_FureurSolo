@@ -288,20 +288,29 @@ def check_first_darkshore_visit(chapters, ordered):
     if not any("[H][C]" in row and "Stormwind City]" in row and
                "[L30.5,40.9 Darkshore]" in row for row in after.splitlines()):
         raise ValueError(f"{file}: give both the Stormwind hearth and Auberdine's return pier")
-    # Business in Auberdine starts in Stormwind after level 12. A character
-    # who sails without it must be able to finish the whole local circuit.
-    for tag, marker, zone in (("[QA97894]", "[OC]", "Stormwind City"), ("[QT97894]", "[O]", "Darkshore")):
+    # Characters below 13 can sail without Borgus's delivery. Players who
+    # leave the beach without six legs can likewise finish the local circuit.
+    optional_steps = (("[QA97894]", "[OC]", "Stormwind City"), ("[QT97894]", "[O]", "Darkshore"),
+                      ("[QA983]", "[OC]", "Darkshore"), ("[QC983]", "[OC]", "Darkshore"),
+                      ("[QT983]", "[O]", "Darkshore"))
+    for tag, marker, zone in optional_steps:
         matching = [row for row in lines if tag in row]
         if len(matching) != 1 or marker not in matching[0] or not re.search(
                 rf"\[L[\d.]+,[\d.]+ {zone}\]", matching[0]):
             raise ValueError(f"{file}: keep {tag} optional and in {zone} on the way to Auberdine")
+        if tag == "[QT983]" and "[A IT5385>5]" not in matching[0]:
+            raise ValueError(f"{file}: show Buzzbox 827's hand-in only with six crawler legs")
     trip = "\n".join(lines)
-    for tag in ("[QT1338]", "[QA97894]", "[QA95065]", "[P Auberdine]", "[QA984]", "[QT97894]", "[QA954]"):
+    for tag in ("[QT1338]", "[QA97894]", "[QA95065]", "[P Auberdine]", "[QA3524]", "[QA983]",
+                "[QA98025]", "[QA984]", "[QT97894]", "[QA954]", "[QC983]", "[QC3524]",
+                "[QT983]", "[QT3524]"):
         _, found, trip = trip.partition(tag)
         if not found:
-            raise ValueError(f"{file}: offer Borgus after Furen and visit Gorbold on the way to Thundris")
+            raise ValueError(f"{file}: optional Auberdine delivery or beach stop misplaced near {tag}")
     if any("[QA982]" in row for row in lines):
         raise ValueError(f"{file}: the level 12–14 delivery ends at Gorbold")
+    if any("[QA1001]" in row for row in lines):
+        raise ValueError(f"{file}: the optional beach hunt ends at Buzzbox 827")
     local_rows = [row for row in lines if re.search(r"\[[GL][^\]]+ Darkshore\]", row)]
     pickups = {q for row in local_rows for action, q in QUEST.findall(row) if action == "A"}
     returns = {q for row in local_rows for action, q in QUEST.findall(row) if action == "T"}

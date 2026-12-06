@@ -17,12 +17,14 @@ Remets-lui la verroterie et les trois appâts sur place [G26.2,47.1,12 Stormwind
 Au port de Hurlevent, attends le bateau d’Auberdine au quai sud-ouest [G21.8,56.9,18 Stormwind City][C]. Monte à bord et reste dessus jusqu’au quai de Sombrivage. Garde ta pierre liée à Hurlevent pour le retour.
 À Auberdine, remonte le long ponton et tourne à droite vers les hippogriffes. Parle à Caylais pour ouvrir le trajet [G36.3,45.6,12 Darkshore]. [P Auberdine]
 À côté des hippogriffes, Gwennyth Bly’Leggonde veut un os de la créature échouée au sud du village [G36.6,45.6,12 Darkshore]. [QA3524]
+[OC]À l’étage de l’auberge, prends « Bigobox 827 » chez Wizbang Cranktoggle [L37.0,44.1 Darkshore] si tu veux profiter des crabes de la plage. Il demande six pattes de clampant. [QA983]
 Lis l’avis de recherche près de l’auberge et prends celui de *Jai’vhanel*, la chouette noire [G37.2,44.2,12 Darkshore]. Tu la chercheras au passage des tablettes d’Ameth’Aran. [QA98025]
 Près du puits de lune, la sentinelle Glynda Nal’Shea te demande d’examiner un cristal rouge [G37.7,43.4,12 Darkshore]. [QA4811]
 Dans la partie est d’Auberdine, prends le piège de Tharnariun pour capturer un ours malade [G38.8,43.4,12 Darkshore]. [QA2118]
 À quelques pas, Terenthis te demande de repérer le camp des furbolgs [G39.4,43.5,12 Darkshore]. [QA984]
 [O][A IT6948<0]En allant de Terenthis à Thundris, parle à Gorbold Steelhand pour rendre « Business in Auberdine » [L38.1,41.2 Darkshore]. Garde la visite des deux épaves pour plus tard. [QT97894]--OnLoad,OnStepUpdate>>VerifierLivraisonAuberdine,rendu
 Au nord du village, prends l’enquête sur Bashal’Aran chez Thundris [G37.4,40.1,12 Darkshore]. [QA954]
+[OC][A IT5385<6]En allant vers la créature échouée, tue les *clampants des marées pygmées* que tu croises sur la plage [L35.9,48.3 Darkshore]. Ramasse leurs pattes. Si tu en as moins de six à la carcasse, poursuis la reconnaissance des furbolgs. [QC983]--OnLoad,OnStepUpdate>>VerifierBigobox,collecte
 Sors par la plage au sud d’Auberdine. Écarte le murloc le plus proche et fouille la grande créature échouée au bord de l’eau pour son os [G36.4,50.9,12 Darkshore]. [QC3524]
 De la grève, remonte vers les arbres à l’est. Approche le camp des furbolgs Noirbois jusqu’à ce que la reconnaissance des furbolgs se valide [G39.0,54.1,25 Darkshore]. [QC984]
 Contourne le camp par le nord et gagne le pied de la montagne à l’est d’Auberdine. Approche-toi du grand cristal rouge jusqu’à sa découverte [G47.3,48.7,15 Darkshore]. [QC4811]
@@ -38,6 +40,7 @@ Prends chez lui la fiole vide pour la Bondissante [G37.4,40.1,12 Darkshore]. [QA
 Reviens vers le pont de l’auberge. Rends la découverte du cristal à Glynda [G37.7,43.4,12 Darkshore]. [QT4811]
 Prends son tube à essai [G37.7,43.4,12 Darkshore]. Tu rapporteras l’eau au cristal pendant la sortie vers Ameth’Aran. [QA4812]
 Au puits de lune juste au sud de Glynda, utilise son tube vide au bord de l’eau [G37.8,44.0,10 Darkshore]. Garde le tube rempli. [UI14338 -][QC4812]
+[O][A IT5385>5]Avec les six pattes, actionne la *Bigobox 827* dans l’herbe au bord de la plage, juste au sud de Gwennyth [L36.6,46.3 Darkshore]. Si tu les as réunies plus tard, la console se trouve aussi sur ton dernier retour par la côte sud. [QT983]--OnLoad,OnStepUpdate>>VerifierBigobox,rendu
 Près des hippogriffes, donne l’os de la plage à Gwennyth [G36.6,45.6,12 Darkshore]. [QT3524]
 Prends sa recherche des restes d’une tortue marine [G36.6,45.6,12 Darkshore]. [QA4681]
 Suis le grand ponton vers la mer, puis sa branche sud. Depuis le bout de cette branche, nage vers le sud-ouest et plonge sur le squelette de tortue [G31.8,46.3,12 Darkshore]. Fouille-le et remonte respirer. [QC4681]
@@ -63,5 +66,6 @@ Donne aussi la plume de Jai’vhanel à Glynda pour obtenir ta cape [G37.7,43.4,
 Rends la chasse aux vingt ours à Tharnariun [G38.8,43.4,12 Darkshore]. [QT2138]
 À côté de lui, rends les furbolgs à Terenthis [G39.4,43.5,12 Darkshore]. [QT985]
 [O]S’il te manque un peu d’XP pour le niveau 14, chasse les ours ou les félins verts et jaunes isolés dans les bois en bordure de la route sud [L38.7,58.9 Darkshore]. Si tu es encore loin du niveau, poursuis vers Haggard et Sara. [XP14]
+[OC][A IT5385<6]Tu as encore « Bigobox 827 » dans ton journal. Si tu veux la finir, les clampants sont sur la plage au sud [L35.9,48.3 Darkshore]. Sinon, tu peux abandonner cette quête dans ton journal avant de prendre ta pierre.--OnLoad,OnStepUpdate>>VerifierBigobox,depart
 Depuis Auberdine, prends ta pierre pour la Rose dorée à Hurlevent [G60.4,75.3,15 Stormwind City][H][C]. Si elle recharge ou si ton foyer est ailleurs, prends le bateau de Hurlevent au bout du grand ponton [L30.5,40.9 Darkshore]. À la descente du bateau, coche cette étape et rejoins le maître des griffons pour repartir vers Haggard.
 ]=], "Fureur solo - Forever")

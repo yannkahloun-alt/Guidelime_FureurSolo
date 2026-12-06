@@ -67,6 +67,7 @@ addon.objets = {
     [3918] = {"quest", 605}, -- Singing Crystal Shard
     [4053] = {"quest", 575}, -- Large River Crocolisk Skin
     [4104] = {"quest", 577}, -- Snapjaw Crocolisk Skin
+    [5385] = {"quest", 983}, -- Crawler Leg
     [5998] = {"quest", 1338}, -- Stormpike's Request
     [6782] = {"quest", 1667}, -- Marshal Haggard's Badge
     [6783] = {"quest", 1667}, -- Dead-tooth's Key
