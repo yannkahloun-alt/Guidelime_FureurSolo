@@ -327,10 +327,10 @@ def check_first_darkshore_visit(chapters, ordered):
     chain = [(a, q) for row in lines for a, q in QUEST.findall(row) if q == "1002"]
     if chain != [("A", "1002"), ("C", "1002"), ("T", "1002")]:
         raise ValueError(f"{file}: Buzzbox 323 must be accepted, collected, and handed in")
-    ordered_tags = ("[QT1001]", "[QA1002]", "[QC1002]", "[QC4762]", "[QT1002]")
+    ordered_tags = ("[QT1001]", "[QA1002]", "[QC4762]", "[QC1002]", "[QT1002]")
     positions = [next((i for i, row in enumerate(lines) if tag in row), -1) for tag in ordered_tags]
     if -1 in positions or positions != sorted(positions):
-        raise ValueError(f"{file}: Buzzbox 323 is handed in opportunistically after the Cliffspring sample")
+        raise ValueError(f"{file}: finish Buzzbox 323 farming after the sample, then turn in before leaving north Darkshore")
     check_buzzbox_411(file, lines)
     if not any("[QA97914]" in row for row in lines):
         raise ValueError(f"{file}: Expanding Horizons must be collected during the first visit")

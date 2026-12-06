@@ -259,6 +259,27 @@ end
 
 -- Au plus une demande par ID et par session. Le client peut aussi remplir son cache autrement.
 local demandes, annonces = {}, {}
+local bigobox323Alerte = false
+
+-- Une seule alerte au moment où le sixième croc est obtenu, indépendamment
+-- de l'étape visible et sans détourner la flèche GuideLime.
+local function signalerBigobox323()
+    local chapitre = chapitreActif()
+    local dansGuide = chapitre == "12-14 Sombrivage"
+    local enCours = dansGuide and C_QuestLog and C_QuestLog.IsOnQuest and C_QuestLog.IsOnQuest(1002)
+    if not enCours or rendue(1002) then
+        bigobox323Alerte = false
+        return
+    end
+    local compte = GetItemCount and GetItemCount(5413) or 0
+    local complete = compte >= 6 or (C_QuestLog.IsComplete and C_QuestLog.IsComplete(1002))
+    if complete and not bigobox323Alerte then
+        bigobox323Alerte = true
+        print("|cff8ed6abFureur solo|r — Bigobox 323 terminée : rends tes six crocs dès que possible à la console près de la Bondissante (Sombrivage 51.3, 24.6). Ne prends pas encore Bigobox 525.")
+    elseif not complete then
+        bigobox323Alerte = false
+    end
+end
 local chapitreSuivi, revisionPrevue
 local function demander(id)
     if not id or demandes[id] or not HaveQuestData or HaveQuestData(id) then return end
@@ -352,6 +373,7 @@ function addon.ActualiserVeilleQuetes()
     C_Timer.After(0.15, function()
         revisionPrevue = false
         quetesActives(false)
+        signalerBigobox323()
     end)
 end
 
@@ -432,13 +454,13 @@ SlashCmdList.FUREURSOLOVEILLE = function(arg)
 end
 
 local cadre = CreateFrame("Frame")
-for _, event in ipairs({"QUEST_DETAIL", "QUEST_PROGRESS", "QUEST_COMPLETE", "QUEST_FINISHED", "QUEST_DATA_LOAD_RESULT", "PLAYER_LEVEL_UP", "PLAYER_ENTERING_WORLD", "QUEST_LOG_UPDATE", "ZONE_CHANGED_NEW_AREA"}) do
+for _, event in ipairs({"QUEST_DETAIL", "QUEST_PROGRESS", "QUEST_COMPLETE", "QUEST_FINISHED", "QUEST_DATA_LOAD_RESULT", "PLAYER_LEVEL_UP", "PLAYER_ENTERING_WORLD", "QUEST_LOG_UPDATE", "ZONE_CHANGED_NEW_AREA", "BAG_UPDATE_DELAYED"}) do
     if not C_EventUtils or not C_EventUtils.IsEventValid or C_EventUtils.IsEventValid(event) then cadre:RegisterEvent(event) end
 end
 cadre:SetScript("OnEvent", function(_, event, arg, ok)
     if event == "QUEST_FINISHED" then
         dialogue, dernierMessage = nil, nil
-    elseif event == "PLAYER_ENTERING_WORLD" or event == "QUEST_LOG_UPDATE" or event == "ZONE_CHANGED_NEW_AREA" then
+    elseif event == "PLAYER_ENTERING_WORLD" or event == "QUEST_LOG_UPDATE" or event == "ZONE_CHANGED_NEW_AREA" or event == "BAG_UPDATE_DELAYED" then
         addon.ActualiserVeilleQuetes()
     elseif event == "PLAYER_LEVEL_UP" then
         if chapitreActif() then
