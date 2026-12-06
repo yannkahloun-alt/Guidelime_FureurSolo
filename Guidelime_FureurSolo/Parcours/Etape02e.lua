@@ -27,6 +27,7 @@ En repartant vers l’ouest, échange le jeton de Dughan contre une pièce d’a
 [O][A Mining1]Au même feu, prends l’initiation à la *Magnétite* si tu as appris le Minage après ton premier passage chez Sam. [L45.0,63.3 Elwynn Forest][QA97923]
 [O][A Mining1]Pour la magnétite, atteins *20 en Minage*. Mine le cuivre sur la route ou fonds le minerai restant à la forge de Comté-de-l’Or [L41.5,65.7 Elwynn Forest]. [QC97923]
 [O][A Engineering1]Pour le robot, atteins *20 en Ingénierie* avec la poudre d’explosion basique (une pierre brute par fabrication). Tu reverras Fée au prochain vol vers Hurlevent. [QC97918]
+En traversant Comté-de-l’Or vers la marche de l’Ouest, prends « Westbrook Garrison Needs Help! » chez le maréchal Dughan au carrefour [G42.1,65.9,12 Elwynn Forest]. Garde cette quête pour un passage devant la garnison, sans détour maintenant. [QA239]
 Rejoins la route de la marche de l’Ouest. Juste après le pont, Verna Furlbrow attend près du chariot [G59.9,19.4,12 Westfall]. Prends sa recette. [QA36]
 Chez Verna [G59.9,19.4,12 Westfall], prends « Poor Old Blanchy ». Ramasse les poignées d’avoine dans les sacs rencontrés au fil de nos passages dans les fermes, sans t’arrêter pour en farmer huit maintenant. Nous reviendrons près de Verna au puits de Jansen. [QA151]
 Entre dans la maison de la ferme Saldean. Donne la recette à Salma [G56.4,30.5,12 Westfall]. [QT36]
