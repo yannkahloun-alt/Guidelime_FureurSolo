@@ -1,0 +1,89 @@
+local _, addon = ...
+local group = "Fureur solo - Forever"
+local activeGuide, previousMode, hookedHost
+local loggingOut = false
+local hookedBoxes = setmetatable({}, {__mode = "k"})
+
+-- GuideLime 6.026 keeps drawing this icon even in normal-row mode. Its links
+-- use byte positions in the original EditBox markup. Invisible colour resets
+-- of the same length keep quest, map and chapter links under the cursor.
+local pin = "|TInterface\\Addons\\Guidelime\\Icons\\pushpin:12|t"
+local spacer = string.rep("|r", math.floor(#pin / 2)) .. string.rep(" ", #pin % 2)
+
+local function isActive()
+    return activeGuide and GuidelimeDataChar and GuidelimeDataChar.currentGuide == activeGuide
+end
+
+local function restoreMode()
+    if activeGuide and GuidelimeDataChar and GuidelimeDataChar.pinOngoingSteps == "DISABLED" then
+        GuidelimeDataChar.pinOngoingSteps = previousMode
+    end
+    activeGuide, previousMode = nil, nil
+end
+
+local function syncMode()
+    if not isActive() then
+        restoreMode()
+    elseif GuidelimeDataChar.pinOngoingSteps ~= "DISABLED" then
+        previousMode = GuidelimeDataChar.pinOngoingSteps
+        GuidelimeDataChar.pinOngoingSteps = "DISABLED"
+    end
+end
+
+local function clearPin(box, text)
+    if isActive() and text and text:sub(1, #pin) == pin then
+        box:SetText(spacer .. text:sub(#pin + 1))
+    end
+end
+
+local function formatRows()
+    if not isActive() then return end
+    for _, row in pairs(hookedHost.steps or {}) do
+        local box = row.textBox
+        if row.visible and row.optionalStep and box then
+            if not hookedBoxes[box] then
+                hookedBoxes[box] = true
+                hooksecurefunc(box, "SetText", clearPin)
+            end
+            clearPin(box, box:GetText())
+        end
+    end
+end
+
+local function attachHost()
+    local host = _G.GuidelimeWindow
+    if not host or host == hookedHost or not host.titleBox or not host.pinnedStepsFrame then return end
+    hookedHost = host
+    -- The title is shown or hidden before GuideLime lays out the chapter.
+    -- With inline rows the pinned container is hidden after every layout,
+    -- including those that create or replace the row widgets.
+    hooksecurefunc(host.titleBox, "Show", syncMode)
+    hooksecurefunc(host.titleBox, "Hide", syncMode)
+    hooksecurefunc(host.pinnedStepsFrame, "Hide", formatRows)
+    formatRows()
+end
+
+local callbacks = type(Guidelime[group]) == "table" and Guidelime[group] or {}
+Guidelime[group] = callbacks
+function callbacks.AfficherParcoursEnLigne(context)
+    local name = context.guide.name
+    if loggingOut or not GuidelimeDataChar or GuidelimeDataChar.currentGuide ~= name then return end
+    if not activeGuide then previousMode = GuidelimeDataChar.pinOngoingSteps end
+    activeGuide = name
+    syncMode()
+    attachHost()
+end
+
+function addon.TexteParcoursEnLigne(text, guideGroup)
+    if guideGroup ~= group then return text end
+    -- Attach the native guide callback to metadata, keeping playable lines
+    -- identical so saved completions, skips and notes still match.
+    return (text:gsub("(%[N [^%]\r\n]+%])", "%1 --OnLoad,OnStepUpdate>>AfficherParcoursEnLigne", 1))
+end
+
+local events = CreateFrame("Frame")
+events:RegisterEvent("PLAYER_LOGOUT")
+events:SetScript("OnEvent", function()
+    loggingOut = true
+    restoreMode()
+end)

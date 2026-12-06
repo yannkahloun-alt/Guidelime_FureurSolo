@@ -149,13 +149,24 @@ local function difficile(etat)
     return etat == "orange" or etat == "rouge"
 end
 
+-- Pour ces étapes, la couleur du journal ne mesure aucun combat à livrer.
+local livraisons = {
+    [40] = "Porte le message de Remy à Dughan, de l’autre côté du carrefour.",
+    [35] = "Suis la route jusqu’au garde Thomas, au pont de l’est.",
+    [99129] = "Parle à Remy pour Jason à ton retour à Comté-de-l’Or.",
+    [79092] = "Apporte le journal de Théocrite à Garion. Chaque titre différent compte pour la bibliothèque.",
+    [79093] = "Apporte le tome de Rumi à Garion. Chaque titre différent compte pour la bibliothèque.",
+}
+
 local function messageQuete(id, chapitre, niveau, titre, action)
     local etat, avis = risque(id, niveau)
     local suite = addon.suitesQuetes and addon.suitesQuetes[id]
     local gain = addon.deblocagesQuetes and addon.deblocagesQuetes[id]
     local collecte = addon.collectesQuetes and addon.collectesQuetes[id]
     local prete = action == "REWARD" or (C_QuestLog and C_QuestLog.IsComplete and C_QuestLog.IsComplete(id))
-    if difficile(etat) then
+    if livraisons[id] then
+        avis = avis .. " " .. livraisons[id]
+    elseif difficile(etat) then
         if prete then
             avis = avis .. " Objectifs remplis, tu peux la rendre."
         else
@@ -170,7 +181,7 @@ local function messageQuete(id, chapitre, niveau, titre, action)
         avis = avis .. " Fais-la si elle est courte et sûre en solo. Sinon, préfère une quête verte."
     end
     if not prete and collecte then avis = avis .. " " .. collecte end
-    if etat == "grise" or ((etat == "marge" or etat == "jaune" or difficile(etat)) and (suite or gain)) then
+    if (etat == "grise" and (not livraisons[id] or suite or gain)) or ((etat == "marge" or etat == "jaune" or difficile(etat)) and (suite or gain)) then
         avis = avis .. " " .. interet(id, niveau, etat == "grise")
     end
     if id == 94925 and action == "ACCEPT" and not prete and addon.ConseilArmeQuete then
