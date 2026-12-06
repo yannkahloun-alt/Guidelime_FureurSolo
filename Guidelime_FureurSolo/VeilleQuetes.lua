@@ -173,6 +173,10 @@ local function messageQuete(id, chapitre, niveau, titre, action)
     if etat == "grise" or ((etat == "marge" or etat == "jaune" or difficile(etat)) and (suite or gain)) then
         avis = avis .. " " .. interet(id, niveau, etat == "grise")
     end
+    if id == 94925 and action == "ACCEPT" and not prete and addon.ConseilArmeQuete then
+        local comparaison = addon.ConseilArmeQuete(94927, true)
+        if comparaison then avis = avis .. " " .. comparaison end
+    end
     return etat, nomQuete(id, titre) .. " — " .. avis .. " " .. lieuRemise(id, chapitre)
 end
 
@@ -318,6 +322,10 @@ local function journal(tout, automatique, niveau)
         elseif lignes == 0 then afficher(total .. " quête(s) du parcours en journal. Aucune alerte. /quetesfury tout pour voir les remises.")
         elseif not tout then afficher(total .. " quête(s) du parcours en journal. /quetesfury tout pour voir toutes les remises.") end
     end
+end
+
+function addon.AfficherQuetesParcours()
+    journal(true, false, UnitLevel("player"))
 end
 
 local function examinerQuete(id, charger)

@@ -4,7 +4,7 @@ addon.EnregistrerGuide([=[
 [D Guerrier Fureur ambidextre • extérieur et quêtes solo • objectifs suivis avec Questie.]
 [GA Human,Warrior,Forever]
 [NX 34-37 Strangleronce et Rives Claires]
-*Avant le bateau.* À Ingénierie 175, prépare des grenades en fer pour les groupes de lanceurs. Pour les pages des Vertes collines, /sacguide indique le nombre exact de doubles que tu peux envoyer ou vendre. [O]
+*Avant le bateau.* À Ingénierie 175, prépare des grenades en fer pour les groupes de lanceurs. Pour les pages des Vertes collines, survole une pile pour voir combien de doubles tu peux envoyer ou vendre. [O]
 Départ à Hurlevent, à la sortie de la cathédrale. Si tu maîtrises déjà la posture berserker, saute l’arène. Si elle te manque, la suite de Klannoc reste utile même grise. Tu peux quand même prendre le bateau pour les quêtes des Salines.
 [QA1718] À Hurlevent, demande L’île mortelle au maître des guerriers Wu Shen, dans la vieille ville. Répare et emporte de la nourriture. Au quartier commerçant, Kyra Boucher, marchande de composants, vend les cinq bougies sacrées que tu utiliseras plus tard à Fort-Lointain.
 Rejoins Baie-du-Butin par griffon si le vol est connu. Sinon, repars de Sombre-Comté, emprunte la route pour Strangleronce au sud du Bois de la Pénombre et suis la grande route jusqu’au tunnel de Baie-du-Butin. Longe la route même si un détour semble plus court à travers la jungle.
@@ -20,7 +20,7 @@ Depuis Cabestan, fais le détour des Salines si les basilics sont verts ou jaune
 [O][QC1175] Si tu as pris la chasse de Zherin, fais le tour de la piste pour les dix basilics de sel, dix peaux-de-cristal et six guetteurs.
 [QT1110] De retour sur la piste, livre la ferraille à Kravel.
 [O][QT1175] Avant de reprendre ton foyer, rends ta chasse aux basilics à Zherin sur la piste.
-Utilise ton foyer pour revenir à Baie-du-Butin. Pour la boucle d’Austrivage, prends le griffon si tu connais le vol. Sinon rejoins le port de Menethil et prends le bateau qui dessert Austrivage. Depuis Forgefer, la route passe par le Loch Modan et Dun Algaz.
+Utilise ton foyer pour revenir à Baie-du-Butin. Pour la boucle d’Austrivage, prends le griffon si tu connais le vol. Sinon rejoins Menethil (depuis Forgefer, passe par le Loch Modan et Dun Algaz). Embarque au quai d’Austrivage [L4.5,56.7 Wetlands] et descends au premier arrêt.
 À Austrivage, débloque le vol. Garde pour le moment ton foyer à Baie-du-Butin. Commence par les murlocs isolés de l’ouest. Si le Syndicat ou les lions d’Alterac sont orange, gagne d’abord de l’XP sur cette plage ou au manoir de Nordclos avant les collines.
 [QA536] Lieut. Farren Orinelle, sur le quai. Prépare la première sortie contre les murlocs.
 [QA505] Magistrat Henry Maleb. Cette mission t’attend dans les collines au nord.

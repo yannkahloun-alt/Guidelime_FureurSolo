@@ -4,7 +4,7 @@ addon.EnregistrerGuide([=[
 [D Guerrier Fureur ambidextre • extérieur et quêtes solo • objectifs suivis avec Questie.]
 [GA Human,Warrior,Forever]
 [NX 12-18 Marche de l’Ouest et Carmines]
-*Hurlevent.* Apprends Ingénierie au quartier des Nains. Mets de côté cuivre, pierre brute et lin. Ton forgeron peut envoyer les premières armes et pierres pour lames ou masses. Voir le carnet Ingénierie dans la liste des guides. [O]
+*Hurlevent.* Apprends Ingénierie au quartier des Nains. Mets de côté cuivre, pierre brute et lin. Ton forgeron peut envoyer les premières armes et pierres pour lames ou masses. Ouvre Aide → Ingénierie pour les recettes. [O]
 Sur le chemin de Comté-de-l’Or, présente-toi à Sam Sarsparilla près du village. [QT96627]
 À Comté-de-l’Or, donne les nouvelles de l’abbaye à Dughan. [QT54]
 Dughan veut un rapport sur la mine du sud. [QA62]

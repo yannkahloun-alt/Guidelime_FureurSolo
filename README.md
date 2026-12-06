@@ -10,23 +10,20 @@ Le parcours privilégie les chasses à compteur fixe sur des ennemis verts, les 
 2. Copie le dossier `Guidelime_FureurSolo` dans `World of Warcraft/_forever_/Interface/AddOns/`. Le fichier `Guidelime_FureurSolo.toc` doit se trouver directement dans ce dossier.
 3. Relance WoW, ouvre `/lime` et sélectionne « Fureur solo - Forever ».
 
-## Commandes en jeu
+## Pendant le jeu
 
-| Commande | Usage |
+| Quand | Dans GuideLime |
 | --- | --- |
-| `/armesfury` | Compare tes deux armes portées aux armes de forge et aux récompenses de Riverglades. |
-| `/quetesfury` | Montre les quêtes à rendre en priorité, les remises d’un autre chapitre et les anciennes remises des quêtes retirées encore en journal. |
-| `/quetesfury 237` | Consulte la couleur actuelle et la remise d’une quête précise. Remplace 237 par son identifiant. |
-| `/quetesfury tout` | Liste les remises des quêtes du parcours que tu portes. |
-| `/sacguide` | Affiche les objets de quête suivis que tu peux retirer de tes sacs et les quantités. |
-| `/retourfury` | Signale une étape avec sa ligne, ses quêtes et une note facultative. |
-| `/retourfury export` | Copie les retours enregistrés sur ce personnage. |
+| Avant les peaux de lions de Dunston | Lis la comparaison avec tes armes dans la discussion, puis décide si la masse justifie la chasse. Les trois remises d’armes des Rives Claires affichent aussi leur comparaison. Le bouton **Armes** donne le détail par main. |
+| À l’atelier | Ouvre **Aide → Ingénierie** pour les recettes ou **Aide → Forge** pour les composants à envoyer. Ton chapitre reste ouvert. Sur le forgeron, tape `/carnetfury forge` pour consulter la liste. |
+| Avant de changer de zone | **Aide → Quêtes du parcours** affiche les remises prévues et leur difficulté pour les quêtes suivies de ton journal. Survole une étape qui signale un prérequis manquant pour en lire le nom. |
+| Quand les sacs se remplissent | Après une remise, lis les quantités libérées dans la discussion. Survole une pile pour lire la raison, ou ouvre **Aide → Trier les sacs** pour consulter la liste. |
+| Quand une étape mérite une note | Clique sur **Signaler**. Retrouve les notes enregistrées sur ce personnage dans **Aide → Journal des retours**. |
 
-Les fichiers Lua et le manifeste se trouvent dans [Guidelime_FureurSolo](Guidelime_FureurSolo/). Le [mode d’emploi](Guidelime_FureurSolo/Lire-moi.txt) détaille les commandes et le parcours.
-
+Les commandes `/armesfury`, `/quetesfury`, `/sacguide` et `/retourfury` restent disponibles. Pour les détails d’installation et de progression, consulte le [mode d’emploi](Guidelime_FureurSolo/Lire-moi.txt).
 
 ## Vérification du parcours
 
-Depuis la racine du dépôt, exécute `python3 tools/audit_route.py`. L’audit parcourt les liens entre chapitres et les détours, contrôle les prises et remises dans l’ordre de jeu, puis les prérequis positifs (tous nécessaires ou au moins un) du jeu de données Forever. Il rejoue chaque chemin avec les étapes facultatives, puis avec les seules étapes obligatoires. Dans la version 1.2.0, ce contrôle couvre 302 quêtes et 16 combinaisons de détours.
+Depuis la racine du dépôt, exécute `python3 tools/audit_route.py`. L’audit parcourt les liens entre chapitres et les détours, contrôle les prises et remises dans l’ordre de jeu, puis les prérequis positifs (tous nécessaires ou au moins un) du jeu de données Forever. Il rejoue chaque chemin avec les étapes facultatives, puis avec les seules étapes obligatoires. Dans la version 1.3.0, ce contrôle couvre 302 quêtes et 16 combinaisons de détours.
 
 L’option `--show-forecasts` signale les remises qui pourraient devenir grises vers la borne haute d’un chapitre selon le barème historique. En jeu, `/quetesfury` consulte la couleur de la quête pour le personnage courant quand le client la fournit.

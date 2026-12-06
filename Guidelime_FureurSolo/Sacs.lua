@@ -4,7 +4,7 @@ local bags = C_Container
 local completed = C_QuestLog and C_QuestLog.IsQuestFlaggedCompleted or IsQuestFlaggedCompleted
 local numSlots = bags and bags.GetContainerNumSlots or GetContainerNumSlots
 local getID = bags and bags.GetContainerItemID or GetContainerItemID
-local checkOnNextUpdate = false
+local pendingTurnIns
 
 local function applies()
     local _, race = UnitRace("player")
@@ -71,7 +71,8 @@ local function advice(rule, count, active)
     return "Garder", "La remise associée n’est pas encore validée sur ce personnage.", 0
 end
 
-local function report(manual)
+local function report(turnIns)
+    local manual = turnIns == nil
     if not applies() then
         if manual then print(label .. " — aide aux sacs du guerrier humain.") end
         return
@@ -81,41 +82,56 @@ local function report(manual)
     for id in pairs(counts) do ids[#ids + 1] = id end
     table.sort(ids)
     local actions = 0
+    local summary = {}
     for _, id in ipairs(ids) do
-        local status, why, spare = advice(addon.objets[id], counts[id], protected[id])
-        if status and spare > 0 then
+        local rule = addon.objets[id]
+        local relevant = manual or turnIns[rule[2]] or (rule[1] == "page" and turnIns[338])
+        local status, why, spare = advice(rule, counts[id], protected[id])
+        if relevant and status and spare > 0 then
             actions = actions + 1
+            local itemInfo = C_Item and C_Item.GetItemInfo or GetItemInfo
+            local name, link = itemInfo(id)
+            local line = status .. " ×" .. spare .. " : " .. (link or name or ("objet #" .. id))
             if manual then
-                local itemInfo = C_Item and C_Item.GetItemInfo or GetItemInfo
-                local name, link = itemInfo(id)
-                print(label .. " — " .. status .. " ×" .. spare .. " : " .. (link or name or ("objet #" .. id)) .. ". " .. why)
+                print(label .. " — " .. line .. ". " .. why)
+            elseif #summary < 3 then
+                summary[#summary + 1] = line
             end
         end
     end
     if manual and actions == 0 then print(label .. " — aucun objet suivi à libérer dans tes sacs.") end
-    if not manual and actions > 0 then print(label .. " — tri disponible dans tes sacs. Tape /sacguide pour voir les quantités.") end
+    if #summary > 0 then
+        local more = actions > #summary and " · Liste complète dans Aide → Trier les sacs." or ""
+        print(label .. " — tri disponible · " .. table.concat(summary, " · ") .. more)
+    end
 end
 
+function addon.AfficherTriSacs() report() end
 SLASH_FUREURSOLOSACS1 = "/sacguide"
-SlashCmdList.FUREURSOLOSACS = function() report(true) end
+SlashCmdList.FUREURSOLOSACS = addon.AfficherTriSacs
 
 local watchedQuests = {[338] = true}
 for _, rule in pairs(addon.objets) do watchedQuests[rule[2]] = true end
 local frame = CreateFrame("Frame")
+local function flushTurnIns()
+    if not pendingTurnIns then return end
+    local turnIns = pendingTurnIns
+    pendingTurnIns = nil
+    report(turnIns)
+end
 frame:RegisterEvent("QUEST_TURNED_IN")
 frame:RegisterEvent("BAG_UPDATE_DELAYED")
 frame:SetScript("OnEvent", function(_, event, quest)
     if event == "QUEST_TURNED_IN" then
         if watchedQuests[quest] and applies() then
-            checkOnNextUpdate = true
-            C_Timer.After(0.8, function()
-                if checkOnNextUpdate then checkOnNextUpdate = false; report(false) end
-            end)
+            if not pendingTurnIns then
+                pendingTurnIns = {}
+                local batch = pendingTurnIns
+                C_Timer.After(0.8, function() if pendingTurnIns == batch then flushTurnIns() end end)
+            end
+            pendingTurnIns[quest] = true
         end
-    elseif checkOnNextUpdate then
-        checkOnNextUpdate = false
-        report(false)
-    end
+    else flushTurnIns() end
 end)
 
 if GameTooltip and GameTooltip.SetBagItem then

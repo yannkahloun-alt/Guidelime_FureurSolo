@@ -4,7 +4,7 @@ addon.EnregistrerGuide([=[
 [D Circuit de quêtes supplémentaire si ton niveau est en dessous du départ suivant.]
 [GA Human,Warrior,Forever]
 [NX 23-27 Bois de la Pénombre et Paluns]
-Renfort depuis Auberdine pour la fin des niveaux 15–20, puis jusqu’au niveau 23 près d’Astranaar si besoin. Depuis Hurlevent, prends le bateau pour Auberdine. Active le griffon à l’arrivée.
+Renfort depuis Auberdine pour la fin des niveaux 15–20, puis jusqu’au niveau 23 près d’Astranaar si besoin. Au port de Hurlevent, embarque au quai d’Auberdine [L21.8,56.9 Stormwind City]. Active le griffon à l’arrivée.
 À Auberdine, Barithras veut des champignons. [QA947]
 Prends le premier message pour la tour d’Althalaxx. [QA965]
 Dans la grotte derrière la cascade de la Cliffspring, cherche les champignons communs et l’amanite. Attire les nagas seuls avant de ramasser. [QC947]

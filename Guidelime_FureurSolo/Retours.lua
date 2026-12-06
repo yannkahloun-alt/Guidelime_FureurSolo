@@ -2,7 +2,7 @@ local _, addon = ...
 local groupName = "Fureur solo - Forever"
 local guides = {}
 local reasons = {"Repère incorrect", "Prérequis manquant", "Combat difficile en solo", "Détour trop long", "Autre"}
-local form, export, toolbar
+local form, export, help, toolbar
 local pageSize = 12
 
 -- GuideLime 6.026 reparses this same table in place and marks its published
@@ -12,6 +12,7 @@ function addon.EnregistrerGuide(text, group)
     if guide and group == groupName and guide.name then
         guides[guide.name] = guide
         if addon.IndexerRemises then addon.IndexerRemises(guide) end
+        if addon.EnregistrerCarnet then addon.EnregistrerCarnet(guide) end
     end
     return guide
 end
@@ -140,7 +141,7 @@ local function saveReport()
     local log = entries()
     log[#log + 1] = record
     form:Hide()
-    print("|cff88d79bFureur solo|r — retour nº" .. #log .. " enregistré. /retourfury export pour le copier.")
+    print("|cff88d79bFureur solo|r — retour nº" .. #log .. " enregistré dans ton journal.")
 end
 
 local showExport
@@ -176,13 +177,14 @@ local function makeForm()
     form.note:SetScript("OnEnterPressed", function(self) self:ClearFocus() end)
     form.save = button(form, "Enregistrer", 125, saveReport)
     form.save:SetPoint("BOTTOMRIGHT", -18, 19)
-    local journal = button(form, "Exporter le journal", 152, showExport)
+    local journal = button(form, "Journal des retours", 152, function() showExport(false) end)
     journal:SetPoint("BOTTOMLEFT", 18, 19)
     form:SetScript("OnHide", function(self) self.note:ClearFocus(); self.spot = nil; self.steps = {} end)
 end
 
 function addon.OuvrirRetours()
     if not form then makeForm() end
+    if help then help:Hide() end
     if export then export:Hide() end
     -- Snapshot now: a kill, turn-in or movement while typing must not shift the report.
     local spot, steps, selected = snapshot()
@@ -194,6 +196,13 @@ function addon.OuvrirRetours()
     selectReason(nil)
     form:Show()
     form:Raise()
+end
+
+local function selectPage()
+    export.copyOnPage = true
+    export.edit:SetFocus()
+    export.edit:HighlightText()
+    export.legend:SetText("Texte sélectionné. Utilise le raccourci Copier.")
 end
 
 local function renderPage(page)
@@ -213,18 +222,21 @@ local function renderPage(page)
         if r.note and r.note ~= "" then text[#text + 1] = r.note end
         text[#text + 1] = ""
     end
-    export.legend:SetText(total > 0 and ("Retours %d à %d sur %d  •  Ctrl+C pour copier"):format(first, last, total) or "Le journal de ce personnage est vide.")
+    export.legend:SetText(total > 0 and ("Retours %d à %d sur %d"):format(first, last, total) or "Le journal de ce personnage est vide.")
     export.edit:SetText(total > 0 and table.concat(text, "\n") or "")
     export.edit:SetCursorPosition(0)
     export.scroll:SetVerticalScroll(0)
-    if total > 0 then export.edit:SetFocus(); export.edit:HighlightText() end
+    export.edit:ClearFocus()
+    export.edit:HighlightText(0, 0)
+    export.select:SetEnabled(total > 0)
     export.previous:SetEnabled(page > 1)
     export.next:SetEnabled(page < pages)
+    if export.copyOnPage and total > 0 then selectPage() end
 end
 
-showExport = function()
+showExport = function(selectForCopy)
     if not export then
-        export = makeWindow("FureurSoloExportRetours", "Exporter les retours", 510, 365)
+        export = makeWindow("FureurSoloExportRetours", "Journal des retours", 510, 365)
         export.legend = label(export, 18, 49, 465)
         export.scroll = CreateFrame("ScrollFrame", nil, export, "UIPanelScrollFrameTemplate")
         export.scroll:SetPoint("TOPLEFT", 20, -80)
@@ -246,9 +258,13 @@ showExport = function()
         export.previous:SetPoint("BOTTOMLEFT", 18, 18)
         export.next = button(export, "Page suivante", 125, function() renderPage(export.page + 1) end)
         export.next:SetPoint("LEFT", export.previous, "RIGHT", 5, 0)
+        export.select = button(export, "Sélectionner le texte", 157, selectPage)
+        export.select:SetPoint("BOTTOMRIGHT", -18, 18)
         export:SetScript("OnHide", function() export.edit:ClearFocus() end)
     end
     if form then form:Hide() end
+    if help then help:Hide() end
+    export.copyOnPage = selectForCopy
     export:Show()
     export:Raise()
     renderPage(math.max(1, math.ceil(#entries() / pageSize)))
@@ -256,7 +272,42 @@ end
 
 SLASH_FUREURSOLORETOURS1 = "/retourfury"
 SlashCmdList.FUREURSOLORETOURS = function(message)
-    if oneLine(message):lower() == "export" then showExport() else addon.OuvrirRetours() end
+    if oneLine(message):lower() == "export" then showExport(true) else addon.OuvrirRetours() end
+end
+
+local function showHelp()
+    if not help then
+        help = makeWindow("FureurSoloAide", "Aide du parcours", 430, 264)
+        help.chapter = label(help, 18, 47, 394, "GameFontNormal")
+        label(help, 18, 82, 394):SetText("Affiche dans la discussion les remises prévues ou les objets à trier.")
+        local quests = button(help, "Quêtes du parcours", 169, function()
+            help:Hide()
+            addon.AfficherQuetesParcours()
+        end)
+        quests:SetPoint("TOPLEFT", 18, -118)
+        local bags = button(help, "Trier les sacs", 144, function()
+            help:Hide()
+            addon.AfficherTriSacs()
+        end)
+        bags:SetPoint("LEFT", quests, "RIGHT", 8, 0)
+        label(help, 18, 158, 394):SetText("Ouvre une fiche métier en gardant ton étape en cours.")
+        local forge = button(help, "Forge", 169, function()
+            help:Hide()
+            addon.OuvrirCarnet("Forge")
+        end)
+        forge:SetPoint("TOPLEFT", 18, -181)
+        local engineering = button(help, "Ingénierie", 144, function()
+            help:Hide()
+            addon.OuvrirCarnet("Ingenierie")
+        end)
+        engineering:SetPoint("LEFT", forge, "RIGHT", 8, 0)
+        local journal = button(help, "Journal des retours", 169, function() showExport(false) end)
+        journal:SetPoint("BOTTOMLEFT", 18, 17)
+    end
+    local chapter = GuidelimeDataChar and GuidelimeDataChar.currentGuide
+    help.chapter:SetText(displayChapter({chapter = chapter}))
+    help:Show()
+    help:Raise()
 end
 
 local discovery
@@ -265,7 +316,8 @@ local function attachToolbar()
     if not host or toolbar then return end
     if discovery then discovery:Cancel(); discovery = nil end
     toolbar = CreateFrame("Frame", nil, host)
-    toolbar:SetSize(152, 24)
+    local toolbarWidth = 65 + 79 + 54 + 2 * 3
+    toolbar:SetSize(toolbarWidth, 24)
     toolbar:SetClampedToScreen(true)
     local function showForChapter()
         if addon.ActualiserVeilleQuetes then addon.ActualiserVeilleQuetes() end
@@ -282,9 +334,9 @@ local function attachToolbar()
             toolbar:SetPoint("BOTTOMLEFT", host, "TOPLEFT", 3, 1)
         elseif bottom and bottom >= 26 and pin ~= "BELOW" then
             toolbar:SetPoint("TOPLEFT", host, "BOTTOMLEFT", 3, -1)
-        elseif right and screenWidth - right >= 155 then
+        elseif right and screenWidth - right >= toolbarWidth + 2 then
             toolbar:SetPoint("TOPLEFT", host, "TOPRIGHT", 2, 0)
-        elseif left and left >= 155 then
+        elseif left and left >= toolbarWidth + 2 then
             toolbar:SetPoint("TOPRIGHT", host, "TOPLEFT", -2, 0)
         else
             toolbar:SetPoint("BOTTOMLEFT", host, "BOTTOMLEFT", 3, 2)
@@ -306,6 +358,8 @@ local function attachToolbar()
     planner:SetPoint("LEFT")
     local feedback = button(toolbar, "Signaler", 79, addon.OuvrirRetours)
     feedback:SetPoint("LEFT", planner, "RIGHT", 3, 0)
+    local assistance = button(toolbar, "Aide", 54, showHelp)
+    assistance:SetPoint("LEFT", feedback, "RIGHT", 3, 0)
 end
 
 local startup = CreateFrame("Frame")

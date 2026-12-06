@@ -204,7 +204,7 @@ local function delta(item, candidate, off, dual)
     if item.dps then return candidate.dps-item.dps end
 end
 
-local function plan(w, item, main, off, level, dual)
+local function plan(w, item, main, off, level, dual, preview)
     local held=possession(w)
     local done=questDone(w)
     if w.quest and (main.id==w.id or off.id==w.id) then return "Récompense déjà équipée sur ton guerrier." end
@@ -237,12 +237,14 @@ local function plan(w, item, main, off, level, dual)
             return "Garde ta main droite. Tu peux préparer cette épée pour la main gauche après l’apprentissage d’Ambidextrie au niveau 20."
         end
         if w.forge then return "Garde les composants de forge. Le DPS d’arme n’améliore aucune main disponible." end
+        if preview then return "Tes armes égalent ou dépassent son DPS de base. Tu peux passer les peaux si seule la masse t’intéresse." end
         return "Tes armes égalent ou dépassent son DPS de base. Compare les bonus avant de choisir la récompense."
     end
     local hand=target==main and "main droite" or "main gauche"
     local use
     if w.quest then
         use = held and held>0 and "Tu possèdes déjà cette arme." or "Prends cette récompense si le gain te convient."
+        if preview and not (held and held>0) then use="Gain possible avec tes armes actuelles." end
     elseif held and held>0 and main.id~=w.id and off.id~=w.id then
         use="Un exemplaire se trouve déjà sur ton personnage ou en banque."
     elseif w.id==7945 and not acquiredOrGone(weapons[7]) then
@@ -264,6 +266,18 @@ local function plan(w, item, main, off, level, dual)
         msg=msg.." L’enchantement de l’arme équipée reste à vérifier."
     end
     return msg
+end
+
+function addon.ConseilArmeQuete(questID, preview)
+    local w=weapons[byQuest[questID]]
+    if not w or select(2,UnitClass("player"))~="WARRIOR" then return end
+    local level=UnitLevel("player")
+    local item=readItem(w.id)
+    local required=math.max(item.required or 0,w.level)
+    local eligible = preview and math.max(level,required) or level
+    local when = preview and level<required and (" · utilisable au niveau "..required) or ""
+    local advice=plan(w,item,equipped(16),equipped(17),eligible,canDual(level),preview)
+    return (item.link or item.name).." ("..decimal(item.dps).." DPS"..when..") — "..advice
 end
 
 local function statusFor(w,level)
@@ -428,7 +442,7 @@ events:SetScript("OnEvent",function(_,event,arg)
         local index=GetQuestID and byQuest[GetQuestID()]
         if index and index~=pendingChoice and select(2,UnitClass("player"))=="WARRIOR" then
             pendingChoice=index
-            print("|cffffd16aFureur solo|r — compare la récompense à tes armes avec /armesfury.")
+            print("|cffffd16aFureur solo|r — "..addon.ConseilArmeQuete(weapons[index].quest))
             if frame and frame:IsShown() then selected=index end
         end
     elseif event=="QUEST_FINISHED" then pendingChoice=nil end

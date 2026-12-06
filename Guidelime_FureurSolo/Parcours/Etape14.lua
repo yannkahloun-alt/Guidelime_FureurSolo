@@ -30,20 +30,20 @@ Pour finir au 59, reste sur les fouisseurs ordinaires 55–56 près du Fort. Lor
 [O][QC8281] Cherche les grands vers plus au sud, sur terrain ouvert. Isole-les hors des ruches.
 [O][QT8281] Rapporte ton compteur au donneur de la prime au Fort avant de terminer le guide.
 [O] Visite d’Hyjal. Tu peux la faire directement depuis Long-Guet dès 57 si tu as choisi les potions d’Evie (quête 92859) ou si le vol est déjà ouvert. Les étapes qui suivent sont facultatives. Si tu suis le parcours vert, continue les fouisseurs jusqu’à 60.
-[O] Si tu dois entrer à cheval, suis la route de Long-Guet vers le sud du Berceau. Bois la potion au début de la gorge du Sombre murmure. Elle diminue la détection pendant dix minutes. Les géants élites et les démons restent dangereux. Garde tes distances et attends un passage entre les patrouilles avant le tunnel ouest (51,0 / 83,5 dans le Berceau).
-[O][QA94479] Dans les contreforts d’Hyjal, ramasse le rouage au sol près de 75,3 / 77,4. Si tu veux consacrer ce trajet à l’atelier, il ouvre la première livraison.
-[O][QT94479] Apporte le rouage à Ketharas dans sa grotte (73,3 / 81,9).
+[O] Si tu dois entrer à cheval, suis la route de Long-Guet vers le sud du Berceau. Bois la potion au début de la gorge du Sombre murmure. Elle diminue la détection pendant dix minutes. Les géants élites et les démons restent dangereux. Attends un passage entre les patrouilles pour atteindre le tunnel à l’ouest [L51.0,83.5 Winterspring].
+[O][QA94479] Dans les contreforts d’Hyjal, ramasse le rouage au sol [L75.3,77.4 Mount Hyjal] si tu veux faire les livraisons de l’atelier.
+[O][QT94479] Apporte le rouage à Ketharas dans sa grotte [L73.3,81.9 Mount Hyjal].
 [O][QT91952] Si tu as apporté la lettre de Greta, livre-la également à Ketharas.
 [O][QA96796] Transporte le rouage à l’atelier de Kaylaena. Laisse à Ketharas les graines et les récoltes de l’ermite.
-[O] Ouvre le vol des contreforts chez Bluebell, le long de la route vers 55,1 / 82,5. Tu pourras revenir sans retraverser la gorge.
+[O] Ouvre le vol des contreforts chez Bluebell, le long de la route [L55.0,82.8 Mount Hyjal]. Tu pourras revenir sans retraverser la gorge.
 [O][QA93952] Si tu visites le terrier occidental, Brerufa propose un contrat de neuf gardiens Mort-bois. Regarde la couleur du premier à la lisière avant de t’y engager.
 [O][QC93952] Tue les neuf gardiens. Les perles éventuelles ne sont pas demandées pour cette prime.
 [O][QT93952] Rapporte le compte à Brerufa près de l’entrée du terrier.
 [O][QA92111] Prends sa présentation pour Osi si tu entres au terrier.
-[O][QT92111] Parle à Osi vers 21,1 / 80,2. Laisse sa demande de trente baies au terrier.
-[O][QT96796] Rejoins l’atelier de Kaylaena vers 60,1 / 61,4 et livre le rouage.
+[O][QT92111] Entre dans le terrier et parle à Osi [L21.1,80.2 Mount Hyjal]. Laisse-lui sa demande de trente baies.
+[O][QT96796] Rejoins l’atelier de Kaylaena [L60.1,61.2 Mount Hyjal] et livre le rouage.
 [O][QA92008] Kaylaena te demande des pièces à Long-Guet. Prends cette livraison si tu comptes revenir à l’atelier. La dernière épreuve de cette suite est élite.
-[O] Monte au Sommet de l’éternité par la route et active le deuxième vol auprès de Fayran vers 68,6 / 44,1. Reste sur le chemin dans Dae’gun.
+[O] Monte au Sommet de l’éternité par la route et active le deuxième vol auprès de Fayran [L68.6,44.0 Mount Hyjal]. Reste sur le chemin dans Dae’gun.
 [O][QA93197] Exception pour le sac de dix-huit places et le bijou. À l’auberge du sommet, prends le courrier de Sebelia si tu acceptes de récupérer ensuite quatre plis sur les yétis. Si le sac ne t’intéresse pas, passe toute la suite de Vizzie.
 [O][QT93197] Remets les colis à Vizzie à l’auberge de Long-Guet.
 [O][QA93406] Choix du sac : prends les quatre plis. Leur butin dépend des yétis des collines au nord de Long-Guet.
@@ -54,7 +54,7 @@ Pour finir au 59, reste sur les fouisseurs ordinaires 55–56 près du Fort. Lor
 [O][QA92009] Prends la caisse fragile en dernier. Évite les chutes pendant le transport chronométré.
 [O][QT92009] Retourne par le vol des contreforts et livre la caisse à Kaylaena avant expiration.
 [O][QA92011] Accepte l’inspection des décombres pour terminer le travail de l’atelier.
-[O][QC92011] Cherche les pièces aux repères de l’atelier, puis reviens par le chemin dégagé.
+[O][QC92011] Remonte de l’atelier aux ruines du camp de la Horde, à Dae’gun. Fouille l’ouest pour cinq fils effilochés et cinq morceaux de ferraille. Cherche cinq excréments calcifiés du côté est, puis retourne chez Kaylaena.
 [O][QT92011] Livre les éléments à Kaylaena.
 [O][QA92328] Prends la vérification du lance-glaives.
 [O][QC92328] Tourne les deux engrenages et branche les bornes de batterie des deux côtés.

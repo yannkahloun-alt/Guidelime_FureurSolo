@@ -63,8 +63,8 @@ Si tu as suivi les peaux de lions pour la masse, attends que les ogres de Bolder
 [O][QT96126] Rapporte la clé à Dunston. Nettoie le milieu du camp et récupère avant de lancer son escorte.
 [O][QA94927] Prends l’escorte auprès de Dunston.
 [O][QC94927] Suis-le jusqu’à la sortie. Quand il s’arrête, reste près de lui et attire les ogres sur toi.
-[O][QT94927] Rends la quête à Cornelius au guet de Terral [G59.5,64.0 Riverglades]. Pour Fureur, choisis l’Écrase-Ogre de Dunston, masse à une main (29,8 DPS, vitesse 2,60, +10 Force). Si tu ne manies pas encore les masses, apprends la compétence en ville avant de changer d’arme.
-Au port de Poudremèche, prends le bateau pour le port Gentepression en Tanaris. Depuis le débarcadère, suis la route vers l’ouest jusqu’à Gadgetzan. Débloque le griffon Alliance, répare et fixe ton foyer.
+[O][QT94927] Rends la quête à Cornelius au guet de Terral [G59.5,64.0 Riverglades]. Lis la comparaison affichée pour l’Écrase-Ogre de Dunston (masse à une main, 29,8 DPS, vitesse 2,60, +10 Force). Choisis-la si elle améliore l’une de tes armes. Si tu ne manies pas encore les masses, apprends la compétence en ville avant de l’équiper.
+Au port de Poudremèche, embarque au quai pour le port Gentepression [L80.6,54.6 Riverglades]. Une fois en Tanaris, suis la route vers l’ouest jusqu’à Gadgetzan. Débloque le griffon Alliance, répare et fixe ton foyer.
 [QA1690] À Gadgetzan, prends la première prime de l’ingénieur en chef Bilgewhizzle contre les Bat-le-désert. Le compteur avance à chaque bandit ou voleur requis.
 [QC1690] Au premier camp à l’est de Gadgetzan, attire les bandits et les voleurs isolés sur le sable. Si ces ennemis sont encore orange, reviens sur les braconniers verts du guet de Terral et reprends cette chasse quand elle est à ta portée.
 [QT1690] Rends la prime à l’ingénieur à Gadgetzan. Le chapitre suivant reprend chez lui avec la deuxième prime.

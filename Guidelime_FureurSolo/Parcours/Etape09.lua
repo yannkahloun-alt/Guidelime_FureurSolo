@@ -10,7 +10,7 @@ Commence par la scierie de Turner et les livraisons du fort. L’escorte donne u
 [QT94857] Retourne chercher Hurley à la scierie [G41.4,64.5 Riverglades].
 [QA94861] Reste près de Hurley quand il part intervenir.
 [QC94861] Accompagne-le auprès de Curly jusqu’à la fin du sauvetage.
-[QT94861] Rends auprès de Halligan Turner. Compare le Couperet de Kurty, une hache à une main (21,5 DPS, vitesse 2,00) à ta main gauche. Si c’est ta première hache, sa compétence d’arme doit d’abord monter.
+[QT94861] Rends la quête à Halligan Turner. Lis la comparaison affichée avant de choisir le Couperet de Kurty (hache à une main, 21,5 DPS, vitesse 2,00). Prends-le s’il améliore l’une de tes mains. Si c’est ta première hache, entraîne-toi sur des ennemis verts.
 [QA94999] À Ruissepré [G43.4,82.4 Riverglades], Eleanor te confie un colis à livrer à la Garde du Sud.
 [QT94999] Rapporte le colis au guetteur Fredericks [G36.4,75.8 Riverglades].
 [QT95148] Rejoins Fort-Lointain et rends le rapport de Cedric au commandant Demar Brant [G66.7,81.0 Riverglades].
@@ -37,7 +37,7 @@ Commence par la scierie de Turner et les livraisons du fort. L’escorte donne u
 [O][QC95642] Utilise le catalyseur sur les cultistes et les cercles rituels jusqu’à 25 échantillons.
 [O][QT95643] Retour auprès de Claire.
 [O][QT95642] Rends le catalyseur. Tu peux repartir par le chemin dégagé.
-[QT94877] Reviens auprès de Demar à Fort-Lointain. Le choix pour Fureur est la Découpeuse du Crépuscule, 22,4 DPS, vitesse 2,50 et +10 puissance d’attaque. Compare-la à ta main droite.
+[QT94877] Reviens auprès de Demar à Fort-Lointain. Lis la comparaison affichée pour la Découpeuse du Crépuscule (22,4 DPS, vitesse 2,50, +10 puissance d’attaque). Choisis-la si elle améliore l’une de tes mains.
 [QA95329] Demar te demande de prendre contact avec Cornelius au guet de Terral.
 [O][QA96081] Si tu as déjà 20 étoffes de tisse-mage à lui donner, prends la collecte de frère Lowley près de la chapelle [G65.5,79.0 Riverglades].
 Règle cette collecte pendant ta visite au fort. Si ton stock est incomplet, passe la suite de la chapelle, fiole comprise. Le guidage reprend auprès de Cornelius dans les deux cas.
@@ -53,7 +53,7 @@ Règle cette collecte pendant ta visite au fort. Si ton stock est incomplet, pas
 [QT95329] Rejoins Cornelius au guet de Terral [G59.5,64.0 Riverglades].
 [QT95983] Montre-lui le crâne de la carcasse.
 [QA94924] Prends sa mission contre les braconniers de Rog’mar.
-[O][QA94925] Exception pour ton équipement. Les peaux de lions, avec les braconniers, ouvrent la mission de Dunston et sa masse à une main. Vérifie /armesfury. Si la masse ne t’apporte rien et que tu veux éviter le farm, passe les peaux, la livraison à Friz et la suite de Dunston.
+[O][QA94925] Avant de chasser les lions, compare tes armes à l’Écrase-Ogre de Dunston, une masse à une main (29,8 DPS, vitesse 2,60, +10 Force, +4 Endurance). Si elle t’intéresse, fais les peaux et les braconniers pour ouvrir sa suite. Sinon, passe les peaux, la livraison à Friz et la suite de Dunston.
 [O][QC94925] Récupère les peaux des lions dans les plaines. Évite les gardes de Rog’mar.
 [QC94924] Vise les douze braconniers en lisière de leur camp. Ramène chaque cible vers la plaine.
 [O][QC96084] Sur le même trajet, utilise la fiole dans les mares des plaines au nord du fort, à proximité de la fissure. Tu rendras l’échantillon à la chapelle.
