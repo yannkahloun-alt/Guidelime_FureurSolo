@@ -162,11 +162,30 @@ def check_elwynn_waypoints(addon):
         if at < 0:
             raise ValueError(f"{path.name}: eastern loop missing or out of order at {tag}")
         offset = at + len(tag)
+    for sequence in (
+        ("[CI6256,1 -]", "[CI6325,1 -]", "[SK Fishing 1 -]", "[QC97920]", "[CI6291,19 -]",
+         "[SK Cooking 1 -]", "[QT96626]", "[SK Cooking 20 -]"),
+        ("[QA91775]", "[QC91775]", "[QT91775]", "[QA91777]", "[QC91777,1]",
+         "[QC91777]", "[QA1638]", "[QT91777]"),
+        ("[QC88]", "[QT39]", "[QA59]", "[QT59]", "[QT88]", "[XP10]", "[QA1638]",
+         "[QT91777]", "[QT61]"),
+        ("[QT1097]", "[QA353]", "[QT6661]", "[P Ironforge]", "[QT433]", "[QT417]", "[QT353]",
+         "[P Thelsamar]", "[QA224]", "[QC224,1]", "[XP11]", "[QC224,2]", "[QT224]",
+         "[XP12]", "[QA36]", "[QT1338]"),
+    ):
+        offset = 0
+        for tag in sequence:
+            at = text.find(tag, offset)
+            if at < 0:
+                raise ValueError(f"{path.name}: route action missing or out of order at {tag}")
+            offset = at + len(tag)
     coordinate = re.compile(r"([GL])(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)(?:,(\d+))? "
-                            r"(Elwynn Forest|Stormwind City|Westfall|Redridge Mountains)")
+                            r"(Elwynn Forest|Stormwind City|Westfall|Redridge Mountains|Ironforge|Dun Morogh|Loch Modan)")
     total = 0
     for number, line in enumerate(lines, 1):
         optional = "[O]" in line or "[OC]" in line
+        if optional and any(q in {"91775", "91777"} for _, q in QUEST.findall(line)):
+            raise ValueError(f"{path.name}:{number}: Paxton's book chain must stay on the main route")
         gotos = 0
         for raw in re.findall(r"\[([GL](?=[\d,])[^\]]*)\]", line):
             m = coordinate.fullmatch(raw)
@@ -179,7 +198,10 @@ def check_elwynn_waypoints(addon):
             total += 1
         if optional and gotos:
             raise ValueError(f"{path.name}:{number}: unfinished optional step would take the arrow")
-        if not optional and QUEST.search(line) and gotos != 1:
+        # The unmapped tram interior uses Monty and the rats on the Ironforge platform.
+        if any(int(q) == 6661 for _, q in QUEST.findall(line)) and gotos:
+            raise ValueError(f"{path.name}:{number}: do not send the player outside the tram for Monty")
+        if not optional and any(int(q) != 6661 for _, q in QUEST.findall(line)) and gotos != 1:
             raise ValueError(f"{path.name}:{number}: expected one arrow target for this quest step")
     return total
 

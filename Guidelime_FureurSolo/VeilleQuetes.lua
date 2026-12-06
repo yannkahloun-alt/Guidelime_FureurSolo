@@ -151,7 +151,13 @@ end
 
 -- Pour ces étapes, la couleur du journal ne mesure aucun combat à livrer.
 local livraisons = {
+    [59] = "Apporte le jeton de Dughan à Sara Timberlain au camp de bûcherons du val d’Est.",
     [1097] = "Parle à Grimand Elmore au quartier des Nains, en allant chez Fée Dérailleur.",
+    [353] = "Remets le colis de Grimand à Foudrepique à l’étage de la station d’Algaz.",
+    [1338] = "Remets la commande de Foudrepique à Furen au quartier des Nains de Hurlevent.",
+    [6661] = "Attire cinq rats avec la flûte de Monty sur le quai côté Forgefer.",
+    [96408] = "Rejoins Farsen sur la hauteur qui domine la carrière de Gol’Bolar.",
+    [96392] = "Demande à Farsen de te montrer la carrière, puis reparle-lui sur place.",
     [91740] = "Porte la tête de Coassie à Merell Ross, dans la tour de la Crête.",
     [61] = "Apporte le colis de William à Morgan Pestle dans le quartier commerçant de Hurlevent.",
     [40] = "Porte le message de Remy à Dughan, de l’autre côté du carrefour.",

@@ -29,7 +29,7 @@ local function actionKey(text)
     return text
 end
 
-local function reconnect(saved, chapter, steps)
+local function reconnect(saved, chapter, steps, wasRewarded)
     local previous = saved and saved[chapter]
     if not previous then return end
     local updated, changed = {}, false
@@ -42,6 +42,13 @@ local function reconnect(saved, chapter, steps)
         if target and (newLine ~= line or entry.stepText ~= newText) then
             local copy = {}
             for key, value in pairs(entry) do copy[key] = value end
+            if wasRewarded and entry.skip and entry.stepText:find("[O]", 1, true) and not target.optional then
+                local quest = tonumber(entry.stepText:match("%[Q[ACT](%d+)"))
+                if quest == 91775 or quest == 91777 then
+                    local ok, rewarded = pcall(wasRewarded, quest)
+                    if ok and rewarded == false then copy.skip, copy.completed = nil, nil end
+                end
+            end
             copy.stepText = newText
             entry, changed = copy, true
         end
@@ -72,6 +79,7 @@ function addon.RaccorderReperesElwynn(guide)
         local key = "[LI" .. guide.next[1] .. "]"
         if steps[key] == nil then steps[key] = {line = guide.lines} end
     end
-    reconnect(progress, chapter, steps)
+    local wasRewarded = C_QuestLog and C_QuestLog.IsQuestFlaggedCompleted or IsQuestFlaggedCompleted
+    reconnect(progress, chapter, steps, wasRewarded)
     reconnect(notes, chapter, steps)
 end

@@ -4,8 +4,8 @@ addon.EnregistrerGuide([=[
 [D Circuit de quêtes supplémentaire si ton niveau est en dessous du départ suivant.]
 [GA Human,Warrior,Forever]
 [NX 18-23 Comté-du-Lac et Sombre-Comté]
-Renfort pour les niveaux 12–18. Ce détour commence à Loch Modan. De Hurlevent, prends le tram pour Forgefer, traverse Dun Morogh vers l’est et entre par le passage de la porte Sud. Active le griffon à Thelsamar.
-À la tour au sud de Thelsamar, la première chasse ouvre celle des cognecrânes et des prophètes, de niveau 15. Si la première est déjà grise, prends-la seulement pour faire la seconde sur ce même circuit. [QA224]
+Renfort pour les niveaux 12–18. Ce détour commence à Loch Modan. Depuis Hurlevent, prends le tram pour Forgefer puis le griffon pour Thelsamar. Si le trajet est encore inconnu, traverse Dun Morogh par la porte Sud.
+Si tu as déjà rendu la première chasse au niveau 12, reprends chez Gravelgaw à la tour au sud de Thelsamar. Sinon, la première chasse y ouvre celle des cognecrânes et des prophètes, de niveau 15. Si la première est déjà grise, prends-la seulement pour faire la seconde sur ce même circuit. [QA224]
 Tue les troggs et éclaireurs Brisepierre aux abords de la vallée. [QC224]
 Rapporte à la tour. [QT224]
 Auprès de Gravelgaw, prends la chasse aux cognecrânes et aux prophètes. [QA237]
