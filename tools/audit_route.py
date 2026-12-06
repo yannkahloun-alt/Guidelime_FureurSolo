@@ -109,6 +109,34 @@ def load_levels(addon):
             re.findall(r"^\s*\[(\d+)\]\s*=\s*(-?\d+)", table[1], re.M)}
 
 
+def check_elwynn_waypoints(addon):
+    """An unfinished optional GOTO wins the arrow over later required steps in GuideLime 6.026."""
+    path = addon / "Parcours" / "Etape02.lua"
+    text = path.read_text(encoding="utf-8")
+    if "[GG OFF]" not in text or "[GL OFF]" not in text:
+        raise ValueError(f"{path.name}: automatic coordinates can override the authored route")
+    coordinate = re.compile(r"([GL])(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)(?:,(\d+))? "
+                            r"(Elwynn Forest|Stormwind City|Westfall)")
+    total = 0
+    for number, line in enumerate(text.splitlines(), 1):
+        optional = "[O]" in line or "[OC]" in line
+        gotos = 0
+        for raw in re.findall(r"\[([GL](?=[\d,])[^\]]*)\]", line):
+            m = coordinate.fullmatch(raw)
+            if not m or not (0 < float(m[2]) < 100 and 0 < float(m[3]) < 100):
+                raise ValueError(f"{path.name}:{number}: invalid map coordinate [{raw}]")
+            if m[1] == "G":
+                gotos += 1
+            elif m[4] is not None:
+                raise ValueError(f"{path.name}:{number}: a location marker cannot have an arrival radius")
+            total += 1
+        if optional and gotos:
+            raise ValueError(f"{path.name}:{number}: unfinished optional step would take the arrow")
+        if not optional and QUEST.search(line) and gotos != 1:
+            raise ValueError(f"{path.name}:{number}: expected one arrow target for this quest step")
+    return total
+
+
 def grey_estimates(chapters, levels):
     # Historical quest-specific green range from CMaNGOS, src/game/Tools/Formulas.h,
     # GetQuestGreenRange. Questie's QuestieLib.lua uses gap > range to estimate grey.
@@ -135,6 +163,7 @@ def main():
     parser.add_argument("--show-forecasts", action="store_true",
                         help="Print possible historical-grey turn-ins at the chapter bounds")
     args = parser.parse_args()
+    print(f"{check_elwynn_waypoints(args.addon)} authored waypoints checked in the level 6-12 chapter.")
     chapters = load_chapters(args.addon)
     starts = [name for name, chapter in chapters.items() if chapter[1] == 1]
     if len(starts) != 1:

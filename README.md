@@ -18,6 +18,8 @@ Au premier passage à Comté-de-l’Or, le chapitre 6–12 passe par le feu de S
 
 Les objectifs suivis en parallèle restent dans la liste de GuideLime. Au lac de Cristal, tu vois les compteurs des murlocs et celui des six objets brillants sous leurs consignes respectives.
 
+Dans le chapitre 6–12, la flèche suit le trajet principal. Les détours facultatifs ont leurs repères sur la carte. Aux mines, la flèche mène à l’entrée et un second repère indique la galerie à atteindre. Si tu utilises la flèche TomTom de GuideLime, elle reçoit la même destination.
+
 | Quand | Dans GuideLime |
 | --- | --- |
 | Avant les peaux de lions de Dunston | Lis la comparaison avec tes armes dans la discussion, puis décide si la masse justifie la chasse. Les trois remises d’armes des Rives Claires affichent aussi leur comparaison. Le bouton **Armes** donne le détail par main. |
@@ -30,6 +32,6 @@ Les commandes `/armesfury`, `/quetesfury`, `/sacguide` et `/retourfury` restent 
 
 ## Vérification du parcours
 
-Depuis la racine du dépôt, exécute `python3 tools/audit_route.py`. L’audit parcourt les liens entre chapitres et les détours, contrôle les prises et remises dans l’ordre de jeu, puis les prérequis positifs (tous nécessaires ou au moins un) du jeu de données Forever. Il rejoue chaque chemin avec les étapes facultatives, puis avec les seules étapes obligatoires. Dans la version 1.4.2, ce contrôle couvre 320 quêtes et 16 combinaisons de détours.
+Depuis la racine du dépôt, exécute `python3 tools/audit_route.py`. L’audit parcourt les liens entre chapitres et les détours, contrôle les prises et remises dans l’ordre de jeu, puis les prérequis positifs (tous nécessaires ou au moins un) du jeu de données Forever. Il rejoue chaque chemin avec les étapes facultatives, puis avec les seules étapes obligatoires. Dans la version 1.4.3, ce contrôle couvre 320 quêtes et 16 combinaisons de détours.
 
 L’option `--show-forecasts` signale les remises qui pourraient devenir grises vers la borne haute d’un chapitre selon le barème historique. En jeu, `/quetesfury` consulte la couleur de la quête pour le personnage courant quand le client la fournit.

@@ -1,6 +1,6 @@
 ## Interface: 16001
 ## Title: GuideLime - Fureur solo
-## Version: 1.4.2
+## Version: 1.4.3
 ## Notes: Guerrier humain Fureur 1-60, métiers, sacs, comparaison des armes et retours de parcours.
 ## Dependencies: Guidelime
 ## SavedVariablesPerCharacter: FureurSoloRetours
@@ -12,6 +12,7 @@ NiveauxQuetes.lua
 VeilleQuetes.lua
 Carnets.lua
 Affichage.lua
+ReperesElwynn.lua
 Retours.lua
 Parcours\Etape01.lua
 Parcours\Etape02.lua

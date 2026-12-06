@@ -11,6 +11,7 @@ function addon.EnregistrerGuide(text, group)
     if addon.TexteParcoursEnLigne then text = addon.TexteParcoursEnLigne(text, group) end
     local guide = Guidelime.registerGuide(text, group)
     if guide and group == groupName and guide.name then
+        if addon.RaccorderReperesElwynn then addon.RaccorderReperesElwynn(guide) end
         guides[guide.name] = guide
         if addon.IndexerRemises then addon.IndexerRemises(guide) end
         if addon.EnregistrerCarnet then addon.EnregistrerCarnet(guide) end
