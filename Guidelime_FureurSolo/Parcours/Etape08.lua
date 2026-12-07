@@ -57,13 +57,25 @@ addon.EnregistrerGuide([=[
 Si tu es encore 34–35, termine les objectifs déjà pris autour de l’expédition et rends-les avant le vol. Pour compléter la barre, chasse les tigres ou les panthères de ton niveau près du camp.
 [XP36] Atteins 36 avant de quitter Baie-du-Butin. Les quêtes d’entrée des rives Claires s’ouvrent à ce niveau.
 [O][QA97332] À Baie-du-Butin, Lozgil t’attend sur le quai [L26.4,73.6 Stranglethorn Vale]. Garde son colis pour le port de Poudremèche, sur la côte est des rives Claires.
-**Avant de partir vers les rives Claires, terminons les deux chaînes conservées depuis Sombre-Comté au niveau 21–23.** Leurs ennemis sont maintenant à portée d'un guerrier niveau 36. Depuis Baie-du-Butin, prends le vol direct vers **Sombre-Comté** [L26.8,76.8 Stranglethorn Vale][F Darkshire][C].
-Au nord de Sombre-Comté, près de la maison délabrée de **Stalvan Mistmantle** [G77.4,35.6,18 Duskwood], élimine ses éventuels compagnons avant d'engager le nommé. Prends sur lui **la Mistmantle Family Ring** pour « The Legend of Stalvan » (98). Nous ne l'avons pas affronté au niveau 22 car sa quête est niveau 35 [QC98].
-Traverse le village vers le sud-ouest et rejoins le repaire des ogres vers [G36.8,80.4,30 Duskwood]. Entre prudemment dans la grotte, attire les ogres isolés et tue **Zzarc' Vul** pour récupérer l'**Ogre's Monocle** de « Look to the Stars » (181). Ne te laisse pas surprendre par une patrouille d'ogres [QC181].
-Reviens à **Sombre-Comté** par la route sûre. Chez **Madame Eva**, rends la **Mistmantle Family Ring** de « The Legend of Stalvan » (98) [G75.8,45.2,12 Duskwood]. Compare la hache à une main ou les anneaux proposés à ton équipement Fureur [QT98].
-Chez **Viktori Prism'Antras**, rends aussi l'**Ogre's Monocle** de « Look to the Stars » (181). Compare la ceinture en mailles à celle équipée, puis dirige-toi vers le maître de vol [G79.8,48.0,12 Duskwood]. [QT181]
-Chez le maître des griffons, prends maintenant **Darkshire → Lakeshire** [L77.5,44.3 Duskwood][F Lakeshire][C].
-À Comté-du-Lac, prends la route du nord et bifurque vers l'est avant les Steppes ardentes : tu rejoins les rives Claires par l'ouest. Le courrier « Messenger to Darkshire » (146) a déjà été rendu à Solomon pendant la boucle de Stalvan, inutile de repasser à la mairie [C].
+**Retour final au Bois de la Pénombre — trois boss de chaînes + Stalvan et le monocle.** Cette visite est placée vers le niveau 36 : **Morbent Fel** (32 élite), **Eliza**, **Mor'Ladim** (35 élite), **Stalvan** (32) et **Zzarc'Vul** (30) ont tous leurs quêtes préparées. Pour les deux élites difficiles, demande de l'aide sur place au lieu de sauter leur rendu [C].
+Depuis **Baie-du-Butin**, prends le vol direct vers **Sombre-Comté** [L26.8,76.8 Stranglethorn Vale][F Darkshire][C].
+Au nord-est de la ville, isole et tue **Stalvan Mistmantle** près de sa maison (77.4,35.6), puis récupère la **Mistmantle Family Ring** pour « The Legend of Stalvan » (98), prise au bout de nos douze courriers [G77.4,35.6,18 Duskwood]. [QC98]
+Traverse les bois vers le **tertre des ogres Vul'Gol** (36.8,80.4). Entre prudemment dans la grotte, tue **Zzarc'Vul** et récupère son **Ogre's Monocle** pour « Look to the Stars » (181), prise chez Viktori après le miroir de Mary [G36.8,80.4,30 Duskwood]. [QC181]
+À la **tombe d'Eliza** près de la colline-aux-Corbeaux, utilise l'objet funéraire pour faire apparaître **Eliza**, puis tue-la et récupère **l'Embalmer's Heart** pour « Bride of the Embalmer » (253), prise chez Lord Ebonlocke après toute la chaîne de courriers d'Abercrombie [G28.5,31.0,28 Duskwood]. [QC253]
+Dans le cimetière de Raven Hill, trouve le guerrier mort-vivant **Mor'Ladim** (quête 228), qui patrouille entre les tombes et les cryptes. Écarte les autres morts-vivants, combats-le avec ton groupe s'il est trop difficile seul et récupère son **crâne** [G18.0,37.2,45 Duskwood]. [QC228]
+Près du mausolée de Raven Hill (16.9,33.4), utilise **Morbent's Bane** fourni par la chaîne de Sven pour supprimer la protection de **Morbent Fel**, mort-vivant **élite niveau 32**. Tue-le ensuite pour « Morbent Fel » (55) [G16.9,33.4,22 Duskwood]. [QC55]
+Chez **Sven**, au camp ouest (7.8,34.1), rends « Morbent Fel » (55) et son artefact : cette très longue chaîne, passée par Hurlevent et les Paluns, est maintenant entièrement terminée [G7.8,34.1,12 Duskwood]. [QT55]
+Au lieu de retraverser tout Duskwood, rejoins la **colline des Sentinelles** depuis l'ouest, puis prends le vol direct **Sentinel Hill → Darkshire** [L56.5,52.6 Westfall][F Darkshire][C].
+Chez **Madame Eva**, rends l'anneau familial de Stalvan « The Legend of Stalvan » (98) [G75.8,45.2,12 Duskwood]. [QT98]
+Chez **Viktori Prism'Antras**, rends le monocle de Zzarc'Vul de « Look to the Stars » (181) [G79.8,48.0,12 Duskwood]. [QT181]
+À la mairie, chez **Lord Ello Ebonlocke**, rends « Bride of the Embalmer » (253) avec le cœur d'Eliza [G71.9,46.4,12 Duskwood]. [QT253]
+Chez **Commander Althea Ebonlocke**, rends « Mor'Ladim » (228) avec le crâne du mort-vivant [G73.5,46.8,12 Duskwood]. [QT228]
+Prends immédiatement « The Daughter Who Lived » (229) chez Althea, une simple visite à **Watcher Sarah Ladimore** au village [G73.5,46.8,12 Duskwood]. [QA229]
+Chez **Sarah Ladimore**, rends la visite (229) [G73.4,46.8,12 Duskwood]. [QT229]
+Prends sa suite « A Daughter's Love » (231), sa bague à déposer sur la **tombe de Morgan Ladimore** à Raven Hill [G73.4,46.8,12 Duskwood]. [QA231]
+Retourne à la tombe usée de Morgan (17.7,29.3), au nord-ouest du cimetière. Dépose la bague pour rendre « A Daughter's Love » (231) et achève la chaîne de Mor'Ladim [G17.7,29.3,12 Duskwood]. [QT231]
+Rejoins la **Marche de l'Ouest** depuis la bordure ouest et prends le vol **Sentinel Hill → Lakeshire** chez Thor, en deux étapes de trajet sans quête fusionnée [L56.5,52.6 Westfall][F Lakeshire][C].
+À Comté-du-Lac, reprends la route du nord et bifurque vers l'est avant les Steppes ardentes : tu rejoins les rives Claires par l'ouest. Le courrier 146 à Solomon a déjà été rendu lors de Stalvan, et aucune prise de donjon ne manque à la mairie [C].
 [QA95147] L’éclaireur Bolain est près de la route d’arrivée [G23.7,67.8 Riverglades].
 [QA94931] Au camp de bûcherons, Halligan Turner demande de récupérer ses scies [G41.2,62.9 Riverglades].
 [QT95147] À la Garde du Sud [G39.6,74.7 Riverglades], fais ton rapport à Cedric Dalton.
