@@ -1,6 +1,6 @@
 # Fureur Solo — notre méthode de travail et de reprise
 
-> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.46**. Avant toute intervention, vérifier si le dépôt a évolué.
+> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.47**. Avant toute intervention, vérifier si le dépôt a évolué.
 
 ## 1. Ce que nous construisons
 
@@ -84,10 +84,12 @@ Ces points décrivent les **décisions de principe**, pas un substitut à la lec
 
 - **Mortemines 1.6.46** : après le rendu de « The Unsent Letter » (#373) à Baros, prendre immédiatement « Bazil Thredd » (#389) au même PNJ ; puis rendre #389 à Thelwater devant la Prison, sans entrer dans le donjon. Prendre « The Stockade Riots » (#391) facultativement si l'on prévoit une sortie Prison plus tard. Lors du retour à Hurlevent, faire Wilder → Shoni → éventuellement HV (tube bronze) → Baros → Thelwater.
 
+- **Sombrivage 1.6.47** : le chapitre « 20-21 Retour à Sombrivage et échouages » regroupe dix quêtes nouvelles en deux boucles. La boucle nord (les deux navires, deux échouages, Althalaxx 965→966→967, Cave Mushrooms 947, Blackwood Corrupted 4763, Tharnariun's Hope 2139) se termine par 5 peaux de traquelune sur les matriarches au retour : rendre A Lost Master 986 et prendre 993 **avant** la descente du sud. La boucle sud (Murkdeep 4740, cinq échouages, prospecteur 729→731, Volcor 993) passe ensuite en Orneval rendre 967 à Delgren, découvre le griffon d'Astranaar et retourne à Auberdine pour grouper les rendus. Researching the Corruption 1275 est à prendre à Auberdine après 3765 et à faire en groupe dans Brassenoire plus tard. Unrequited Love 98461 est à prendre chez Hollee et à rendre chez Tarrel à Menethil pendant 23–27. La suite du prospecteur (#741 Darnassus → #942 Menethil → #943 fossiles) est facultative si le déplacement n'est pas rentable. Le chapitre Renfort04 ne doit pas répéter 947/965/966/967 ; il garde la suite Onu facultative.
+
 ## 6. Reprise dans une nouvelle conversation
 
 **Message de départ conseillé :**
 
 > Nous poursuivons **Fureur Solo** pour **WoW Forever**. Lis d'abord `COLLABORATION_ET_REPRISE.md` dans le dépôt `yannkahloun-alt/Guidelime_FureurSolo`, puis consulte la **dernière branche `main`** et le chapitre Lua concerné. Ne repars pas de TUG et ne renomme jamais le dossier `Guidelime_FureurSolo`. Je veux des optimisations de parcours **fonctionnelles** ; quand je valide une modification, mets à jour l'addon, produis le ZIP installable et pousse le commit GitHub.
 
-**Référence à cette date :** version **1.6.46**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20 ; la destination est désormais **Sentinel Hill**, et le Tube en bronze de #174 se vérifie chez Herble durant cette même escale. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
+**Référence à cette date :** version **1.6.47**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20 ; la destination est désormais **Sentinel Hill**, et le Tube en bronze de #174 se vérifie chez Herble durant cette même escale. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.

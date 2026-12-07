@@ -22,6 +22,7 @@ Traverse maintenant la plaine vers le chantier à ciel ouvert de Whelgar. Parle 
 Prends sa lettre pour le retour à Menethil. [QA306]
 Ormer, près de Merrin, veut chasser les deux premiers types de raptors. [QA294]
 Le prospecteur Whelgar recherche quatre fragments de tablette. [QA299]
+[O]Si tu as pris « The Absent Minded Prospector » (943) à la taverne, demande aussi à Whelgar son *fossile*, et cherche la *Stone of Relu* sur les raptors tachetés pendant les chasses d'Ormer. Ne quitte pas la zone pour cet objet aléatoire [L38.9,52.3 Wetlands][C].
 Pendant la chasse aux raptors, inspecte le fond des fouilles, le dessous des passerelles et les rebords. Ados est dans un coffret de pierre, Modr dans un vase haut, Golm dans un vase trapu et Neru dans un tas de terre. Ces objets changent de place dans le chantier. [QC299][O]
 Les crieurs et raptors tachetés de la première chasse se trouvent aussi à l’ouest du site. [QC294]
 Rends la première chasse à Ormer. [QT294]
@@ -31,6 +32,7 @@ Rends les fragments à Whelgar. [QT299]
 Rends la deuxième chasse à Ormer. [QT295]
 Retourne au port de Menethil en longeant la route. Si tu reprends une ancienne version avec une chasse de Rethiel en journal, termine-la et rends-la au plan d’eau à l’est des fouilles avant de partir. Les trois étapes figurent désormais à la fin du chapitre 23–27.
 Retourne à Menethil. Donne la lettre de Merrin à Tarrel. [QT306]
+[O]Si tu as terminé « The Absent Minded Prospector » (943) en trouvant la Stone of Relu et le fossile pendant les fouilles, rends-les maintenant à Flagongut dans la taverne [G10.8,60.4,12 Wetlands]. [QT943]
 À l’auberge, montre l’œil à Glorin. [QT292]
 Emporte l’œil pour la cathédrale de Hurlevent. [QA293]
 Si tu as besoin de quêtes pour atteindre le prochain palier, ouvre [LI 27-30 Renfort au viaduc de Thandol]. Ce détour rejoint le chapitre suivant. [O]
