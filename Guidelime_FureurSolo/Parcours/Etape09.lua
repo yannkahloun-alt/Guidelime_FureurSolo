@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 37-41 Fort-Lointain et Clairsoleil]
 [D Guerrier Fureur ambidextre • extérieur et quêtes solo • objectifs suivis avec Questie.]
 [GA Human,Warrior,Forever]
-[NX 41-45 Poudremèche et Gadgetzan]
+[NX 38-41 Theramore - le diplomate disparu]
 *Fureur.* Les récompenses à une main de la grange et de Clairsoleil arrivent dans ce chapitre. Attends de les comparer avant de faire fabriquer deux armes en mithril. [O]
 Commence par la scierie de Turner et les livraisons du fort. L’escorte donne une hache à une main. La chasse de Demar à Clairsoleil donne l’épée. Si elle est encore orange, termine les livraisons et les chauves-souris, puis gagne le niveau manquant sur les gnolls verts à l’ouest.
 [QA94857] Depuis la scierie, rejoins Curly [G46.1,71.1 Riverglades]. Il a besoin de secours.
@@ -68,5 +68,6 @@ Règle cette collecte pendant ta visite au fort. Si ton stock est incomplet, pas
 [QA95066] Prends son rapport pour Demar.
 [O][QA96125] Cornelius te demande aussi de retrouver Dunston parmi les ogres. Garde la mission pour ton passage dans le nord, vers le niveau 43 ou 44.
 [O][QA94928] Prends le paquet de peaux à livrer à Friz au port de Poudremèche. Garde-le pour le prochain chapitre.
+Avant de reprendre la route de niveau 41, termine l'enquête du diplomate à **Theramore** : la dernière partie a été prise à Menethil et se déroule dans le marais d'Âprefange. Le chapitre obligatoire suivant permet de la finir puis de revenir vers Riverglades [LI 38-41 Theramore - le diplomate disparu].
 [XP41] Atteins 41. Rends au fort ou à Claire les quêtes que tu as terminées avant le départ. Pour compléter, les recrues du camp au nord de Rog’mar et les cultistes de Clairsoleil se chassent en circuit, ciblent des ennemis différents et fournissent du tissu. Choisis le secteur dont les ennemis sont jaunes ou verts et commence par le bord du camp.
 ]=], "Fureur solo - Forever")
