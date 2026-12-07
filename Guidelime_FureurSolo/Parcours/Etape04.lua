@@ -118,7 +118,7 @@ Plus à l'intérieur des ruines [G61.0,21.0,38 Darkshore], termine les **6 Storm
 Descends par la route vers le **Bosquet des Anciens**. Chez **Onu**, rends les six reliques de **« Mathystra Relics » (951)** [G43.5,76.4,12 Darkshore]. [QT951]
 À côté, chez **Arbal**, rends les trois objectifs terminés de **« Swelling Forces » (98013)** [G43.8,76.5,12 Darkshore]. [QT98013]
 Remonte directement à **Auberdine**. Chez **Gwennyth**, rends la **Rod of Deep Dominion** et termine **« Holy Diver » (87760)** [G36.6,45.6,12 Darkshore]. Garde les potions aquatiques reçues pour nos futures quêtes sous-marines [QT87760].
-**Darnassus : rendus du prospecteur et préparation de Brassenoire.** Depuis Auberdine, rejoins le maître des hippogriffes. Le vol vers **Rut'theran Village** est disponible après sa découverte ; utilise la liaison connue [L36.3,45.6 Darkshore][F Rut'theran Village][C].
+**Darnassus : rendus du prospecteur et préparation de Brassenoire.** Chez **Caylais**, maître des hippogriffes d'Auberdine, prends le vol direct pour **Rut'theran Village** lorsqu'il figure sur ta carte. Cette étape de vol est séparée des quêtes [L36.3,45.6 Darkshore][F Rut'theran Village][C]. [O]
 [O]**Transport alternatif uniquement :** la première visite à Rut'theran se fait par le **bateau du quai nord d'Auberdine** lorsque le vol n'est pas encore découvert [L33.3,39.8 Darkshore][C]. Les quêtes qui suivent restent obligatoires.
 À Rut'theran, découvre le maître des hippogriffes **Vesprystus** pour utiliser les vols directs par la suite [G58.4,94.0,12 Teldrassil]. [P Rut'theran Village]
 Traverse le portail du grand arbre vers **Darnassus** [L55.9,89.3 Teldrassil][C].
