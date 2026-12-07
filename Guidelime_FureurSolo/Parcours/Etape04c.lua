@@ -11,6 +11,7 @@ Chez **Dungar**, prends le vol direct **Hurlevent → Sombre-Comté**. Le griffo
 À la mairie, chez **Lord Ello Ebonlocke**, prends « Messenger to Darkshire » (146), la réponse à apporter à **Solomon, à Comté-du-Lac**, pendant la boucle de Haggard et Stalvan [G71.9,46.4,12 Duskwood]. [QA146]
 Chez **Sirra Von'Indi**, prends « The Valor Family » (96139). Nous lirons son tome dans une maison de la colline-aux-Corbeaux pendant notre première boucle ouest [G72.6,47.6,12 Duskwood]. [QA96139]
 Chez **Commander Althea Ebonlocke**, devant le poste de garde, prends « The Night Watch » (56), pour **8 Skeletal Warriors et 6 Skeletal Mages** au Jardin tranquille. Nous les tuerons avec l'objectif de Blind Mary [G73.6,46.8,12 Duskwood]. [QA56]
+Chez **Madame Eva**, prends « The Totem of Infliction » (101) : **10 Ghoul Fangs, 5 Vials of Spider Venom et 10 Skeleton Fingers**. Nous profitons des araignées de Dodds et des squelettes du Guet de nuit pour les deux dernières collectes ; les crocs de goules viendront pendant les combats du chapitre 23–27 à la colline-aux-Corbeaux [G75.8,45.2,12 Duskwood]. [QA101]
 Chez **Chef Grual**, dans l'auberge, prends **« Seasoned Wolf Kabobs » (90)** pour 10 *Lean Wolf Flanks*. Si tu as déjà acheté les 10 flancs à l'HV, conserve-les : le rendu est prévu au retour de la première boucle ouest, après les loups de Lars [G73.8,43.6,12 Duskwood]. [QA90]
 Chez **Viktori Prism'Antras**, à l'est de la ville, prends « Look to the Stars » (174) pour un **Tube en bronze**, pas un tube de cuivre [G79.8,48.0,12 Duskwood]. [QA174]
 Si tu n'as pas encore de Tube en bronze, vérifie le stock limité de **Herble Baubbletump** [L78.1,48.3 Duskwood]. La fabrication par Ingénierie ou l'HV de Hurlevent évitent de camper le marchand [C].
@@ -21,6 +22,7 @@ Les trois courriers d'**Elaine Carevin** (« Raven Hill » 163, « Deliveries to
 Au guetteur **Watcher Dodds**, prends « Eight-Legged Menaces » (245) pour éliminer **15 Pygmy Venom Web Spiders**. Nous passerons à nouveau devant lui pendant la seconde boucle ouest pour le rendu [G45.1,67.0,12 Duskwood]. [QA245]
 À l'ouest de la route, chasse les **15 Pygmy Venom Web Spiders** pour Dodds [G12.0,62.0,55 Duskwood]. Ramasse au passage les *Gooey Spider Legs* (2251), dont six servent à la cuisine. Si tu as acheté les six pattes à Hurlevent, aucune collecte additionnelle n'est nécessaire [QC245].
 Complète les **6 Gooey Spider Legs** de « Dusky Crab Cakes » pendant ces mêmes combats, seulement si elles manquent après l'HV. Garde-les dans tes sacs pour Chef Grual : il ne propose la recette qu'après le courrier de Jitters [G11.6,62.7,25 Duskwood]. [C]
+Sur les araignées que tu viens de chasser pour Dodds, termine les **5 Vials of Spider Venom** pour « The Totem of Infliction » (101). Cette récolte se fait sur les mêmes cibles, sans sortir du secteur [G12.0,62.0,35 Duskwood]. [QC101,2]
 À la **colline-aux-Corbeaux**, rends « Raven Hill » (163) à **Jitters** [G18.4,56.4,12 Duskwood]. [QT163]
 Prends immédiatement « Jitters' Growling Gut » (5) pour aller parler au Chef Grual de Sombre-Comté. Son rendu sera regroupé avec celui des loups et de Sirra [G18.4,56.4,12 Duskwood]. [QA5]
 Dans la petite maison de la colline-aux-Corbeaux, récupère le **Raven Hill Tome** pour Sirra sur la table [G21.2,55.7,12 Duskwood]. [QC96139]
@@ -44,6 +46,7 @@ Chez **Madame Eva**, rends « Supplies from Darkshire » (148), le courrier d'Ab
 **Boucle est : Blind Mary → Jardin tranquille → Viktori et Althea.** Rejoins la maison de Blind Mary au sud-est du village [G81.9,59.3,12 Duskwood]. [QT175]
 Chez **Blind Mary**, prends « Look to the Stars » (177), qui demande son miroir sur une **Insane Ghoul** au Jardin tranquille [G81.9,59.3,12 Duskwood]. [QA177]
 Au **Jardin tranquille**, tue **8 Skeletal Warriors** et **6 Skeletal Mages** pour le Guet de nuit. Commence par les ennemis isolés autour du cimetière [G77.7,71.8,50 Duskwood]. [QC56]
+Sur les squelettes du **Jardin tranquille** que tu viens d'éliminer, ramasse **10 Skeleton Fingers** pour le totem d'Eva. Reste sur les squelettes isolés à ton niveau : les crocs de goules sont prévus avec les autres combats de Raven Hill au niveau 23–27 [G77.7,71.8,35 Duskwood]. [QC101,3]
 Isole l'**Insane Ghoul** près des bâtiments au sud-est du cimetière [G80.9,71.6,30 Duskwood] et récupère **Mary's Looking Glass** pour Viktori [QC177].
 De retour à **Viktori**, rends le miroir pour « Look to the Stars » (177) [G79.8,48.0,12 Duskwood]. [QT177]
 Prends chez elle la dernière « Look to the Stars » (181), dont le monocle se récupère sur **Zzarc' Vul**, un ogre de niveau élevé vers 36.8,80.4. Le combat est déplacé au chapitre **34–37**, lors de notre retour pour Stalvan, sans l'abandonner [G79.8,48.0,12 Duskwood]. [QA181]
@@ -86,6 +89,7 @@ Chez **Daltry**, rends les documents de l'étape 80 [G72.6,46.8,12 Duskwood]. [Q
 Prends immédiatement « The Legend of Stalvan » (97), son analyse de l'écriture à porter à Althea [G72.6,46.8,12 Duskwood]. [QA97]
 Chez **Althea**, rends la conclusion de Daltry pour l'étape 97 [G73.6,46.8,12 Duskwood]. [QT97]
 **Prends « The Legend of Stalvan » (98)** chez Althea. Le combat final contre Stalvan est une **quête de niveau 35** ; garde-la dans le journal jusqu'au chapitre **34–37**, où nous reviendrons aussi pour « Look to the Stars » (181) [G73.6,46.8,12 Duskwood]. [QA98]
+Le totem de Madame Eva (101) reste lui aussi dans ton journal : **5 Vials of Spider Venom et 10 Skeleton Fingers** sont terminés ; ses **10 Ghoul Fangs** et le rendu chez Eva sont détaillés avec la seconde patrouille du Guet de nuit en 23–27 [C].
 Les combats de niveau supérieur ne sont pas abandonnés : Sven (95), le second Guet de nuit (57), le fil de l'ermite (148), Stalvan (98) et le monocle de Zzarc' Vul (181) sont enregistrés pour leurs chapitres respectifs [C].
 Le chapitre suivant est **« 23-27 Bois de la Pénombre et Paluns »**. Brassenoire reste un donjon de groupe distinct, disponible vers le niveau 24–26 [C].
 ]=], "Fureur solo - Forever")
