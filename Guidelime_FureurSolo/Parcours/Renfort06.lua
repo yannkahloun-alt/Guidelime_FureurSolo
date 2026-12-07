@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 27-30 Renfort au viaduc de Thandol]
 [D Circuit de quêtes supplémentaire si ton niveau est en dessous du départ suivant.]
 [GA Human,Warrior,Forever]
-[NX 30-34 Cabestan, Austrivage et Arathi]
+[NX 29-32 Orneval - suites et tours]
 Renfort pour atteindre le niveau 30. Commence à Menethil. À partir de 28, le viaduc te mène au griffon de la Pointe du Refuge. La deuxième boucle part de Sombre-Comté et se termine à Hurlevent.
 Suis la route au nord jusqu'à Dun Modr ; le viaduc et les nains Sombrefer sont au même endroit. Si tu as un groupe disponible vers le niveau 27, prépare aussi la sixième quête de la Prison de Hurlevent. Sans groupe, saute le nettoyage élite [G49.6,18.2,15 Wetlands][C].
 [O]Chez Motley Garmason, prends « The Dark Iron War » (303), une mission ÉLITE demandant 15 nains Sombrefer, 5 tunneliers, 5 saboteurs et 5 démolisseurs. Ne la fais pas en solo et ne bloque pas la route si personne ne vient [G49.6,18.2,12 Wetlands]. [QA303]
