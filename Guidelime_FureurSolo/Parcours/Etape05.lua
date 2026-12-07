@@ -65,5 +65,5 @@ Accepte la chasse aux rampants des tourbières. [QA275]
 Traverse le marais vers l’ouest en longeant les arbres. Ramène les huit rampants au combat un à un. [QC275]
 Rends à Rethiel. [QT275]
 Depuis Rethiel, reviens à Menethil. Si tu as besoin de compléter la barre, les raptors à l’ouest des fouilles se chassent depuis la lisière.
-Depuis Menethil, nous poursuivons obligatoirement en Orneval pour les suites prises plus tôt : **The Tower of Althalaxx (973)**, **Elune's Tear (1033)** et **Raene's Cleansing (991)**. Embarque pour Auberdine et ouvre « 27-29 Orneval - suites de Maestra et Astranaar » [LI 27-29 Orneval - suites de Maestra et Astranaar].
+Après les premières quêtes des Paluns, **poursuis au chapitre 27-30 Menethil et Hurlevent**. Il comprend l'épave de Karl, les fouilles de Whelgar et les deux chasses de raptors, puis le courrier de l'Œil de Paleth vers Hurlevent. La grande boucle d'Orneval et ses quêtes déjà prises (#973, #991 et #1033) viendront immédiatement après, dans le chapitre obligatoire « 29-32 Orneval - suites et tours » [LI 27-30 Menethil et Hurlevent].
 ]=], "Fureur solo - Forever")
