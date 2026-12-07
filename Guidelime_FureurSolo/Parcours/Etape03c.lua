@@ -1,17 +1,14 @@
 local _, addon = ...
 addon.EnregistrerGuide([=[
 [N 18-20 La Confrérie défias et les Carmines]
-[D Troisième milice, messager et escorte défias. Prépare les quêtes des Mortemines, puis termine les patrouilles des Carmines.]
+[D Chaîne de la Confrérie défias, courriers et escorte. Prépare les quêtes des Mortemines, puis termine les patrouilles des Carmines.]
 [GA Human,Warrior,Forever]
 [NX 20-21 Retour à Sombrivage et échouages]
 [GG OFF][GL OFF]
 Depuis Forgefer, rejoins Gryth et prends le griffon pour la colline des Sentinelles [L55.5,47.7 Ironforge][F Sentinel Hill][C]. Si le vol n'est pas proposé, passe par Hurlevent puis prends le vol chez Dungar. Ta pierre de foyer reste liée à Hurlevent. Rejoins Gryan dans la tour [G56.8,47.3,18 Westfall].
-De retour des Thanes et du Loch, prends la troisième mission de la milice chez Gryan. Elle t’envoie dans les camps en plein air des collines de la Dague [G56.3,47.5,15 Westfall]. [QA14]
 [O]Si « Patrolling Westfall » est encore en cours et que tes 8 pattes de gnolls sont enfin réunies, rends la quête au capitaine Danuvin, à côté de la tour [G56.4,47.6,12 Westfall]. Sinon, garde-la sans détour [QT102]
 [O]Si « Red Leather Bandanas » est encore en cours et que tes 15 bandanas sont réunis, rends-les à Galiaan, près de l'auberge [G54.0,52.9,12 Westfall]. Sinon, continue le parcours [QT153]
 À Ruisselune, ramasse huit fournitures industrielles suspectes autour des bâtiments [G42.1,69.1,35 Westfall]. [QC92747]
-Suis le sentier des collines de la Dague derrière Ruisselune. Attire les patrouilleurs à l’écart des tentes pour tuer 15 malandrins et 5 éclaireurs. Cherche aussi les 5 truands dans les camps plus à l’ouest. Les trois cibles sont en plein air. [G50.8,75.2,65 Westfall][QC14]
-Rends la troisième mission de milice. [G56.3,47.5,15 Westfall][QT14]
 Sur le chemin de l’auberge, montre les huit fournitures à Alba [G52.5,53.1,12 Westfall]. [QT92747]
 Alba t’envoie chez l’ingénieure du quartier des Nains à Hurlevent [G52.5,53.1,12 Westfall]. Garde de la poudre d’explosion basique et un peu de lin pour sa commande. [QA92748]
 Si tu as déjà cinq flasques d’huile, passe au phare. Prends la commande du capitaine Grayson avec les cinq flasques sur toi. [O][L30.0,86.0 Westfall][QA103]
