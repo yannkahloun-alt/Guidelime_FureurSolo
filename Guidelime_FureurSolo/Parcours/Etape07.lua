@@ -7,11 +7,11 @@ addon.EnregistrerGuide([=[
 *Avant le bateau.* À Ingénierie 175, prépare des grenades en fer pour les groupes de lanceurs. Pour les pages des Vertes collines, survole une pile pour voir combien de doubles tu peux envoyer ou vendre. [O]
 Départ à Hurlevent, à la sortie de la cathédrale. Si tu maîtrises déjà la posture berserker, saute l’arène. Si elle te manque, la suite de Klannoc reste utile même grise. Tu peux quand même prendre le bateau pour les quêtes des Salines.
 [QA1718] À Hurlevent, demande L’île mortelle au maître des guerriers Wu Shen, dans la vieille ville. Répare et emporte de la nourriture. Au quartier commerçant, Kyra Boucher, marchande de composants, vend les cinq bougies sacrées que tu utiliseras plus tard à Fort-Lointain.
-**Préparation des courriers de l'Alliance, accessible dès le niveau 28.** À Hurlevent, chez **Thomas** (41.2,30.6), prends « The Missing Diplomat » (1274), enquête confiée au Bishop DeLavey [G41.2,30.6,12 Stormwind City]. [QA1274]
-Au château de Hurlevent, rends « The Missing Diplomat » (1274) à **Bishop DeLavey** (78.2,25.2) [G78.2,25.2,12 Stormwind City]. [QT1274]
-Prends immédiatement « The Missing Diplomat » (1241) chez le bishop : trouver **Jorgen** dans la capitale [G78.2,25.2,12 Stormwind City]. [QA1241]
-Chez **Jorgen** (73.0,78.6), rends le courrier 1241 [G73.0,78.6,12 Stormwind City]. [QT1241]
-Prends sa suite (1242) pour **Elling Trias**, dans le quartier Commerçant [G73.0,78.6,12 Stormwind City]. [QA1242]
+**Préparation des courriers de l'Alliance, accessible dès le niveau 28.** À Hurlevent, chez **Thomas** (49.6,44.5), prends « The Missing Diplomat » (1274), enquête confiée au Bishop DeLavey [G49.6,44.5,12 Stormwind City]. [QA1274]
+Au château de Hurlevent, rends « The Missing Diplomat » (1274) à **Bishop DeLavey** (80.2,44.1) [G80.2,44.1,12 Stormwind City]. [QT1274]
+Prends immédiatement « The Missing Diplomat » (1241) chez le bishop : trouver **Jorgen** dans la capitale [G80.2,44.1,12 Stormwind City]. [QA1241]
+Chez **Jorgen** (76.3,85.1), rends le courrier 1241 [G76.3,85.1,12 Stormwind City]. [QT1241]
+Prends sa suite (1242) pour **Elling Trias**, dans le quartier Commerçant [G76.3,85.1,12 Stormwind City]. [QA1242]
 Chez **Elling Trias** (66.0,74.3), rends la lettre de Jorgen (1242) [G66.0,74.3,12 Stormwind City]. [QT1242]
 Prends immédiatement « The Missing Diplomat » (1243), un courrier pour **Watcher Backus** sur la route nord de Sombre-Comté. La suite à Duskwood sera faite pendant notre passage obligatoire 32–34, avec la caisse Défias d'Addle's Stead [G66.0,74.3,12 Stormwind City]. [QA1243]
 Rejoins Baie-du-Butin par griffon si le vol est connu. Sinon, repars de Sombre-Comté, emprunte la route pour Strangleronce au sud du Bois de la Pénombre et suis la grande route jusqu’au tunnel de Baie-du-Butin. Longe la route même si un détour semble plus court à travers la jungle.
