@@ -20,7 +20,7 @@ local sections = {
     "18-20 La Confrérie défias et les Carmines",
     "20-21 Retour à Sombrivage et échouages",
     "20-22 Les Mortemines",
-    "21-23 Sombre-Comté",
+    "22-24 Sombre-Comté - premières boucles et Stalvan",
 }
 -- Each former chapter occupies a contiguous set of pages. Two pages span
 -- the old chapter boundaries, at the first militia and the horseshoe delivery.
