@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 26-28 La Prison de Hurlevent facultatif]
 [D Donjon Alliance à cinq ; regrouper six quêtes si les chaînes préalables sont faites, puis rendre les missions à Hurlevent, Sombre-Comté et Comté-du-Lac.]
 [GA Human,Warrior,Forever]
-[NX 30-34 Cabestan, Austrivage et Arathi]
+[NX 29-32 Orneval - suites et tours]
 [GG OFF][GL OFF]
 [O]DONJON FACULTATIF : la Prison de Hurlevent se fait à cinq, idéalement au niveau 26–28. Le passage est conseillé après le circuit des Paluns et avant 30–34. Si tu n'as pas de groupe, continue le parcours normal [LI 30-34 Cabestan, Austrivage et Arathi].
 [O]Vérifie les prérequis, sans forcer de déplacement : « The Stockade Riots » (391) se prend auprès de Thelwater après la lettre de VanCleef, Baros puis « Bazil Thredd » (389), normalement au rendu des Mortemines. « Crime and Punishment » (377) se prend à Sombre-Comté dès le niveau 22. « What Comes Around... » (386) se prend à Comté-du-Lac dès 22. « The Fury Runs Deep » (378) exige d'avoir rendu « The Dark Iron War » (303) à Dun Modr. Ne repousse pas un groupe prêt si tu as seulement quatre ou cinq quêtes [C].
