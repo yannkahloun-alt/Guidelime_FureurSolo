@@ -3,9 +3,9 @@ addon.EnregistrerGuide([=[
 [N 25-27 Carmines - élites facultatives]
 [D Circuit de groupe (3 à 5 joueurs) après le Bois de la Pénombre et avant les Paluns. Quêtes élites des Carmines, prérequis Blackrock et chaîne Morganth ; retour au chapitre 23-27 après la sortie.]
 [GA Human,Warrior,Forever]
-[NX 23-27 Bois de la Pénombre et Paluns]
+[NX 24-29 Bois de la Pénombre et Paluns]
 [GG OFF][GL OFF]
-[O]CHAPITRE FACULTATIF : réunis un groupe de 3 à 5 joueurs, idéalement vers le niveau 26-27. Les camps, les chefs orcs et la tour de Morganth sont dangereux pour un guerrier Fureur solo. Si tu n'as pas de groupe, retourne au parcours normal [LI 23-27 Bois de la Pénombre et Paluns].
+[O]CHAPITRE FACULTATIF : réunis un groupe de 3 à 5 joueurs, idéalement vers le niveau 26-27. Les camps, les chefs orcs et la tour de Morganth sont dangereux pour un guerrier Fureur solo. Si tu n'as pas de groupe, retourne au parcours normal [LI 24-29 Bois de la Pénombre et Paluns].
 Depuis Sombre-Comté, suis la route du nord vers Elwynn, puis rejoins la tour d'Azora à l'est de la forêt. Chez Théocrite (Theocritus), prends « A Watchful Eye » : son glyphe sera utilisé près de la tour d'Ilgalar aux Carmines [G65.2,69.8,12 Elwynn Forest]. [QA94]
 Poursuis vers l'est par les Trois chemins, puis Comté-du-Lac. Si tu connais la liaison par griffon, tu peux aussi rejoindre directement le relais. Ce chapitre reprend les objectifs reportés au niveau 18-20. [G25.5,59.4,15 Redridge Mountains][C]
 [O]Près du pont, prends « Blackrock Bounty » chez le garde Howe : les 15 Champions Rochenoire sont au nord des Carmines et se feront seulement si le groupe veut prolonger la sortie [G26.5,58.0,12 Redridge Mountains]. [QA128]
@@ -51,5 +51,5 @@ Donne à Marris la tête de Tharil'zun [G28.4,49.0,12 Redridge Mountains]. [QT19
 [O]Si tu as récupéré la patte de Fangore, rends-la à Solomon [G24.9,44.5,12 Redridge Mountains]. [QT180]
 [O]Si les 10 pendentifs Sombrepoil ont été réunis, donne-les au bailli Conacher dans la mairie [G24.5,44.4,12 Redridge Mountains]. [QT91]
 En repartant de Comté-du-Lac, passe par la tour d'Azora en Elwynn et rapporte le pendentif de Morganth à Théocrite [G65.2,69.8,12 Elwynn Forest]. [QT249]
-Le circuit élite est terminé. Reprends « 23-27 Bois de la Pénombre et Paluns » avant la ligne « Direction les Paluns », pour reprendre la route normale vers Menethil. Tu n'as pas besoin de refaire les quêtes de Sombre-Comté déjà rendues [LI 23-27 Bois de la Pénombre et Paluns].
+Le circuit élite est terminé. Reprends « 24-29 Bois de la Pénombre et Paluns » avant la ligne « Direction les Paluns », pour reprendre la route normale vers Menethil. Tu n'as pas besoin de refaire les quêtes de Sombre-Comté déjà rendues [LI 24-29 Bois de la Pénombre et Paluns].
 ]=], "Fureur solo - Forever")
