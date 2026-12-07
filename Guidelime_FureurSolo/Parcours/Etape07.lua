@@ -3,12 +3,21 @@ addon.EnregistrerGuide([=[
 [N 30-34 Cabestan, Austrivage et Arathi]
 [D Guerrier Fureur ambidextre • extérieur et quêtes solo • objectifs suivis avec Questie.]
 [GA Human,Warrior,Forever]
-[NX 34-37 Strangleronce et Rives Claires]
+[NX 32-34 Retour à Sombre-Comté - worgens et enquêtes]
 *Avant le bateau.* À Ingénierie 175, prépare des grenades en fer pour les groupes de lanceurs. Pour les pages des Vertes collines, survole une pile pour voir combien de doubles tu peux envoyer ou vendre. [O]
 Départ à Hurlevent, à la sortie de la cathédrale. Si tu maîtrises déjà la posture berserker, saute l’arène. Si elle te manque, la suite de Klannoc reste utile même grise. Tu peux quand même prendre le bateau pour les quêtes des Salines.
 [QA1718] À Hurlevent, demande L’île mortelle au maître des guerriers Wu Shen, dans la vieille ville. Répare et emporte de la nourriture. Au quartier commerçant, Kyra Boucher, marchande de composants, vend les cinq bougies sacrées que tu utiliseras plus tard à Fort-Lointain.
+**Préparation des courriers de l'Alliance, accessible dès le niveau 28.** À Hurlevent, chez **Thomas** (41.2,30.6), prends « The Missing Diplomat » (1274), enquête confiée au Bishop DeLavey [G41.2,30.6,12 Stormwind City]. [QA1274]
+Au château de Hurlevent, rends « The Missing Diplomat » (1274) à **Bishop DeLavey** (78.2,25.2) [G78.2,25.2,12 Stormwind City]. [QT1274]
+Prends immédiatement « The Missing Diplomat » (1241) chez le bishop : trouver **Jorgen** dans la capitale [G78.2,25.2,12 Stormwind City]. [QA1241]
+Chez **Jorgen** (73.0,78.6), rends le courrier 1241 [G73.0,78.6,12 Stormwind City]. [QT1241]
+Prends sa suite (1242) pour **Elling Trias**, dans le quartier Commerçant [G73.0,78.6,12 Stormwind City]. [QA1242]
+Chez **Elling Trias** (66.0,74.3), rends la lettre de Jorgen (1242) [G66.0,74.3,12 Stormwind City]. [QT1242]
+Prends immédiatement « The Missing Diplomat » (1243), un courrier pour **Watcher Backus** sur la route nord de Sombre-Comté. La suite à Duskwood sera faite pendant notre passage obligatoire 32–34, avec la caisse Défias d'Addle's Stead [G66.0,74.3,12 Stormwind City]. [QA1243]
 Rejoins Baie-du-Butin par griffon si le vol est connu. Sinon, repars de Sombre-Comté, emprunte la route pour Strangleronce au sud du Bois de la Pénombre et suis la grande route jusqu’au tunnel de Baie-du-Butin. Longe la route même si un détour semble plus court à travers la jungle.
 [G27.5,77.7 Stranglethorn Vale] Prends le vol Alliance en haut de la ville et fixe ton foyer à l’auberge. Le bateau du quai traverse vers Cabestan.
+À **Cabestan**, chez **Wharfmaster Dizzywig** (63.2,38.4 The Barrens), rends « The Barrens Port » (1039), pris à Darnassus après la chaîne du Howling Vale [G63.2,38.4,12 The Barrens]. [QT1039]
+Prends immédiatement chez Dizzywig « Passage to Booty Bay » (1040), un courrier pour **Caravaneer Ruzzgot** à Baie-du-Butin. Il sera rendu au retour depuis Arathi ; tu ne feras pas une traversée maritime dédiée maintenant [G63.2,38.4,12 The Barrens]. [QA1040]
 [QT1718] Depuis Cabestan, suis le rivage vers le sud, puis gagne à la nage l’île de la Dispute. Klannoc Macleod t’attend vers [G68.6,49.0 The Barrens].
 [QA1719] Soigne-toi avant de marcher sur la grille de l’arène.
 [QC1719] Reste dans l’arène pendant les vagues, puis bats Grand Will. Garde une potion ou Représailles pour le dernier duel.
@@ -48,6 +57,8 @@ Utilise ton foyer pour revenir à Baie-du-Butin. Pour la boucle d’Austrivage, 
 [QA681] Rejoins ensuite le Refuge de l’Ornière à Arathi. Active le vol, puis parle à la capitaine Nials.
 [QC681] Au manoir de Nordclos, vers [G32.4,28.9 Arathi Highlands], reste autour des bâtiments et élimine les membres du Syndicat. La forteresse de Stromgarde est un autre objectif.
 [QT681] Capitaine Nials au Refuge.
-[XP34] Atteins 34. À 32–33, alterne les voleurs et malfrats du plateau de Sofera avec les lions sur ses pentes. À Nordclos, tourne autour des bâtiments parmi les membres ordinaires du Syndicat. Choisis des ennemis verts ou jaunes que tu peux enchaîner sans devoir manger après chaque combat.
-Rejoins Baie-du-Butin avec ton foyer ou le griffon. Répare en ville avant la boucle de la jungle.
+**Niveau conseillé pour le prochain passage à Sombre-Comté : environ 32** (worgens 27–31 et squelettes 27–29). Les quêtes obligatoires d'Austrivage et d'Arathi fournissent de l'XP ; ne force pas artificiellement le niveau 34 par un farming non documenté. La progression réelle détermine le rythme de retour [C].
+Rejoins **Baie-du-Butin** avec ton foyer ou le griffon. Près du quai, chez **Caravaneer Ruzzgot**, rends « Passage to Booty Bay » (1040), la lettre reçue à Cabestan [G26.3,73.7,12 Stranglethorn Vale]. [QT1040]
+Prends immédiatement « The Caravan Road » (1041), qui conduit à **Clerk Daltry** à Sombre-Comté. Nous la rendrons au début du chapitre de retour 32–34 [G26.3,73.7,12 Stranglethorn Vale]. [QA1041]
+Répare et prépare tes consommables à Baie-du-Butin. Ouvre « 32-34 Retour à Sombre-Comté - worgens et enquêtes » : son premier vol rejoint Darkshire et y regroupe la livraison de Velinde, l'enquête du diplomate et les quêtes de la zone [LI 32-34 Retour à Sombre-Comté - worgens et enquêtes].
 ]=], "Fureur solo - Forever")
