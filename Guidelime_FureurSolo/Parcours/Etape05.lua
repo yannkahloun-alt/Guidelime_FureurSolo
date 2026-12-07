@@ -4,6 +4,7 @@ addon.EnregistrerGuide([=[
 [D Guerrier Fureur ambidextre • extérieur et quêtes solo • objectifs suivis avec Questie.]
 [GA Human,Warrior,Forever]
 [NX 27-30 Menethil et Hurlevent]
+[O]Avant de partir vers l'ouest, dès le niveau 22, prends « Crime and Punishment » (377) chez Councilman Millstipe à la mairie de Sombre-Comté, au même endroit que nos précédentes livraisons. Garde-la pour un passage en groupe à la Prison de Hurlevent : Dextren Ward y porte la main demandée [G72.0,47.8,12 Duskwood]. [QA377]
 Chez Althea à Sombre-Comté, prends la deuxième patrouille. Le circuit y revient après le peigne et les livraisons de Sven. Si les squelettes sont encore orange au premier passage, commence par les courses et les loups verts. [QA57]
 À Sombre-Comté, prends le peigne de madame Eva pour Marie l’Aveugle. [QA149]
 Suis le chemin au sud-est jusqu’à la maison de Marie. [QT149]
@@ -32,6 +33,7 @@ Rends le journal au camp de Sven. [QT268]
 Retourne à Sombre-Comté et rends la deuxième patrouille à Althea. [QT57]
 Boucle facultative à la colline-aux-Corbeaux. Prends la troisième patrouille si tu comptes tuer vingt propagateurs de peste avant les Paluns. Ils sont de niveau 27–28. Si ces ennemis sont orange pour toi, passe cette patrouille. [O][QA58]
 Si tu as pris la troisième patrouille, élimine les vingt propagateurs de peste près du mausolée puis reviens à Sombre-Comté pour Althea. [O][QT58]
+[O]OPTION GROUPE : si tu as environ 24–26 et n'as pas déjà fait Brassenoire, prends la branche « 24-26 Brassenoire facultatif » si cinq joueurs sont prêts. Cette sortie exploite les prises déjà faites à Darnassus et Auberdine. Sinon, garde la priorité au trajet des Paluns [LI 24-26 Brassenoire facultatif].
 [O]OPTION GROUPE : si tu as atteint le niveau 25–27 et réuni des compagnons, lance maintenant « Carmines - élites facultatives » pour faire les gnolls de Verner, Yowler, les chefs orcs et Morganth en un seul circuit. Les quêtes 124 et 98387 ont été reportées du chapitre 18–20. Si tu joues seul ou ne trouves pas de groupe, saute cette branche sans bloquer ta progression [LI 25-27 Carmines - élites facultatives].
 Direction les Paluns. Avec le vol de Menethil débloqué, rejoins le port directement. Sinon, vole à Hurlevent, prends le tram des profondeurs vers Forgefer, puis rejoins Loch Modan par Dun Morogh. Suis au nord la route du tunnel de Dun Algaz et descends jusqu’au port par la grande route des Paluns.
 Active le griffon de Menethil. À l’auberge, fixe ta pierre et achète une chope d’hydromel pour le second Fitzsimmons.
