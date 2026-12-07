@@ -19,17 +19,5 @@ Traverse le pont. Rejoins la cache sur le versant des Hautes-terres d’Arathi e
 Rends à Rhag. [QT633]
 Prends son appel à l’Alliance. [QA634]
 Rejoins la Pointe du Refuge et active le griffon. Rends la lettre au capitaine Nials. [QT634]
-Depuis la Pointe du Refuge, prends le griffon pour Sombre-Comté. Si les vols sont encore séparés, repasse par Menethil, Forgefer puis Hurlevent par le tram. De là tu as le vol de Sombre-Comté.
-Chez Calor à Sombre-Comté, prends la première chasse aux worgens. [QA173]
-Cherche six tisseurs d’ombre dans le bois à l’ouest de la ville ou autour du verger au sud. [QC173]
-Rends les six à Calor. [QT173]
-Prends sa deuxième chasse. [QA221]
-Tue douze coursers dans le secteur du verger. Attire-les un à un depuis la lisière. [QC221]
-Rends la deuxième chasse à Calor. [QT221]
-Si tu cherches encore de l’XP et que tu peux isoler les worgens de niveau 29–31, prends la dernière chasse. Elle ouvre une remise supplémentaire sur place. [O][QA222]
-Cherche huit crocs vils et huit corrompus vers la grotte au sud. Commence aux abords. [O][QC222]
-Rends ta dernière chasse à Calor avant de partir. [O][QT222]
-Chez Calor, prends le billet pour Jonathan Carevin. [O][QA223]
-Remets-le à Jonathan dans le même bâtiment à Sombre-Comté. [O][QT223]
-Rejoins Hurlevent. Si tu as l’œil de Paleth du chapitre de Menethil, rends-le à l’archevêque dans la cathédrale. Le chapitre suivant débute chez le maître des guerriers. [QT293]
+Après le pont, rejoins Hurlevent par les vols connus. **Les quatre étapes « Worgen in the Woods » (173, 221, 222, 223) sont maintenant inscrites dans le chapitre obligatoire « 32-34 Retour à Sombre-Comté - worgens et enquêtes ».** Ne commence pas cette chaîne ici : tu n'as pas à la refaire. L'œil de Paleth (293) est déjà rendu dans « 27-30 Menethil et Hurlevent » [C].
 ]=], "Fureur solo - Forever")
