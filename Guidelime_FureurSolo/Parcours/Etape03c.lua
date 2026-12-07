@@ -42,7 +42,8 @@ De retour près du griffon, rends « Assessing the Threat » à Feldon [G25.6,60
 À la colline des Sentinelles, monte dans la tour et donne la note de Wiley à Gryan [G56.3,47.5,12 Westfall][QT132]
 Chez le même Gryan, rends le courrier « Messenger to Westfall » que Solomon t’a confié aux Carmines [G56.3,47.5,12 Westfall]. [QT143]
 Prends aussitôt la réponse de Gryan pour Solomon (« Messenger to Westfall »). Nous la rendrons lors de notre prochain passage à Comté-du-Lac, après les courses de Hurlevent [G56.3,47.5,12 Westfall]. [QA144]
-Gryan te confie la note pour Mathias Shaw [G56.3,47.5,12 Westfall]. Prends le griffon de la colline pour Hurlevent. [QA135]
+Chez Gryan, prends la note pour Mathias Shaw, au SI:7 de Hurlevent [G56.3,47.5,12 Westfall]. [QA135]
+Descends voir Thor, le maître des griffons des Sentinelles, et ouvre la carte des vols pour Hurlevent. GuideLime sélectionne automatiquement Stormwind si la sélection automatique des vols est activée [L56.5,52.6 Westfall][F Stormwind][C].
 À l'arrivée à Hurlevent, commence par Wilder, à l'est du quartier des Nains, pour « Collecting Memories » : il demande quatre cartes de mineurs morts avant le portail des Mortemines [G70.3,40.8,12 Stormwind City]. [QA168]
 Au même endroit, prends chez Wilder « Oh Brother... » pour l'insigne de son frère [G70.3,40.8,12 Stormwind City]. [QA167]
 Descends ensuite vers Shoni, dans le quartier des Nains. Remets-lui « Speak with Shoni » reçu de Gnoarn pendant le Loch Modan ; si c'est déjà fait, passe l'étape [O][G62.6,34.1,12 Stormwind City]. [QT2041]
