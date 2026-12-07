@@ -1,6 +1,6 @@
 # Fureur Solo — notre méthode de travail et de reprise
 
-> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.48**. Avant toute intervention, vérifier si le dépôt a évolué.
+> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.49**. Avant toute intervention, vérifier si le dépôt a évolué.
 
 ## 1. Ce que nous construisons
 
@@ -88,10 +88,12 @@ Ces points décrivent les **décisions de principe**, pas un substitut à la lec
 
 - **Trek to Ashenvale 1.6.48** : la quête #990 (Selarin, 39.3,43.5 Sombrivage) exige d'avoir terminé l'une des deux évasions de Volcor (#995 Stealth ou #994 Force). Notre itinéraire choisit la **fuite furtive #995** au niveau 20, après le rendu de #993 à Volcor ; elle est rendue à Terenthis au retour déjà prévu à Auberdine. Prendre alors #990 chez Selarin à côté. Si le griffon d'Astranaar a été découvert lors du passage Maestra→Astranaar, voler Auberdine → Astranaar et rendre #990 à Raene (36.6,49.6), puis pierre de foyer pour Hurlevent ; sinon, garder #990 pour le passage en renfort à Orneval, sans marche supplémentaire imposée. L'évasion par la force est exclusive de la fuite furtive. Ne pas ajouter #990 avant le rendu de #995/#994.
 
+- **Glaive et Therylune (1.6.49)** : dans la boucle sud du chapitre « 20–21 Retour à Sombrivage », rendre #948 chez Onu puis prendre #944, utiliser la fiole au Glaive (38.6,86.2), faire #949 au tome et prendre #950. Sur le même camp, #98042 (œil des sectateurs) est facultative et se rend à Thundris à Auberdine. Juste à côté, escorter la dryade **Therylune** (#945) vers 40.5,87.1 ; rendre à sa sœur **Therysil** au sanctuaire d'Aessina (22.6,51.9 Ashenvale) en traversant Orneval vers Astranaar. Après la dryade, faire **Volcor** : rendre #993, prendre immédiatement l'évasion furtive #995 (ne pas combiner avec #994), attendre la validation près de la grotte. Repasser à Onu rendre #950 avant Orneval. La défense d'Aynasha (#5713) peut être réalisée sur la route et rendue à Onaeya à Maestra. Le chapitre de renfort ne double plus les étapes 944/949/950, conservant seulement Mathystra 951 facultative.
+
 ## 6. Reprise dans une nouvelle conversation
 
 **Message de départ conseillé :**
 
 > Nous poursuivons **Fureur Solo** pour **WoW Forever**. Lis d'abord `COLLABORATION_ET_REPRISE.md` dans le dépôt `yannkahloun-alt/Guidelime_FureurSolo`, puis consulte la **dernière branche `main`** et le chapitre Lua concerné. Ne repars pas de TUG et ne renomme jamais le dossier `Guidelime_FureurSolo`. Je veux des optimisations de parcours **fonctionnelles** ; quand je valide une modification, mets à jour l'addon, produis le ZIP installable et pousse le commit GitHub.
 
-**Référence à cette date :** version **1.6.48**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20 ; la destination est désormais **Sentinel Hill**, et le Tube en bronze de #174 se vérifie chez Herble durant cette même escale. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
+**Référence à cette date :** version **1.6.49**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20 ; la destination est désormais **Sentinel Hill**, et le Tube en bronze de #174 se vérifie chez Herble durant cette même escale. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
