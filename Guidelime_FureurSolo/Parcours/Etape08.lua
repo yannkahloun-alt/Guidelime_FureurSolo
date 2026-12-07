@@ -57,8 +57,13 @@ addon.EnregistrerGuide([=[
 Si tu es encore 34–35, termine les objectifs déjà pris autour de l’expédition et rends-les avant le vol. Pour compléter la barre, chasse les tigres ou les panthères de ton niveau près du camp.
 [XP36] Atteins 36 avant de quitter Baie-du-Butin. Les quêtes d’entrée des rives Claires s’ouvrent à ce niveau.
 [O][QA97332] À Baie-du-Butin, Lozgil t’attend sur le quai [L26.4,73.6 Stranglethorn Vale]. Garde son colis pour le port de Poudremèche, sur la côte est des rives Claires.
-Prends le vol vers Comté-du-Lac, dans les Carmines. Suis la route vers le nord puis tourne à droite à la bifurcation avant l’entrée des steppes Ardentes. Tu entres par l’ouest des rives Claires.
-[O]Si tu as encore la réponse « Messenger to Darkshire » (146) d’Ebonlocke, profite de ce passage à Comté-du-Lac pour la remettre à Solomon, à la mairie [G24.9,44.5,12 Redridge Mountains]. C’est facultatif : n’effectue pas un voyage dédié pour cette ancienne quête. [QT146]
+**Avant de partir vers les rives Claires, terminons les deux chaînes conservées depuis Sombre-Comté au niveau 21–23.** Leurs ennemis sont maintenant à portée d'un guerrier niveau 36. Depuis Baie-du-Butin, prends le vol direct vers **Sombre-Comté** [L26.8,76.8 Stranglethorn Vale][F Darkshire][C].
+Au nord de Sombre-Comté, près de la maison délabrée de **Stalvan Mistmantle** [G77.4,35.6,18 Duskwood], élimine ses éventuels compagnons avant d'engager le nommé. Prends sur lui **la Mistmantle Family Ring** pour « The Legend of Stalvan » (98). Nous ne l'avons pas affronté au niveau 22 car sa quête est niveau 35 [QC98].
+Traverse le village vers le sud-ouest et rejoins le repaire des ogres vers [G36.8,80.4,30 Duskwood]. Entre prudemment dans la grotte, attire les ogres isolés et tue **Zzarc' Vul** pour récupérer l'**Ogre's Monocle** de « Look to the Stars » (181). Ne te laisse pas surprendre par une patrouille d'ogres [QC181].
+Reviens à **Sombre-Comté** par la route sûre. Chez **Madame Eva**, rends la **Mistmantle Family Ring** de « The Legend of Stalvan » (98) [G75.8,45.2,12 Duskwood]. Compare la hache à une main ou les anneaux proposés à ton équipement Fureur [QT98].
+Chez **Viktori Prism'Antras**, rends aussi l'**Ogre's Monocle** de « Look to the Stars » (181). Compare la ceinture en mailles à celle équipée, puis dirige-toi vers le maître de vol [G79.8,48.0,12 Duskwood]. [QT181]
+Chez le maître des griffons, prends maintenant **Darkshire → Lakeshire** [L77.5,44.3 Duskwood][F Lakeshire][C].
+À Comté-du-Lac, prends la route du nord et bifurque vers l'est avant les Steppes ardentes : tu rejoins les rives Claires par l'ouest. Le courrier « Messenger to Darkshire » (146) a déjà été rendu à Solomon pendant la boucle de Stalvan, inutile de repasser à la mairie [C].
 [QA95147] L’éclaireur Bolain est près de la route d’arrivée [G23.7,67.8 Riverglades].
 [QA94931] Au camp de bûcherons, Halligan Turner demande de récupérer ses scies [G41.2,62.9 Riverglades].
 [QT95147] À la Garde du Sud [G39.6,74.7 Riverglades], fais ton rapport à Cedric Dalton.
