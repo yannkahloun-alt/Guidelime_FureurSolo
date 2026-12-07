@@ -36,5 +36,6 @@ Au Jardin tranquille, élimine les guerriers et les mages squelettes visés, sur
 Rends la première patrouille à Althea. [G73.5,46.8,15 Duskwood][QT56]
 Passe chez madame Eva pour la demande de l’ermite. [G75.8,45.3,15 Duskwood][QT148]
 [O]Si tu as accepté la livraison, apporte les beignets à Jitters avant le détour de Sombrivage. Ta pierre à Sombre-Comté te ramène au départ du prochain chapitre. [L18.4,56.4 Duskwood][QT240]
+[O]Si tu as atteint environ le niveau 24 et disposes d'un groupe de cinq, tu peux maintenant jouer « 24-26 Brassenoire facultatif », dont les quêtes ont été préparées pendant nos passages à Forgefer et Darnassus. Sinon, lance le chapitre 23–27 et reviens au donjon uniquement quand un groupe est prêt [LI 24-26 Brassenoire facultatif].
 Si tu as besoin de quêtes pour atteindre le prochain palier, ouvre [LI 18-23 Renfort à Sombrivage]. Ce détour rejoint le chapitre suivant. [O]
 ]=], "Fureur solo - Forever")
