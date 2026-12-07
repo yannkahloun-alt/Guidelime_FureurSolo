@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 27-30 Menethil et Hurlevent]
 [D Guerrier Fureur ambidextre • extérieur et quêtes solo • objectifs suivis avec Questie.]
 [GA Human,Warrior,Forever]
-[NX 30-34 Cabestan, Austrivage et Arathi]
+[NX 29-32 Orneval - suites et tours]
 *Équipement.* Dès le niveau 27, une épée courte en fer trempé (16,7 DPS) peut remplacer ta main la plus faible. Si ton forgeron connaît le plan, tu trouveras les composants dans Aide → Forge. [O]
 Depuis Menethil, remonte le rivage des murlocs. La caisse endommagée de Karl est dans la première hutte. [G13.5,41.4 Wetlands][QT281]
 Prends la piste suivante sur la caisse. [QA284]
