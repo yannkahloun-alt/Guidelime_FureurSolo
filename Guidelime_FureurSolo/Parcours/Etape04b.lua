@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 20-22 Les Mortemines]
 [D Donjon à cinq. Rendez-vous à Ruisselune, détour chez les mineurs morts avant le portail, puis la fonderie et VanCleef.]
 [GA Human,Warrior,Forever]
-[NX 21-23 Sombre-Comté]
+[NX 22-24 Sombre-Comté - premières boucles et Stalvan]
 [GG OFF][GL OFF]
 [O]Si tu viens de « Retour à Sombrivage », prends le vol Hurlevent → Sentinelles chez Dungar [L71.0,72.5 Stormwind City][F Sentinel Hill][C]. Si tu arrives directement de Sombre-Comté, tu es déjà aux Sentinelles : ignore ce vol.
 Avant de partir, vérifie tes SIX quêtes, normalement prises au chapitre 18–20 : à Hurlevent, « Underground Assault » (2040, Shoni), « Collecting Memories » (168, Wilder) et « Oh Brother... » (167, Wilder) ; aux Sentinelles, « The Defias Brotherhood » (166, Gryan), « Red Silk Bandanas » (214, Riell) et « Destruction in Deadmines » (92753, Alba), avec les explosifs en sac. S'il en manque une, retourne la chercher avant l'instance ; pour 2040, l'introduction « Speak with Shoni » (2041) de Gnoarn peut être nécessaire. [C]
@@ -31,5 +31,5 @@ Passe ensuite chez Shoni, dans le quartier des Nains, et rends l’indicateur de
 [O]Immédiatement après « The Unsent Letter » (373), prends « Bazil Thredd » (389) chez Baros, sans quitter le PNJ. Si tu n'as pas récupéré la lettre de VanCleef, ignore la chaîne pour l'instant [G57.7,47.9,12 Stormwind City]. [QA389]
 [O]Si tu as pris « Bazil Thredd », passe devant la Prison de Hurlevent et parle au gardien Thelwater : rends le courrier sans entrer dans le donjon [G51.5,69.4,12 Stormwind City]. [QT389]
 Chez **Thelwater** devant la Prison, prends immédiatement « The Stockade Riots » (391), **suite de « Bazil Thredd » (389)**. Tu prépareras ainsi le boss du donjon de groupe Prison de Hurlevent sans nouvel aller-retour [G51.5,69.4,12 Stormwind City]. [QA391]
-[O]Si tu as fait les Mortemines directement depuis le chapitre 18–20, avant le retour à Sombrivage, reprends maintenant « 20-21 Retour à Sombrivage et échouages » [LI 20-21 Retour à Sombrivage et échouages]. Si ce circuit est déjà terminé, suis simplement le chapitre suivant « 21-23 Sombre-Comté ».
+[O]Si tu as fait les Mortemines directement depuis le chapitre 18–20, avant le retour à Sombrivage, reprends maintenant « 20-21 Retour à Sombrivage et échouages » [LI 20-21 Retour à Sombrivage et échouages]. Si ce circuit est déjà terminé, suis simplement le chapitre suivant « 22-24 Sombre-Comté - premières boucles et Stalvan ».
 ]=], "Fureur solo - Forever")
