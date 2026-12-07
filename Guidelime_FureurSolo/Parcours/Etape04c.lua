@@ -1,18 +1,19 @@
 local _, addon = ...
 addon.EnregistrerGuide([=[
-[N 21-23 Sombre-Comté]
-[D Boucle ouest par Dodds, Jitters, Sven et les loups ; retour en griffon par les Sentinelles. Boucle est Blind Mary et Guet de nuit, puis Stalvan : Ruisselune, Comté-de-l'Or, Hurlevent, Haggard, Comté-du-Lac et retour à Sombre-Comté.]
+[N 22-24 Sombre-Comté - premières boucles et Stalvan]
+[D Entrée recommandée niveau 22 (minimum Stalvan). Araignées 18-19, loups 19-21, squelettes 21-23. Courriers Stalvan, peigne de Mary, préparation des donjons, retours par les Sentinelles. Miroir de la goule niveau 26 déplacé au chapitre 24-29.]
 [GA Human,Warrior,Forever]
-[NX 23-27 Bois de la Pénombre et Paluns]
+[NX 24-29 Bois de la Pénombre et Paluns]
 [GG OFF][GL OFF]
-**Avant de partir de Hurlevent**, passe à l'HV près du quartier des Nains [L62.5,30.5 Stormwind City]. Vérifie les **6 Gooey Spider Legs (2251)** pour « Dusky Crab Cakes », les **10 Lean Wolf Flanks (1015)** pour « Seasoned Wolf Kabobs » et **un Tube en bronze (4371)** pour « Look to the Stars ». Ces ingrédients sont échangeables : achète ceux qui te manquent à prix raisonnable ; autrement, les araignées et les loups des boucles fourniront les ingrédients. Le Tube en bronze se fabrique aussi avec Ingénierie 105 [C].
+**Niveau conseillé à l'entrée : 22**, déduit du minimum de Stalvan, et non du niveau actuel du personnage. **À Hurlevent**, vérifie à l'HV près du quartier des Nains [L62.5,30.5 Stormwind City] les 6 *Gooey Spider Legs* (2251), 10 *Lean Wolf Flanks* (1015) et un **Tube en bronze** (4371). Achète les ingrédients à prix raisonnable, sinon récolte-les sur les araignées et les loups des quêtes [C].
+Chez **Felicia Gump**, dans le quartier Commerçant [G69.3,71.3,12 Stormwind City], achète **1 Stormwind Seasoning Herbs** (2665) pour « Seasoned Wolf Kabobs » : cette herbe de marchand est une **deuxième composante obligatoire** avec les dix flancs. Garde-la dans ton sac [C].
 Chez **Dungar**, prends le vol direct **Hurlevent → Sombre-Comté**. Le griffon de Sombre-Comté a été découvert lors du transit du chapitre 18–20 [L71.0,72.5 Stormwind City][F Darkshire][C].
 À l'auberge de Sombre-Comté, **fixe la pierre de foyer ici**. Conserve-la pour plus tard : nous utiliserons surtout les griffons pour les retours du bord ouest, afin de ne pas perdre de temps à traverser la zone [G73.9,44.2,12 Duskwood]. [S]
 À la mairie, chez **Lord Ello Ebonlocke**, prends « Messenger to Darkshire » (146), la réponse à apporter à **Solomon, à Comté-du-Lac**, pendant la boucle de Haggard et Stalvan [G71.9,46.4,12 Duskwood]. [QA146]
 Chez **Sirra Von'Indi**, prends « The Valor Family » (96139). Nous lirons son tome dans une maison de la colline-aux-Corbeaux pendant notre première boucle ouest [G72.6,47.6,12 Duskwood]. [QA96139]
 Chez **Commander Althea Ebonlocke**, devant le poste de garde, prends « The Night Watch » (56), pour **8 Skeletal Warriors et 6 Skeletal Mages** au Jardin tranquille. Nous les tuerons avec l'objectif de Blind Mary [G73.6,46.8,12 Duskwood]. [QA56]
 Chez **Madame Eva**, prends « The Totem of Infliction » (101) : **10 Ghoul Fangs, 5 Vials of Spider Venom et 10 Skeleton Fingers**. Nous profitons des araignées de Dodds et des squelettes du Guet de nuit pour les deux dernières collectes ; les crocs de goules viendront pendant les combats du chapitre 23–27 à la colline-aux-Corbeaux [G75.8,45.2,12 Duskwood]. [QA101]
-Chez **Chef Grual**, dans l'auberge, prends **« Seasoned Wolf Kabobs » (90)** pour 10 *Lean Wolf Flanks*. Si tu as déjà acheté les 10 flancs à l'HV, conserve-les : le rendu est prévu au retour de la première boucle ouest, après les loups de Lars [G73.8,43.6,12 Duskwood]. [QA90]
+Chez **Chef Grual**, à l'auberge, prends « Seasoned Wolf Kabobs » (90) : **10 Lean Wolf Flanks et 1 Stormwind Seasoning Herbs**, achetée chez Felicia à Hurlevent. Nous rendrons les deux objets après les loups de Lars [G73.8,43.6,12 Duskwood]. [QA90]
 Chez **Viktori Prism'Antras**, à l'est de la ville, prends « Look to the Stars » (174) pour un **Tube en bronze**, pas un tube de cuivre [G79.8,48.0,12 Duskwood]. [QA174]
 Si tu n'as pas encore de Tube en bronze, vérifie le stock limité de **Herble Baubbletump** [L78.1,48.3 Duskwood]. La fabrication par Ingénierie ou l'HV de Hurlevent évitent de camper le marchand [C].
 Rends à Viktori le **Tube en bronze** pour « Look to the Stars » (174) [G79.8,48.0,12 Duskwood]. [QT174]
@@ -42,19 +43,20 @@ Chez Grual, prends « Dusky Crab Cakes » (93). Il veut **6 Gooey Spider Legs** 
 Vérifie que les **six Gooey Spider Legs** achetées ou ramassées sont bien dans tes sacs : l'objectif de « Dusky Crab Cakes » doit être complet avant le rendu [G73.8,43.6,12 Duskwood]. [QC93]
 Rends immédiatement « Dusky Crab Cakes » (93) avec les six pattes pour obtenir la recette de cuisine [G73.8,43.6,12 Duskwood]. [QT93]
 Prends immédiatement « Return to Jitters » (240) et garde ses gâteaux pour le **deuxième passage à la colline-aux-Corbeaux** avant d'aller ouvrir le coffre de Stalvan à Ruisselune [G73.8,43.6,12 Duskwood]. [QA240]
-Vérifie également la collecte des **10 Lean Wolf Flanks** pour « Seasoned Wolf Kabobs » : l'HV et les loups de Lars fournissent exactement le même objet échangeable [G73.8,43.6,12 Duskwood]. [QC90]
+Vérifie les **10 Lean Wolf Flanks** obtenus sur les loups ou à l'HV, **ainsi que la Stormwind Seasoning Herbs** (2665) achetée chez Felicia : les deux catégories d'objets sont nécessaires pour « Seasoned Wolf Kabobs » [G73.8,43.6,12 Duskwood]. [QC90]
 Chez Grual, rends également « Seasoned Wolf Kabobs » (90) avec les dix flancs achetés ou récupérés sur les loups de Lars. La quête donne une recette de cuisine et de l'expérience, sans déplacement supplémentaire [G73.8,43.6,12 Duskwood]. [QT90]
 Chez **Madame Eva**, rends « Supplies from Darkshire » (148), le courrier d'Abercrombie [G75.8,45.3,12 Duskwood]. [QT148]
-**Boucle est : Blind Mary → Jardin tranquille → Viktori et Althea.** Rejoins la maison de Blind Mary au sud-est du village [G81.9,59.3,12 Duskwood]. [QT175]
-Chez **Blind Mary**, prends « Look to the Stars » (177), qui demande son miroir sur une **Insane Ghoul** au Jardin tranquille [G81.9,59.3,12 Duskwood]. [QA177]
+Prends immédiatement « Ghost Hair Thread » (149) chez Eva : elle te donne un **Spectral Comb** à apporter à **Blind Mary**. Nous la verrons pendant la boucle est de cette même visite [G75.8,45.3,12 Duskwood]. [QA149]
+**Boucle est : Blind Mary → Jardin tranquille → Althea et Eva.** Chez **Blind Mary**, rends d'abord « Look to the Stars » (175), la visite demandée par Viktori [G81.9,59.3,12 Duskwood]. [QT175]
+Prends « Look to the Stars » (177) auprès de Mary pour récupérer son miroir sur une **Insane Ghoul** de niveau 26. Nous ferons ce combat dans le prochain chapitre, lorsque le guerrier sera à niveau ; ne l'engage pas à 22 [G81.9,59.3,12 Duskwood]. [QA177]
+Chez la même Blind Mary, rends « Ghost Hair Thread » (149) avec le peigne spectral d'Eva [G81.9,59.3,12 Duskwood]. [QT149]
+Prends immédiatement « Return the Comb » (154) auprès de Mary : rapporte le peigne devenu fantomatique à Madame Eva [G81.9,59.3,12 Duskwood]. [QA154]
 Au **Jardin tranquille**, tue **8 Skeletal Warriors** et **6 Skeletal Mages** pour le Guet de nuit. Commence par les ennemis isolés autour du cimetière [G77.7,71.8,50 Duskwood]. [QC56]
 Sur les squelettes du **Jardin tranquille** que tu viens d'éliminer, ramasse **10 Skeleton Fingers** pour le totem d'Eva. Reste sur les squelettes isolés à ton niveau : les crocs de goules sont prévus avec les autres combats de Raven Hill au niveau 23–27 [G77.7,71.8,35 Duskwood]. [QC101,3]
-Isole l'**Insane Ghoul** près des bâtiments au sud-est du cimetière [G80.9,71.6,30 Duskwood] et récupère **Mary's Looking Glass** pour Viktori [QC177].
-De retour à **Viktori**, rends le miroir pour « Look to the Stars » (177) [G79.8,48.0,12 Duskwood]. [QT177]
-Prends chez elle la dernière « Look to the Stars » (181), dont le monocle se récupère sur **Zzarc' Vul**, un ogre de niveau élevé vers 36.8,80.4. Le combat est déplacé au chapitre **34–37**, lors de notre retour pour Stalvan, sans l'abandonner [G79.8,48.0,12 Duskwood]. [QA181]
+Le **miroir de Blind Mary** se trouve sur une Insane Ghoul niveau 26, plus difficile que les squelettes de cette boucle. L'objectif et le rendu de la quête 177 se feront au **chapitre 24–29**, puis nous prendrons sa suite 181 pour l'ogre de niveau 30. Ne combats pas la goule maintenant [C].
 Au poste de garde, rends la première mission du **Guet de nuit** (56) à **Althea Ebonlocke** [G73.5,46.8,12 Duskwood]. [QT56]
-Prends immédiatement la deuxième mission du Guet de nuit (57) auprès d'Althea. Elle sera terminée au cimetière de la colline-aux-Corbeaux pendant notre chapitre **23–27** [G73.5,46.8,12 Duskwood]. [QA57]
-**Niveau 22 minimum** pour « The Legend of Stalvan ». Les premières parties sont des enquêtes et des courriers de niveau de quête 28 mais sans combat dangereux. Atteins 22 avant de prendre la première quête chez Madame Eva [XP22].
+Prends immédiatement la deuxième mission du Guet de nuit (57) auprès d'Althea. Les squelettes visés ont des niveaux 23–25 ; nous les traiterons avec Abercrombie et Sven au chapitre **24–29** [G73.5,46.8,12 Duskwood]. [QA57]
+**Stalvan demande le niveau 22 minimum.** Son niveau de quête 28 ne signifie pas que chaque étape impose des monstres 28 : nous faisons les livraisons dès le niveau d'acceptation, sans affronter le boss de niveau 32. Le chapitre commence au seuil 22 pour cette raison [C].
 Chez **Councilman Millstipe**, à la mairie, prends « Crime and Punishment » (377), qui demande la main de Dextren Ward dans la **Prison de Hurlevent**. Le donjon dispose de son propre chapitre de groupe [G72.0,47.8,12 Duskwood]. [QA377]
 Chez **Madame Eva**, prends « The Legend of Stalvan » (66). Nous ferons les douze étapes de courrier maintenant ; seul le combat final attendra le niveau 35 [G75.8,45.2,12 Duskwood]. [QA66]
 À la mairie, rends la demande d'Eva à **Clerk Daltry** [G72.6,46.8,12 Duskwood]. [QT66]
