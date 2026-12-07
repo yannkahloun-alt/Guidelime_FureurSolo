@@ -30,6 +30,6 @@ Passe ensuite chez Shoni, dans le quartier des Nains, et rends l’indicateur de
 [A IT2874>0]Dans le quartier de la Cathédrale, remets la lettre de VanCleef à Baros Alexston [G57.7,47.9,12 Stormwind City]. [QT373]
 [O]Immédiatement après « The Unsent Letter » (373), prends « Bazil Thredd » (389) chez Baros, sans quitter le PNJ. Si tu n'as pas récupéré la lettre de VanCleef, ignore la chaîne pour l'instant [G57.7,47.9,12 Stormwind City]. [QA389]
 [O]Si tu as pris « Bazil Thredd », passe devant la Prison de Hurlevent et parle au gardien Thelwater : rends le courrier sans entrer dans le donjon [G51.5,69.4,12 Stormwind City]. [QT389]
-[O]Chez Thelwater, prends la suite « The Stockade Riots » (391) seulement si tu comptes faire la Prison en groupe plus tard. Il n'y a pas de combat à faire maintenant [G51.5,69.4,12 Stormwind City]. [QA391]
+Chez **Thelwater** devant la Prison, prends immédiatement « The Stockade Riots » (391), **suite de « Bazil Thredd » (389)**. Tu prépareras ainsi le boss du donjon de groupe Prison de Hurlevent sans nouvel aller-retour [G51.5,69.4,12 Stormwind City]. [QA391]
 [O]Si tu as fait les Mortemines directement depuis le chapitre 18–20, avant le retour à Sombrivage, reprends maintenant « 20-21 Retour à Sombrivage et échouages » [LI 20-21 Retour à Sombrivage et échouages]. Si ce circuit est déjà terminé, suis simplement le chapitre suivant « 21-23 Sombre-Comté ».
 ]=], "Fureur solo - Forever")
