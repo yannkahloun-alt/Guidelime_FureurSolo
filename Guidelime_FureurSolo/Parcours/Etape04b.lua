@@ -22,9 +22,10 @@ Actionne le détonateur à côté d’Alba [G38.7,83.6,10 Westfall]. [QC92819]
 Reparle à Alba après l’explosion [G38.7,83.7,12 Westfall]. [QT92819]
 Retourne à la tour de la colline des Sentinelles. Donne la tête de VanCleef à Gryan [G56.3,47.5,12 Westfall]. Compare les chausses de la marche de l’Ouest à tes jambières actuelles. [QT166]
 À l’étage de la tour, rends les dix bandanas à Riell [G56.7,47.4,12 Westfall]. Compare ses armes à une main à ce que tu as trouvé dans le donjon. [QT214]
-Après les rendus à la colline des Sentinelles, prends le griffon pour Hurlevent. Dans le quartier des Nains, rends l'indicateur à Shoni [G62.6,34.1,12 Stormwind City]. [QT2040]
-Rends les quatre cartes à Wilder à l’est du quartier [G70.3,40.8,12 Stormwind City]. [QT168]
-Donne-lui aussi l’insigne de son frère [G70.3,40.8,12 Stormwind City]. [QT167]
+Après les rendus aux Sentinelles, rejoins Thor et ouvre la carte des vols pour Hurlevent. GuideLime sélectionne automatiquement Stormwind si l'option correspondante est activée [L56.5,52.6 Westfall][F Stormwind][C].
+À Hurlevent, commence par Wilder à la taverne du quartier des Nains : rends les quatre cartes des mineurs [G70.3,40.8,12 Stormwind City]. [QT168]
+Rends-lui aussi l’insigne de son frère [G70.3,40.8,12 Stormwind City]. [QT167]
+Passe ensuite chez Shoni, dans le quartier des Nains, et rends l’indicateur de Sneed [G62.6,34.1,12 Stormwind City]. [QT2040]
 [A IT2874>0]Dans le quartier de la Cathédrale, remets la lettre de VanCleef à Baros Alexston [G57.7,47.9,12 Stormwind City]. [QT373]
 [O]Si tu n'as pas pu acheter le *Tube en bronze* pour « Look to the Stars » (174) au marchand de Sombre-Comté, vérifie l'HV de Hurlevent pendant ce passage, ou fabrique-le si tu connais Ingénierie 105. Conserve-le dans ton sac pour le circuit du Bois de la Pénombre [L62.5,30.5 Stormwind City][C].
 [O]Si tu as fait les Mortemines directement depuis le chapitre 18–20, avant le retour à Sombrivage, reprends maintenant « 20-21 Retour à Sombrivage et échouages » [LI 20-21 Retour à Sombrivage et échouages]. Si ce circuit est déjà terminé, suis simplement le chapitre suivant « 21-23 Sombre-Comté ».
