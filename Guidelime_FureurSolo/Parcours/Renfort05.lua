@@ -5,12 +5,8 @@ addon.EnregistrerGuide([=[
 [GA Human,Warrior,Forever]
 [NX 27-30 Menethil et Hurlevent]
 Renfort d’Orneval pour les niveaux 23–27. Rejoins Auberdine en bateau depuis Hurlevent ou Menethil. Le poste de Maestra est sur la route sud, juste après la frontière. Tu peux commencer directement ici même si tu n’as aucune quête de Sombrivage.
-Au poste, Orendil cherche les cheveux de Bathran. Cette récolte et la livraison du remède ouvrent la larme d’Élune (niveau 22), puis la poussière d’étoile (niveau 23, n° 1034). Si toute la suite est déjà grise, passe les courses d’Orendil et de Pelturas. [QA1010]
-Prélève cinq plants au tertre de Bathran, au nord du poste. [QC1010]
-Rends-les à Orendil. [QT1010]
-Emporte le remède à Astranaar pour ouvrir les quêtes suivantes de Pelturas. [QA1020]
-Suis la route jusqu’à Astranaar, prends le griffon et remets le remède à Pelturas. [QT1020]
-Accepte la larme d’Élune. [QA1033]
+La chaîne « Bathran's Hair » (1010) → « Orendil's Cure » (1020) est désormais accomplie pendant « 20-21 Retour à Sombrivage et échouages », avec la collecte au tertre de Bathran et le rendu chez Pelturas à Astranaar. Ne refais pas cette boucle : si tu as sauté le chapitre principal et n'as pas rendu 1020, ouvre-le pour cette chaîne avant de poursuivre le renfort [LI 20-21 Retour à Sombrivage et échouages].
+À Astranaar, chez **Pelturas Whitemoon** au sud-est du village, prends « Elune's Tear » (1033) si « Orendil's Cure » est terminée et que tu as le niveau 22. Sa larme se trouve à l'est sur l'île du lac Iris, pendant notre boucle du renfort [G37.4,51.8,12 Ashenvale]. [QA1033]
 Chez Raene, la recherche de Teronis est une visite au bord du lac. Si l’introduction est grise, garde-la seulement si tu veux faire la branche de la gemme, qui ouvre la défense contre les furbolgs (niveau 24). [QA991]
 Commence à l’ouest par le corps de Teronis sur la rive du lac. [G20.3,42.3 Ashenvale][QT991]
 [O]Facultatif. La gemme de Teronis tombe sur les murlocs du lac. Cette étape ouvre le puits de lune et la chasse aux furbolgs. Si tu passes cette branche, continue avec Pelturas et la larme d’Élune. [QA1023]
