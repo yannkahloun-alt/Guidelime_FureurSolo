@@ -37,5 +37,7 @@ Retourne à Menethil. Donne la lettre de Merrin à Tarrel. [QT306]
 Emporte l’œil pour la cathédrale de Hurlevent. [QA293]
 Si tu as besoin de quêtes pour atteindre le prochain palier, ouvre [LI 27-30 Renfort au viaduc de Thandol]. Ce détour rejoint le chapitre suivant. [O]
 Si tu as encore une partie du niveau à gagner et que tu restes dans la zone, chasse les raptors isolés sur la lisière des fouilles. Pour les worgens de Calor, suis plutôt le renfort au viaduc.
-Rejoins Hurlevent et rends l’œil à l’archevêque dans la cathédrale. Au niveau 30, enchaîne sur le chapitre suivant depuis Hurlevent. [QT293]
+Rejoins Hurlevent et rends l’œil à l’archevêque dans la cathédrale. [QT293]
+[O]Si tu as un groupe de cinq et n'as pas déjà fait le donjon, profite de ton arrivée à Hurlevent pour ouvrir « 26-28 La Prison de Hurlevent facultatif ». Il reprend la chaîne de Bazil Thredd amorcée aux Mortemines, les quêtes de Sombre-Comté et éventuellement celle de Dun Modr ; aucune étape n'oblige à faire les élites des Paluns en solo [LI 26-28 La Prison de Hurlevent facultatif].
+Si tu as déjà fait la Prison, ou si aucun groupe n'est disponible, commence directement le chapitre 30–34 depuis Hurlevent sans refaire le donjon.
 ]=], "Fureur solo - Forever")
