@@ -4,8 +4,7 @@ addon.EnregistrerGuide([=[
 [D Guerrier Fureur ambidextre • extérieur et quêtes solo • objectifs suivis avec Questie.]
 [GA Human,Warrior,Forever]
 [NX 27-30 Menethil et Hurlevent]
-[O]Avant de partir vers l'ouest, dès le niveau 22, prends « Crime and Punishment » (377) chez Councilman Millstipe à la mairie de Sombre-Comté, au même endroit que nos précédentes livraisons. Garde-la pour un passage en groupe à la Prison de Hurlevent : Dextren Ward y porte la main demandée [G72.0,47.8,12 Duskwood]. [QA377]
-Chez Althea à Sombre-Comté, prends la deuxième patrouille. Le circuit y revient après le peigne et les livraisons de Sven. Si les squelettes sont encore orange au premier passage, commence par les courses et les loups verts. [QA57]
+« Crime and Punishment » (377) et la **deuxième patrouille du Guet de nuit** (57) ont été prises pendant le chapitre 21–23. Conserve la quête de la Prison pour le donjon de groupe ; nous accomplirons la seconde patrouille pendant la prochaine traversée ouest. Aucune prise en double ici [C].
 À Sombre-Comté, prends le peigne de madame Eva pour Marie l’Aveugle. [QA149]
 Suis le chemin au sud-est jusqu’à la maison de Marie. [QT149]
 Prends le peigne préparé. [QA154]
@@ -13,14 +12,16 @@ Retourne chez Eva. [QT154]
 Emporte le fil pour Abercrombie. [QA157]
 En allant vers l’ouest, arrête-toi à la ferme de Sven. Inspecte la souche derrière la ferme. [G49.9,77.7 Duskwood][QT95]
 Prends le livre dans la souche. [QA230]
-Si tu avais commencé ce chapitre avec les beignets pour Jitters encore en sac, livre-les au village pendant ce passage.
+La livraison des gâteaux de Jitters (240) a déjà été rendue pendant le deuxième trajet ouest de notre chapitre 21–23, avec le coffre de Stalvan à Ruisselune. Ne repasse pas chez Jitters pour cette quête.
 Au camp de l’extrême ouest, rends le livre à Sven. [QT230]
 Emporte le livre pour enquête à Sombre-Comté. [QA262]
-En remontant par le cimetière, commence les squelettes de ta deuxième patrouille. Chez Abercrombie, rends le fil. [QT157]
+En remontant par le cimetière de la colline-aux-Corbeaux, élimine les goules **Flesh Eaters** et **Bone Chewers** isolées pour récupérer les **10 Ghoul Fangs** du « Totem of Infliction » (101), pris chez Madame Eva pendant le chapitre 21–23 [G23.0,35.0,45 Duskwood]. [QC101,1]
+Profite du même secteur pour avancer sur les squelettes de la deuxième patrouille du Guet de nuit (57), puis passe chez Abercrombie rendre le fil [G28.1,31.5,12 Duskwood]. [QT157]
 Prends sa commande de jus. [QA158]
-Si tu portais déjà le totem de madame Eva avant la mise à jour, tu peux le rendre à Sombre-Comté lorsque les trois compteurs sont remplis. Les prochains circuits privilégient les chasses d’Althea.
+Le totem d'Eva est maintenant complet : 10 crocs de goule récupérés près de Raven Hill dans cette boucle, 5 fioles de venin d'araignée et 10 doigts de squelette obtenus lors du chapitre 21–23. Nous allons rendre la quête au retour à Sombre-Comté [C].
 Pierre vers Sombre-Comté si elle est prête. À la taverne, rends la commande de jus. [QT158]
-Apporte le livre de Sven à madame Eva. [QT262]
+Chez **Madame Eva**, rends le livre de Sven (262) [G75.8,45.3,12 Duskwood]. [QT262]
+Chez la même Eva, rends **« The Totem of Infliction » (101)** avec les 10 Ghoul Fangs, 5 Vials of Spider Venom et 10 Skeleton Fingers. La quête donne de l'expérience et un totem tenu en main secondaire (à vendre plutôt qu'à équiper sur notre guerrier Fureur ambidextre) [G75.8,45.3,12 Duskwood]. [QT101]
 Poursuis l’enquête auprès du greffier. [QA265]
 Parle à Daltry à la mairie. [QT265]
 Prends sa piste. [QA266]
