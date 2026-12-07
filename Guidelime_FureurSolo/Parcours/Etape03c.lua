@@ -78,14 +78,7 @@ Reprends la caisse pour le forgeron des Carmines. [G41.7,65.5,15 Elwynn Forest][
 Depuis Comté-de-l’Or, reprends la route de l’est vers Comté-du-Lac. Si tu as atteint 20, le maître guerrier peut t’apprendre Ambidextrie à Comté-de-l’Or.
 À l’arrivée à Comté-du-Lac, passe à la mairie rendre à Solomon la réponse de Gryan (« Messenger to Westfall »), reçue durant notre retour aux Sentinelles [G24.9,44.5,15 Redridge Mountains]. [QT144]
 Sans quitter Solomon, prends immédiatement « Messenger to Darkshire » (145). Porte sa lettre à Lord Ello Ebonlocke, à la mairie de Sombre-Comté, lors de notre premier passage au Bois de la Pénombre après les Mortemines ; ne fais aucun détour maintenant [G24.9,44.5,15 Redridge Mountains]. [QA145]
-Chez Verner, rends les fers. [G25.9,47.3,15 Redridge Mountains][QT119]
-Prends sa chasse aux brutes et aux mystiques. [G25.9,47.3,15 Redridge Mountains][QA124]
-Pars dans les collines au nord-ouest pour la patrouille de Verner.
-Termine les brutes et les mystiques de Verner. [G19.0,37.3,65 Redridge Mountains][QC124]
-Rends à Verner à la forge. [G25.9,47.3,15 Redridge Mountains][QT124]
-Après le retour chez Verner, Marris propose la récupération des provisions et armes volées. Cette quête est jaune à partir du niveau 19. [G28.4,49.0,15 Redridge Mountains][QA98387]
-Reste sur les bords du camp orc au sud-est du lac. Repère les piles de vivres et les râteliers, puis écarte les gardes un à un.
-Fouille sacs de grain, viandes et râteliers tant que les orcs sont morts. L’incinérateur dans la grotte est une autre quête. [G68.2,79.0,60 Redridge Mountains][QC98387]
-Rends le butin à Marris. [G28.4,49.0,15 Redridge Mountains][QT98387]
+Chez Verner, rends les fers à cheval. Cette livraison ouvre « A Baying of Gnolls » : nous ferons la chasse aux brutes et mystiques avec Yowler au niveau 25–27, et non maintenant [G25.9,47.3,15 Redridge Mountains]. [QT119]
+[O]Ne pars pas dans les camps orcs du sud-est à ce niveau pour « Blackrock Blockade » : nous la combinerons avec « Blackrock Menace », « Shadow Magic » et les chefs élites dans le chapitre de groupe [LI 25-27 Carmines - élites facultatives]. Si tu as déjà accepté une de ces quêtes, garde-la simplement pour la suite.
 [O]Si tu n'as pas encore fait les *Ruines de Lordaeron* et que tu trouves un groupe, ce donjon niveau 15–20 reste disponible en option. Ne refais pas le donjon si tu l'as déjà terminé. [LI 15-20 Ruines de Lordaeron facultatif]
 ]=], "Fureur solo - Forever")

@@ -32,6 +32,7 @@ Rends le journal au camp de Sven. [QT268]
 Retourne à Sombre-Comté et rends la deuxième patrouille à Althea. [QT57]
 Boucle facultative à la colline-aux-Corbeaux. Prends la troisième patrouille si tu comptes tuer vingt propagateurs de peste avant les Paluns. Ils sont de niveau 27–28. Si ces ennemis sont orange pour toi, passe cette patrouille. [O][QA58]
 Si tu as pris la troisième patrouille, élimine les vingt propagateurs de peste près du mausolée puis reviens à Sombre-Comté pour Althea. [O][QT58]
+[O]OPTION GROUPE : si tu as atteint le niveau 25–27 et réuni des compagnons, lance maintenant « Carmines - élites facultatives » pour faire les gnolls de Verner, Yowler, les chefs orcs et Morganth en un seul circuit. Les quêtes 124 et 98387 ont été reportées du chapitre 18–20. Si tu joues seul ou ne trouves pas de groupe, saute cette branche sans bloquer ta progression [LI 25-27 Carmines - élites facultatives].
 Direction les Paluns. Avec le vol de Menethil débloqué, rejoins le port directement. Sinon, vole à Hurlevent, prends le tram des profondeurs vers Forgefer, puis rejoins Loch Modan par Dun Morogh. Suis au nord la route du tunnel de Dun Algaz et descends jusqu’au port par la grande route des Paluns.
 Active le griffon de Menethil. À l’auberge, fixe ta pierre et achète une chope d’hydromel pour le second Fitzsimmons.
 Le second veut un verre. [QA288]
