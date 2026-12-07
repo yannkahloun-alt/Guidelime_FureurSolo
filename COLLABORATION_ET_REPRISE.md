@@ -1,6 +1,6 @@
 # Fureur Solo — notre méthode de travail et de reprise
 
-> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.45**. Avant toute intervention, vérifier si le dépôt a évolué.
+> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.46**. Avant toute intervention, vérifier si le dépôt a évolué.
 
 ## 1. Ce que nous construisons
 
@@ -82,10 +82,12 @@ Ces points décrivent les **décisions de principe**, pas un substitut à la lec
 
 - **Mortemines 1.6.45** : après le retour de la tête de VanCleef et des bandanas aux Sentinelles, le vol vers Hurlevent est une étape autonome `[F Stormwind]` depuis Thor. Les rendus à Hurlevent se font **Wilder à la taverne (#168 puis #167)** avant **Shoni (#2040)**. Éviter de fusionner le vol avec le rendu de Shoni.
 
+- **Mortemines 1.6.46** : après le rendu de « The Unsent Letter » (#373) à Baros, prendre immédiatement « Bazil Thredd » (#389) au même PNJ ; puis rendre #389 à Thelwater devant la Prison, sans entrer dans le donjon. Prendre « The Stockade Riots » (#391) facultativement si l'on prévoit une sortie Prison plus tard. Lors du retour à Hurlevent, faire Wilder → Shoni → éventuellement HV (tube bronze) → Baros → Thelwater.
+
 ## 6. Reprise dans une nouvelle conversation
 
 **Message de départ conseillé :**
 
 > Nous poursuivons **Fureur Solo** pour **WoW Forever**. Lis d'abord `COLLABORATION_ET_REPRISE.md` dans le dépôt `yannkahloun-alt/Guidelime_FureurSolo`, puis consulte la **dernière branche `main`** et le chapitre Lua concerné. Ne repars pas de TUG et ne renomme jamais le dossier `Guidelime_FureurSolo`. Je veux des optimisations de parcours **fonctionnelles** ; quand je valide une modification, mets à jour l'addon, produis le ZIP installable et pousse le commit GitHub.
 
-**Référence à cette date :** version **1.6.45**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20 ; la destination est désormais **Sentinel Hill**, et le Tube en bronze de #174 se vérifie chez Herble durant cette même escale. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
+**Référence à cette date :** version **1.6.46**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20 ; la destination est désormais **Sentinel Hill**, et le Tube en bronze de #174 se vérifie chez Herble durant cette même escale. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
