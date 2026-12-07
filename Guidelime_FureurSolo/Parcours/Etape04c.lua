@@ -7,6 +7,7 @@ addon.EnregistrerGuide([=[
 [GG OFF][GL OFF]
 Depuis Hurlevent, rejoins le maître des griffons et prends le vol vers Sombre-Comté, découvert à la fin du chapitre 18–20. Si tu as repris le guide sans ce passage, va d'abord à Comté-du-Lac, suis la route du sud par Elwynn et découvre le griffon de Sombre-Comté [L71.0,72.5 Stormwind City][F Darkshire][C].
 À Sombre-Comté, fixe maintenant ta pierre de foyer à l'auberge [G73.9,44.2,12 Duskwood]. Les courriers à Ebonlocke et Avette ont déjà été rendus à la fin du chapitre 18–20 ; ne refais pas le trajet de livraison.
+[O]Si tu n'avais pas le niveau 20 ou n'avais pas trouvé de *Tube en bronze* lors de la première escale, prends ou poursuis « Look to the Stars » (174) chez Viktori (79.8,48.0). Le marchand Herble (78.1,48.3) en vend parfois ; si tu en as un depuis Hurlevent, rends-le et prends la suite (175) pour Blind Mary, sans refaire un voyage dédié. [L79.8,48.0 Duskwood][C]
 Les trois livraisons d'Elaine (« Raven Hill » 163, « Deliveries to Sven » 164, « The Hermit » 165) ont été prises lors de notre escale avant les Mortemines. Garde-les pour les étapes à l'ouest. « The Valor Family » (96139) a aussi été prise chez Sirra si elle était proposée ; son tome est sur la route de Jitters. Si tu as sauté le chapitre 18–20, prends les trois livraisons chez Elaine (75.3,48.8) et la quête facultative chez Sirra (72.6,47.6) maintenant avant de partir à l'ouest. [C]
 Sur la route ouest, arrête-toi chez le guetteur Dodds. [G45.1,67.0,15 Duskwood][QA245]
 Tue les petites araignées venimeuses pour Dodds. Conserve les pattes gluantes qui tombent pendant ces combats pour une livraison éventuelle au cuisinier. [G11.6,62.7,65 Duskwood][QC245]
@@ -27,7 +28,11 @@ Reviens à Sombre-Comté avec ta pierre et rends le tome à Sirra à la mairie. 
 [O]Remets à Grual les six pattes de ton sac. [L73.8,43.5 Duskwood][QT93]
 [O]Prends les beignets à livrer à Jitters. [L73.8,43.5 Duskwood][QA240]
 Après le premier circuit de livraisons, prends le nettoyage du Guet de nuit chez Althea. Si les squelettes du Jardin tranquille sont orange, reste sur les araignées et loups verts avant cette patrouille. [G73.5,46.8,15 Duskwood][QA56]
+[O]Si tu as pris la suite « Look to the Stars » (175) chez Viktori, passe chez Blind Mary dans sa maison au sud-est de Sombre-Comté, sur la route du Jardin tranquille, et rends-lui la visite [G81.9,59.3,12 Duskwood]. [QT175]
+[O]Après avoir parlé à Mary, prends sa quête « Look to the Stars » (177) : le miroir est sur un *Insane Ghoul* du Jardin tranquille. Évite les combats trop difficiles au niveau 21–23 [G81.9,59.3,12 Duskwood]. [QA177]
 Au Jardin tranquille, élimine les guerriers et les mages squelettes visés, sur les bords du cimetière. [G77.7,71.8,50 Duskwood][QC56]
+[O]Si tu as la quête (177), cherche l'*Insane Ghoul* près des bâtiments au sud-est du cimetière, isole-le, puis récupère le miroir de Mary. Si le monstre est orange ou entouré de plusieurs ennemis, garde la quête pour plus tard plutôt que de risquer une mort [G80.9,71.6,35 Duskwood]. [QC177]
+[O]Si tu as récupéré le miroir, remonte chez Viktori à Sombre-Comté pour rendre « Look to the Stars » (177). La dernière étape (181) concerne un ogre de niveau de quête 30 ; ne l'engage pas maintenant en solo [G79.8,48.0,12 Duskwood]. [QT177]
 Rends la première patrouille à Althea. [G73.5,46.8,15 Duskwood][QT56]
 Passe chez madame Eva pour la demande de l’ermite. [G75.8,45.3,15 Duskwood][QT148]
 [O]Si tu as accepté la livraison, apporte les beignets à Jitters avant le détour de Sombrivage. Ta pierre à Sombre-Comté te ramène au départ du prochain chapitre. [L18.4,56.4 Duskwood][QT240]

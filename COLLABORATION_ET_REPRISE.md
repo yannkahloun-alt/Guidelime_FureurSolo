@@ -1,6 +1,6 @@
 # Fureur Solo — notre méthode de travail et de reprise
 
-> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.42**. Avant toute intervention, vérifier si le dépôt a évolué.
+> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.43**. Avant toute intervention, vérifier si le dépôt a évolué.
 
 ## 1. Ce que nous construisons
 
@@ -76,10 +76,12 @@ Ces points décrivent les **décisions de principe**, pas un substitut à la lec
 
 - **Escalade Sombre-Comté avant Mortemines (1.6.42)** : à la fin du chapitre 18–20, rendre #145 à Ebonlocke, prendre #146 facultativement, rendre #95161 chez Avette seulement si la quête a été obtenue aux Ruines de Lordaeron. Prendre chez Elaine Carevin les trois courriers (163, 164, 165), plus « The Valor Family » (96139) facultative chez Sirra, puis découvrir [P Darkshire] et prendre [F Stormwind] pour rejoindre Hurlevent. Les prises correspondantes ont été retirées du 21–23, où restent leurs objectifs et rendus. Garder la pierre liée à Hurlevent jusqu'au chapitre 21–23. Proposer le chapitre « 20–22 Les Mortemines » si un groupe est prêt ; sinon suivre le « 20–21 Retour à Sombrivage ». Si les Mortemines sont faites d'abord, revenir ensuite à Sombrivage, sans refaire le donjon. Ne plus répéter les rendus à Sombre-Comté au chapitre 21–23.
 
+- **Look to the Stars et vol de Sombre-Comté (1.6.43)** : la première quête #174 exige un *Tube en bronze* (#4371), et NON un tube en cuivre. Le prendre chez Viktori à Sombre-Comté au niveau 20 minimum. Tenter l'achat sur place chez Herble Baubbletump, ou fabriquer si Ingénierie 105 ; si stock vide, profiter de l'HV au prochain passage normal à Hurlevent. Ne pas camper le marchand. Quand #174 est rendu, prendre #175 (Blind Mary), puis continuer la chaîne avec prudence lors du vrai circuit Duskwood. Vol automatique **Darkshire → Sentinel Hill** juste avant la proposition des Mortemines. Pour le départ à Sombrivage, vol automatique **Sentinel Hill → Stormwind**. L'ordre des chapitres reste libre selon la disponibilité du groupe.
+
 ## 6. Reprise dans une nouvelle conversation
 
 **Message de départ conseillé :**
 
 > Nous poursuivons **Fureur Solo** pour **WoW Forever**. Lis d'abord `COLLABORATION_ET_REPRISE.md` dans le dépôt `yannkahloun-alt/Guidelime_FureurSolo`, puis consulte la **dernière branche `main`** et le chapitre Lua concerné. Ne repars pas de TUG et ne renomme jamais le dossier `Guidelime_FureurSolo`. Je veux des optimisations de parcours **fonctionnelles** ; quand je valide une modification, mets à jour l'addon, produis le ZIP installable et pousse le commit GitHub.
 
-**Référence à cette date :** version **1.6.42**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
+**Référence à cette date :** version **1.6.43**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20 ; la destination est désormais **Sentinel Hill**, et le Tube en bronze de #174 se vérifie chez Herble durant cette même escale. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.

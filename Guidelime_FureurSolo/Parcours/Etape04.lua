@@ -5,7 +5,9 @@ addon.EnregistrerGuide([=[
 [GA Human,Warrior,Forever]
 [NX 20-22 Les Mortemines]
 [GG OFF][GL OFF]
-Ce chapitre commence à Hurlevent, après le vol depuis Sombre-Comté en fin de chapitre 18–20 (ou après les Mortemines, si tu as choisi de les faire d'abord). Si tu es encore niveau 19, gagne les derniers points d'expérience sur des ennemis faciles avant de partir à Sombrivage. Les Ruines de Lordaeron restent facultatives. [XP20]
+Ce chapitre commence normalement à la colline des Sentinelles, après le vol depuis Sombre-Comté. Si tu as déjà terminé les Mortemines et rendu leurs quêtes à Hurlevent, saute simplement le vol ci-dessous. Si tu es encore niveau 19, gagne les derniers points d'expérience sur des ennemis faciles avant de partir à Sombrivage. Les Ruines de Lordaeron restent facultatives. [XP20]
+[O]Depuis la colline des Sentinelles, ouvre la carte des vols chez Thor et prends le griffon pour Hurlevent ; GuideLime peut choisir automatiquement Stormwind. Si tu es déjà à Hurlevent après les Mortemines, ne prends pas ce trajet [L56.5,52.6 Westfall][F Stormwind][C].
+[O]Si « Look to the Stars » (174) est encore en cours parce qu'Herble n'avait pas de *Tube en bronze*, profite de ce passage à Hurlevent pour en acheter un à l'HV ou en fabriquer un si tu as Ingénierie 105 (2 barres de bronze et 1 catalyseur léger). Garde-le pour Viktori lors du prochain passage à Sombre-Comté, sans y retourner exprès. [L62.5,30.5 Stormwind City][C]
 Chez Ilsa Corbin, en Vieille ville [G80.4,59.8,12 Stormwind City], apprends *Ambidextrie* et équipe ta deuxième arme à une main. Garde ton bouclier pour tanker ou interrompre. Si tu connais déjà la technique, coche cette étape. [T]
 Au Parc, près du puits de lune [G36.2,67.6,15 Stormwind City], prends « La dépravation au loin » chez Argos Nightwhisper. S’il manque au Parc, cherche-le aussi sur le quai d’Auberdine en gagnant le port. Si tu as déjà commencé « Recherches sur la corruption », passe le courrier et son rendu. [QA3765]
 Au port de Hurlevent, prends le bateau pour *Auberdine* [G21.8,56.9,15 Stormwind City]. [C]

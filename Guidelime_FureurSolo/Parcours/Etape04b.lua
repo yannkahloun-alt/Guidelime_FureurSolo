@@ -5,9 +5,11 @@ addon.EnregistrerGuide([=[
 [GA Human,Warrior,Forever]
 [NX 21-23 Sombre-Comté]
 [GG OFF][GL OFF]
-Avant de quitter Hurlevent, vérifie dans ton journal les TROIS quêtes des Mortemines données en ville : « Underground Assault » (2040) chez Shoni [L62.6,34.1 Stormwind City], « Collecting Memories » (168) et « Oh Brother... » (167) chez Wilder [L70.3,40.8 Stormwind City]. Ne pars pas s'il en manque une : les deux quêtes de Wilder se font dans les galeries AVANT le portail. [C]
-Si Shoni ne propose pas « Underground Assault », commence par « Speak with Shoni » (2041) chez Gnoarn, à Forgefer (69.2,50.5), puis rends sa lettre à Shoni. Cette introduction se trouve maintenant dans « 16-18 Loch Modan et le barrage », et non dans HoT. [O]
-Prends le griffon vers la colline des Sentinelles. Là, vérifie aussi les TROIS quêtes d'entrée des Mortemines : « The Defias Brotherhood » (166) auprès de Gryan dans la tour [L56.3,47.5 Westfall], « Red Silk Bandanas » (214) auprès de Riell [L56.7,47.4 Westfall], et « Destruction in Deadmines » (92753) auprès d'Alba [L52.5,53.1 Westfall], avec les explosifs dans ton sac. Si une manque, retrouve sa chaîne au chapitre « 18-20 La Confrérie défias et les Carmines ». [C]
+Tu arrives normalement directement à la colline des Sentinelles grâce au vol depuis Sombre-Comté, sans détour par Hurlevent. Si tu viens de « Retour à Sombrivage », tu es plutôt à Hurlevent : utilise alors le vol facultatif ci-dessous avant Ruisselune. [C]
+[O]Depuis Hurlevent, ouvre la carte des vols chez Dungar et sélectionne la colline des Sentinelles. Avec la sélection automatique activée, GuideLime peut choisir Sentinel Hill. Ignore ce vol si tu es déjà à Westfall [L71.0,72.5 Stormwind City][F Sentinel Hill][C].
+Vérifie les TROIS quêtes de Hurlevent déjà prises dans le chapitre 18–20 : « Underground Assault » (2040) chez Shoni, « Collecting Memories » (168) et « Oh Brother... » (167) chez Wilder. Les deux objectifs de Wilder se font dans les galeries AVANT le portail. Si une quête te manque, retourne la prendre à Hurlevent et reviens en griffon ; n'entame pas le donjon sans elle [C].
+Si Shoni ne propose pas « Underground Assault », commence par « Speak with Shoni » (2041) chez Gnoarn à Forgefer (69.2,50.5), puis rends la lettre à Shoni. Cette introduction est déjà incluse dans « 16-18 Loch Modan et le barrage », pas dans HoT [O].
+Aux Sentinelles, vérifie aussi les TROIS quêtes de Westfall : « The Defias Brotherhood » (166) auprès de Gryan dans la tour [L56.3,47.5 Westfall], « Red Silk Bandanas » (214) auprès de Riell [L56.7,47.4 Westfall], et « Destruction in Deadmines » (92753) auprès d'Alba [L52.5,53.1 Westfall], avec les explosifs dans ton sac. Si une manque, reprends sa chaîne dans « 18-20 La Confrérie défias et les Carmines » avant d'entrer [C].
 Vérifie bien les SIX quêtes actives avant de partir en groupe pour les Mortemines : 2040, 168, 167, 166, 214 et 92753. « The Unsent Letter » (373) sera la septième : elle démarre sur la lettre trouvée sur le corps de VanCleef. Ne confonds pas les bandanas en cuir rouge de Westfall avec les bandanas en soie rouge du donjon. [C]
 Rassemble un groupe de cinq et rejoins le bâtiment de Ruisselune [G42.5,71.7,18 Westfall]. Les objectifs de Wilder sont dans les galeries accessibles AVANT le portail de l'instance. [C]
 Descends par le bâtiment avec le groupe. Dans les galeries extérieures, prends la galerie sud des morts-vivants. Les quatre cartes de membre du syndicat se ramassent sur les mineurs morts. Cherche aussi le contremaître pendant le nettoyage. [QC168]
@@ -24,9 +26,10 @@ Actionne le détonateur à côté d’Alba [G38.7,83.6,10 Westfall]. [QC92819]
 Reparle à Alba après l’explosion [G38.7,83.7,12 Westfall]. [QT92819]
 Retourne à la tour de la colline des Sentinelles. Donne la tête de VanCleef à Gryan [G56.3,47.5,12 Westfall]. Compare les chausses de la marche de l’Ouest à tes jambières actuelles. [QT166]
 À l’étage de la tour, rends les dix bandanas à Riell [G56.7,47.4,12 Westfall]. Compare ses armes à une main à ce que tu as trouvé dans le donjon. [QT214]
-Reprends le griffon pour Hurlevent. Dans le quartier des Nains, rends l’indicateur à Shoni [G62.6,34.1,12 Stormwind City]. [QT2040]
+Après les rendus à la colline des Sentinelles, prends le griffon pour Hurlevent. Dans le quartier des Nains, rends l'indicateur à Shoni [G62.6,34.1,12 Stormwind City]. [QT2040]
 Rends les quatre cartes à Wilder à l’est du quartier [G70.3,40.8,12 Stormwind City]. [QT168]
 Donne-lui aussi l’insigne de son frère [G70.3,40.8,12 Stormwind City]. [QT167]
 [A IT2874>0]Dans le quartier de la Cathédrale, remets la lettre de VanCleef à Baros Alexston [G57.7,47.9,12 Stormwind City]. [QT373]
+[O]Si tu n'as pas pu acheter le *Tube en bronze* pour « Look to the Stars » (174) au marchand de Sombre-Comté, vérifie l'HV de Hurlevent pendant ce passage, ou fabrique-le si tu connais Ingénierie 105. Conserve-le dans ton sac pour le circuit du Bois de la Pénombre [L62.5,30.5 Stormwind City][C].
 [O]Si tu as fait les Mortemines directement depuis le chapitre 18–20, avant le retour à Sombrivage, reprends maintenant « 20-21 Retour à Sombrivage et échouages » [LI 20-21 Retour à Sombrivage et échouages]. Si ce circuit est déjà terminé, suis simplement le chapitre suivant « 21-23 Sombre-Comté ».
 ]=], "Fureur solo - Forever")
