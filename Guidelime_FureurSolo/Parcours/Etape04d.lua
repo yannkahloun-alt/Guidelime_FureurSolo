@@ -3,9 +3,9 @@ addon.EnregistrerGuide([=[
 [N 24-26 Brassenoire facultatif]
 [D Donjon à cinq joueurs. Préparation commencée à Forgefer, Auberdine et Darnassus ; progression jusqu'à Thaelrid et Kelris, puis rendus regroupés.]
 [GA Human,Warrior,Forever]
-[NX 23-27 Bois de la Pénombre et Paluns]
+[NX 24-29 Bois de la Pénombre et Paluns]
 [GG OFF][GL OFF]
-[O]DONJON FACULTATIF : Brassenoire se fait à cinq, idéalement vers les niveaux 24–26. Ne pars pas seul. Ce chapitre est proposé après le premier passage à Sombre-Comté ; s'il n'y a pas de groupe, reprends directement « 23-27 Bois de la Pénombre et Paluns » [LI 23-27 Bois de la Pénombre et Paluns].
+[O]DONJON FACULTATIF : Brassenoire se fait à cinq, idéalement vers les niveaux 24–26. Ne pars pas seul. Ce chapitre est proposé après le premier passage à Sombre-Comté ; s'il n'y a pas de groupe, reprends directement « 24-29 Bois de la Pénombre et Paluns » [LI 24-29 Bois de la Pénombre et Paluns].
 [O]Vérifie les quatre quêtes Alliance avant d'entrer : « Knowledge in the Deeps » (971), prise à Forgefer pendant 18–20 ; « Researching the Corruption » (1275), prise à Auberdine pendant 20–21 ; « In Search of Thaelrid » (1198) et « Twilight Falls » (1199), prises à Darnassus au même passage. « Blackfathom Villainy » (1200) se prendra DANS le donjon. Si une quête manque, ne refais un voyage vers son donneur que si cela vaut le détour [C].
 [O]Si tu as oublié « Knowledge in the Deeps » (971) et passes par Forgefer, demande à Gerrig Bonegrip le manuscrit de Lorgalis dans la Caverne lugubre (50.4,6.0 Ironforge) ; sinon poursuis et n'impose pas de voyage dédié [G50.4,6.0,12 Ironforge]. [C]
 Si tu pars des Royaumes de l'Est et dois rejoindre le groupe à Auberdine, prends le bateau de Hurlevent depuis le quai sud-ouest [L21.8,56.9 Stormwind City][C].
@@ -35,5 +35,5 @@ Chez Dawnwatcher Selgorm, au même quartier, rends la tête de Kelris de « Blac
 [O]Si tu as le manuscrit de Lorgalis et repasses par Forgefer via Hurlevent et le tram, rends « Knowledge in the Deeps » à Gerrig Bonegrip (50.4,6.0). La récompense est un anneau ; ce passage à Forgefer peut être reporté au prochain trajet normal si tu n'en as pas besoin tout de suite [G50.4,6.0,12 Ironforge]. [QT971]
 Après les rendus, passe le portail de Darnassus vers Rut'theran Village [L30.0,41.0 Darnassus][C].
 Chez Vesprystus, prends le vol **Rut'theran Village → Auberdine** : ce trajet reste distinct des rendus de Darnassus [L58.4,94.0 Teldrassil][F Auberdine][C].
-Rejoins ensuite Hurlevent par le bateau d'Auberdine, puis Sombre-Comté en griffon pour reprendre « 23-27 Bois de la Pénombre et Paluns ». Ne refais pas ce donjon s'il est déjà terminé [LI 23-27 Bois de la Pénombre et Paluns].
+Rejoins ensuite Hurlevent par le bateau d'Auberdine, puis Sombre-Comté en griffon pour reprendre « 24-29 Bois de la Pénombre et Paluns ». Ne refais pas ce donjon s'il est déjà terminé [LI 24-29 Bois de la Pénombre et Paluns].
 ]=], "Fureur solo - Forever")
