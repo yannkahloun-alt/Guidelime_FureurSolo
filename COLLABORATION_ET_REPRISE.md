@@ -1,6 +1,6 @@
 # Fureur Solo — notre méthode de travail et de reprise
 
-> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.50**. Avant toute intervention, vérifier si le dépôt a évolué.
+> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.51**. Avant toute intervention, vérifier si le dépôt a évolué.
 
 ## 1. Ce que nous construisons
 
@@ -92,10 +92,12 @@ Ces points décrivent les **décisions de principe**, pas un substitut à la lec
 
 - **Sombrivage 1.6.50** : après le Glaive et l'escorte de Therylune, rendre « Return to Onu » (#950) au Bosquet des Anciens **avant** d'aller à la grotte de Volcor. L'enchaînement final est Therylune → Onu → Volcor (#993 puis #995) → frontière d'Orneval. Cela évite de remonter du repaire de Volcor jusqu'à Onu puis de redescendre à la frontière. Les prérequis, rendus à Auberdine, le griffon d'Astranaar et « Trek to Ashenvale » (#990) sont inchangés.
 
+- **Sombrivage 1.6.51 — Swelling Forces** : juste après le rendu de « Return to Onu » (#950), prendre facultativement chez Arbal (43.8,76.5) « Swelling Forces » (#98013, 12 Stormscale Myrmidons, 8 Sorceresses, 6 Warriors), mais **ne pas repartir au nord pendant la boucle sud**. Le chapitre facultatif « 18–23 Renfort à Sombrivage » propose de combiner les 26 nagas avec « Mathystra Relics » (#951) dans **une seule** boucle nord, puis de rendre #951 chez Onu et #98013 chez Arbal sur le même retour au Bosquet. Si le renfort n'est pas nécessaire au niveau réel du joueur, laisser cette quête facultative en attente sans farming forcé.
+
 ## 6. Reprise dans une nouvelle conversation
 
 **Message de départ conseillé :**
 
 > Nous poursuivons **Fureur Solo** pour **WoW Forever**. Lis d'abord `COLLABORATION_ET_REPRISE.md` dans le dépôt `yannkahloun-alt/Guidelime_FureurSolo`, puis consulte la **dernière branche `main`** et le chapitre Lua concerné. Ne repars pas de TUG et ne renomme jamais le dossier `Guidelime_FureurSolo`. Je veux des optimisations de parcours **fonctionnelles** ; quand je valide une modification, mets à jour l'addon, produis le ZIP installable et pousse le commit GitHub.
 
-**Référence à cette date :** version **1.6.50**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20 ; la destination est désormais **Sentinel Hill**, et le Tube en bronze de #174 se vérifie chez Herble durant cette même escale. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
+**Référence à cette date :** version **1.6.51**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20 ; la destination est désormais **Sentinel Hill**, et le Tube en bronze de #174 se vérifie chez Herble durant cette même escale. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
