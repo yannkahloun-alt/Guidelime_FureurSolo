@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 24-29 Bois de la Pénombre et Paluns]
 [D Après les courriers de niveau 22, terminer les combats 23-26 de Raven Hill, le miroir de Mary et la chaîne Sven/Abercrombie ; continuer vers les Paluns avant le circuit obligatoire d'Orneval. Niveaux 24-29 estimés d'après les cibles, sans XP de donjon.]
 [GA Human,Warrior,Forever]
-[NX 27-29 Orneval - suites de Maestra et Astranaar]
+[NX 27-30 Menethil et Hurlevent]
 **Deuxième passage au Bois de la Pénombre : niveau conseillé 25–26**, d'après les squelettes de Raven Hill (23–25), la goule du miroir (26) et les goules du totem. Les quêtes **377, 386, 57, 95, 101, 156 et 177** sont déjà dans le journal ; n'en reprends aucune [C].
 **Boucle ouest : ferme Yorgen → Sven → cimetière de Raven Hill → retour par les Sentinelles.** En quittant Sombre-Comté, descends à la ferme Yorgen (49.9,77.7) et examine la souche pour rendre « Sven's Revenge » (95) [G49.9,77.7,12 Duskwood]. [QT95]
 Sur la même souche, prends « Sven's Camp » (230), le vieux livre à apporter à Sven à son feu de camp à l'ouest [G49.9,77.7,12 Duskwood]. [QA230]
