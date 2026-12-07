@@ -1,0 +1,81 @@
+# Fureur Solo — notre méthode de travail et de reprise
+
+> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.39**. Avant toute intervention, vérifier si le dépôt a évolué.
+
+## 1. Ce que nous construisons
+
+**Fureur Solo** est **notre** guide Alliance 1–60 pour **WoW Forever**, intégré au jeu via **GuideLime**. Ce n'est pas le guide TUG : TUG n'est qu'une référence éventuelle. Le personnage ciblé est un **guerrier humain Fureur**, jouant surtout **en solo**, avec deux armes à une main dès que l'ambidextrie est disponible ; l'ingénierie est prévue pour ce guerrier. Le joueur dispose de points Legacy.
+
+**Source de vérité :** [dépôt GitHub](https://github.com/yannkahloun-alt/Guidelime_FureurSolo), branche `main`.
+
+- Dossier de l'addon : **`Guidelime_FureurSolo`** — ne jamais le renommer.
+- Fichier d'entrée : **`Guidelime_FureurSolo/Guidelime_FureurSolo.toc`**.
+- Titre affiché de l'addon : **`GuideLime - Fureur solo`**.
+- Groupe des guides : **`Fureur solo - Forever`**.
+- Chapitres : **`Guidelime_FureurSolo/Parcours/*.lua`**.
+- Outil d'audit présent dans le dépôt : **`tools/audit_route.py`**.
+- **Autre projet, distinct :** CraftTodo Forever (liste de crafts). Ne pas mélanger ses fichiers à Fureur Solo.
+
+Attention : le `README.md` et certaines notices historiques décrivent parfois **d'anciens parcours**. En cas de divergence, lire les fichiers Lua actuels sur `main`, puis contrôler les prérequis réels sur WoW Forever.
+
+## 2. Notre philosophie d'optimisation
+
+Nous améliorons le trajet **chapitre par chapitre**, à partir de la partie réellement jouée. L'objectif est une progression **sûre, efficace et agréable**, pas un speedrun ni un nettoyage exhaustif de chaque zone.
+
+1. **Réduire les allers-retours.** Prendre les quêtes au premier passage utile, réaliser plusieurs objectifs sur une même boucle et rendre les quêtes au prochain passage naturel.
+2. **Privilégier les objectifs déterministes.** Faire coffres, objets fixes, livraisons et monstres nommés sur le trajet ; récolter les butins aléatoires pendant les autres combats.
+3. **Ne pas bloquer sur les drops.** Si un objectif facultatif n'est pas prêt, le conserver pour plus tard plutôt qu'imposer du farming.
+4. **Préserver les dépendances.** Vérifier l'ordre prise → objectif → rendu et les chaînes de quêtes qui débloquent les donjons. Ne pas rapprocher deux étapes si un prérequis intermédiaire l'interdit.
+5. **Éviter le risque inutile.** Guerrier solo : ennemis verts/jaunes, pulls isolés, pas de packs dangereux ni de détour disproportionné pour une récompense médiocre.
+6. **Ne pas proposer d'arme à deux mains** pour l'équipement Fureur prévu. Tenir compte des professions, des récompenses et des trajets déjà prévus.
+7. **Optimiser à l'échelle de plusieurs chapitres.** Un report doit être inscrit dans le futur chapitre, pas seulement mentionné oralement.
+
+Une quête « gratuite » sur le chemin est intéressante, mais **sa prise, son objectif et son rendu** doivent être pensés ensemble. Les propositions de quêtes doivent être vérifiées sur **WoW Forever live**, sans supposer que Classic, WoWHead ou le PTR coïncident.
+
+## 3. Comment nous collaborons
+
+Le joueur teste réellement le guide en jeu, relève les oublis et propose des changements concrets : « prends cette quête », « rends-la plus tard », « on passe déjà ici », « ce trajet doit être automatique ».
+
+**Ce que doit faire l'assistant :**
+
+- Quand le joueur **pose une question ou suggère une idée**, examiner le vrai parcours, les niveaux, PNJ, prérequis et trajets ; répondre **fonctionnellement**, avec la recommandation et sa raison.
+- Quand il dit **« ajoute », « retire », « fais la modif », « go », « mets à jour l'addon »**, effectuer la modification réelle, sans redemander une validation déjà donnée.
+- **Ne pas déverser le code** dans la conversation : le joueur veut savoir *ce qui change en jeu*, pas lire les diffs Lua, sauf demande explicite.
+- Être **direct, analytique et sobre**. Signaler les compromis et les incertitudes ; ne pas approuver une idée simplement pour faire plaisir.
+- Si une capture montre un problème, **diagnostiquer le chargement, l'étape et la sauvegarde**, pas seulement constater que la ligne existe dans un fichier.
+- Ne **jamais** affirmer « testé en jeu » : nous pouvons vérifier la syntaxe, la structure, les quêtes et parfois simuler l'enregistrement, mais **seul le joueur** confirme le fonctionnement dans son client.
+
+**Cas important : GuideLime.** Un vol doit avoir **sa propre étape** avec un marqueur `[F Destination]`, distinct du rendu de quête suivant, afin que GuideLime puisse sélectionner le vol automatiquement si l'option est activée. Éviter les instructions de voyage et de rendu fusionnées sur une seule ligne.
+
+## 4. Procédure obligatoire pour chaque modification
+
+1. **Lire la dernière branche `main`** et le vrai chapitre concerné. Repérer aussi les étapes antérieures et ultérieures liées à la quête. Ne jamais repartir d'un ancien ZIP ni reconstruire le guide à partir d'un résumé.
+2. **Vérifier le fonctionnel** : IDs, prérequis, emplacement, niveau, difficulté, rendement, séquence de prise/objectif/rendu, étapes facultatives et vols.
+3. **Modifier le minimum de fichiers utiles**, sans perdre les changements déjà validés. Si une étape est déplacée, enlever son ancien doublon et vérifier la suite dans les autres chapitres.
+4. **Incrémenter la version** dans le `.toc` et garder un changement traçable.
+5. **Contrôler** les fichiers modifiés : syntaxe Lua si possible, tags GuideLime, ordre et unicité des quêtes, liens `[NX]` / `[LI]`, et audit `python3 tools/audit_route.py` si applicable. Toute vérification non exécutée doit être signalée.
+6. **Créer un ZIP directement installable**, qui ne contient **qu'un dossier racine `Guidelime_FureurSolo`**, avec le fichier `.toc` de même nom directement dedans. Pas d'enveloppe GitHub, pas de nouveau nom de dossier.
+7. **Publier sur GitHub** et comparer les fichiers du ZIP avec ceux du commit (empreintes/SHA). Ne pas déclarer « publié » avant d'avoir la confirmation.
+8. **Livrer** un lien vers le ZIP, le lien du commit et un court résumé **des changements fonctionnels** ; préciser que le test réel dans WoW reste à faire.
+
+**Erreurs passées à ne pas reproduire :** changement intempestif du nom de dossier, archive GitHub non installable, étapes présentes dans le code mais absentes du guide chargé, doublons de prise de quête, oubli d'un rendu, vol automatique non reconnu, confusion entre une quête obligatoire et une collecte opportuniste.
+
+## 5. Décisions de parcours à préserver
+
+- **Sombrivage** après le premier Loch Modan ; dans Ameth'Aran, **Tools of the Highborne en dernier** des objectifs locaux. Les **sept échouages dangereux** sont reportés au retour vers le **niveau 20**. Les traquelunes / Bigobox 323 se reprennent conditionnellement.
+- **Premier Westfall (14–15)** : collectes opportunistes (*Poor Old Blanchy*, moissonneurs, composants) et objectifs fixes groupés. *Humble Beginnings* : coffre Alexston pendant la **deuxième milice**, rendu chez Baros au prochain passage utile à Hurlevent. La chaîne *The Defias Brotherhood* commence chez Gryan dès la première milice.
+- **Pierre de foyer conservée à Hurlevent** pendant le circuit des Sentinelles, et vols GuideLime automatisés avec étapes distinctes.
+- **HoT** peut être déjà terminé avant la chaîne *Dungar Longdrink* ; ne pas forcer une deuxième visite du donjon. Les introductions **Gnoarn → Shoni / Bingles** sont déplacées au chapitre du **deuxième Loch Modan**, pas dans HoT.
+- **Ruines de Lordaeron** : chapitre **facultatif dès le niveau 15** ; le circuit de retour à Sombrivage vers le niveau 20 reste séparé. Sur la traversée maritime, débloquer le **vol de Menethil** à l'escale, puis reprendre le bateau vers Austrivage.
+- **Second Westfall / Carmines (18–20)** : regrouper caisses de Ruisselune → troisième milice → huiles au phare → *The Coastal Menace* facultative → rendus chez Alba et Gryan. Aux Carmines, intégrer *Show of Force* opportunément pendant les gnolls et les chaînes de courriers sans aller-retour dédié.
+- **Préparation des Mortemines** : regrouper en un trajet Hurlevent les courriers vers **Mathias Shaw**, les missions **Wilder/Shoni** et la chaîne d'explosifs **Fée → Jasper → Fée**, puis revenir à **Alba et Gryan**. Le **messager Défias (142)** débloque l'**escorte (155)**, qui précède **VanCleef (166)**. Ne pas casser cet ordre.
+
+Ces points décrivent les **décisions de principe**, pas un substitut à la lecture des chapitres Lua.
+
+## 6. Reprise dans une nouvelle conversation
+
+**Message de départ conseillé :**
+
+> Nous poursuivons **Fureur Solo** pour **WoW Forever**. Lis d'abord `COLLABORATION_ET_REPRISE.md` dans le dépôt `yannkahloun-alt/Guidelime_FureurSolo`, puis consulte la **dernière branche `main`** et le chapitre Lua concerné. Ne repars pas de TUG et ne renomme jamais le dossier `Guidelime_FureurSolo`. Je veux des optimisations de parcours **fonctionnelles** ; quand je valide une modification, mets à jour l'addon, produis le ZIP installable et pousse le commit GitHub.
+
+**Référence à cette date :** version **1.6.39**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; le dernier changement a séparé le **vol automatique Sentinelles → Hurlevent** avant les préparatifs chez Fée. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
