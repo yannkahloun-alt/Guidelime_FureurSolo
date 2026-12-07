@@ -3,7 +3,7 @@ addon.EnregistrerGuide([=[
 [N 18-23 Renfort à Sombrivage]
 [D Rattrapage limité des Bigobox et entraînement supplémentaire. Les quêtes Mathystra Relics, Swelling Forces et Holy Diver sont désormais faites et rendues dans le parcours principal 20–21.]
 [GA Human,Warrior,Forever]
-[NX 23-27 Bois de la Pénombre et Paluns]
+[NX 24-29 Bois de la Pénombre et Paluns]
 [GG OFF][GL OFF]
 Ce chapitre sert uniquement aux personnages ayant quitté le premier Sombrivage sans terminer une Bigobox ou ayant besoin d'un peu d'expérience. **N'ouvre pas ce renfort pour Holy Diver, Mathystra Relics ou Swelling Forces : leur boucle complète et leurs rendus figurent déjà dans « 20-21 Retour à Sombrivage et échouages ».**
 [OC][A IT5413>5]Pour un personnage ayant conservé « Bigobox 323 » (1002) : avec les six crocs, rends la quête à la console près du pont nord (51.3,24.6), pendant ton passage vers la Bondissante [G51.3,24.6,12 Darkshore]. [QT1002]--OnLoad,OnStepUpdate>>VerifierBigobox323,rendu
