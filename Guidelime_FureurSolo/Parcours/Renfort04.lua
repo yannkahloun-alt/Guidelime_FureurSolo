@@ -20,5 +20,6 @@ Aux ruines de Mathystra, au nord-est de Sombrivage, cherche les reliques au sol 
 Rends-les à Onu sur ton retour vers le sud. [QT951][O]
 [O]Si tu n'as pas rendu la lettre de Balthule pendant le passage principal au sud, profite de ton arrivée en Orneval pour la remettre à Delgren au poste de Maestra (26.2,38.7 Ashenvale) [QT967].
 [O]Si tu as déjà fait Brassenoire et récolté 8 Corrupted Brain Stems pour « Researching the Corruption » (1275), rends-les à Gershala (38.4,43.0) à Auberdine lors de cette escale. Sinon conserve la quête pour un passage après le donjon [QT1275].
+[O]Si « Trek to Ashenvale » (990) est encore en cours et que tu passes par Astranaar, apporte le message de Selarin à Raene Wolfrunner (36.6,49.6) sans détour [G36.6,49.6,12 Ashenvale]. [QT990]
 Pour atteindre 23, privilégie les murlocs verts que tu peux isoler sur la grève ou les furbolgs verts autour d’Astranaar. Depuis Auberdine ou Astranaar, retourne à Sombre-Comté pour la suite du parcours.
 ]=], "Fureur solo - Forever")
