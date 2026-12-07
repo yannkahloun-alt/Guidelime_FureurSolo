@@ -81,7 +81,7 @@ Rends (1250) à Mikhail [G10.6,60.6,12 Wetlands]. [QT1250]
 Prends « The Missing Diplomat » (1264), qui envoie vers **Commander Samaul à Theramore**, dans le marais d'Âprefange. La suite complète sera faite lors du passage dans les marais au niveau 37–41, pas oubliée [G10.6,60.6,12 Wetlands]. [QA1264]
 Prends le bateau **Menethil → Auberdine**, puis la liaison vers **Rut'theran** et le portail de Darnassus : cette escale sert à rendre la fin de la chaîne de Velinde avant de revenir vers Hurlevent [L4.5,56.7 Wetlands][C].
 À Darnassus, chez **Thyn'tel Bladeweaver** (61.8,39.4), rends « Answered Questions » (1044), prise auprès de Jonathan Carevin [G61.8,39.4,12 Darnassus]. [QT1044]
-Reprends le vol vers Auberdine, puis le bateau vers **Hurlevent**. Au quartier des Nains, chez **Grimand Elmore**, rends les lingots de « Blessed Arm » (322) [G51.3,12.7,12 Stormwind City]. [QT322]
+Reprends le vol vers Auberdine, puis le bateau vers **Hurlevent**. Au quartier des Nains, chez **Grimand Elmore**, rends les lingots de « Blessed Arm » (322) [G59.7,33.8,12 Stormwind City]. [QT322]
 Prends « Armed and Ready » (325), le **Morbent's Bane** à ramener à Sven en Duskwood [G51.3,12.7,12 Stormwind City]. [QA325]
 Prends le vol **Hurlevent → Sombre-Comté** chez Dungar [L71.0,72.5 Stormwind City][F Darkshire][C].
 Rejoins le camp de **Sven** à l'ouest, rends le **Morbent's Bane** de « Armed and Ready » (325) [G7.8,34.1,12 Duskwood]. [QT325]
