@@ -38,7 +38,8 @@ Descends vers les camps gnolls au sud de Comté-du-Lac. Termine « Assessing the
 [O]Pendant cette même boucle, tue les *Redridge Thrashers* isolés et récupère les 5 *Spiked Collars* de « Show of Force ». Cherche notamment près des camps du sud [L23.8,81.2 Redridge Mountains] et sur le retour ouest [G14.9,68.4,55 Redridge Mountains]. Si les colliers tardent à tomber, ne bloque pas la progression. [QC98407]
 De retour près du griffon, rends « Assessing the Threat » à Feldon [G25.6,60.0,12 Redridge Mountains]. [QT246]
 [O]Si tu as réuni les 5 colliers, rends également « Show of Force » à Feldon avant de quitter les Carmines. Sinon, garde-la pour une autre visite, sans détour dédié [G25.6,60.0,12 Redridge Mountains]. [QT98407]
-Depuis Comté-du-Lac, prends le griffon pour la colline des Sentinelles, sans utiliser la pierre de foyer restée à Hurlevent. Porte la note de Wiley à Gryan dans la tour [G56.3,47.5,12 Westfall][QT132]
+À Comté-du-Lac, rejoins Ariena, le maître des griffons près du pont, et prends le vol pour la colline des Sentinelles. Ouvre la carte des vols : GuideLime sélectionne automatiquement la destination si l'option de vol automatique est activée. Garde ta pierre de foyer liée à Hurlevent [L25.5,59.4 Redridge Mountains][F Sentinel Hill][C].
+À la colline des Sentinelles, monte dans la tour et donne la note de Wiley à Gryan [G56.3,47.5,12 Westfall][QT132]
 Chez le même Gryan, rends le courrier « Messenger to Westfall » que Solomon t’a confié aux Carmines [G56.3,47.5,12 Westfall]. [QT143]
 Prends aussitôt la réponse de Gryan pour Solomon (« Messenger to Westfall »). Nous la rendrons lors de notre prochain passage à Comté-du-Lac, après les courses de Hurlevent [G56.3,47.5,12 Westfall]. [QA144]
 Gryan te confie la note pour Mathias Shaw [G56.3,47.5,12 Westfall]. Prends le griffon de la colline pour Hurlevent. [QA135]
