@@ -267,7 +267,7 @@ local bigobox323Alerte = false
 -- de l'étape visible et sans détourner la flèche GuideLime.
 local function signalerBigobox323()
     local chapitre = chapitreActif()
-    local dansGuide = chapitre == "12-14 Sombrivage"
+    local dansGuide = chapitre == "12-14 Sombrivage" or chapitre == "20-21 Retour à Sombrivage et échouages"
     local enCours = dansGuide and C_QuestLog and C_QuestLog.IsOnQuest and C_QuestLog.IsOnQuest(1002)
     if not enCours or rendue(1002) then
         bigobox323Alerte = false
@@ -277,7 +277,7 @@ local function signalerBigobox323()
     local complete = compte >= 6 or (C_QuestLog.IsComplete and C_QuestLog.IsComplete(1002))
     if complete and not bigobox323Alerte then
         bigobox323Alerte = true
-        print("|cff8ed6abFureur solo|r — Bigobox 323 terminée : rends tes six crocs dès que possible à la console près de la Bondissante (Sombrivage 51.3, 24.6). Ne prends pas encore Bigobox 525.")
+        print("|cff8ed6abFureur solo|r — Bigobox 323 terminée : rends les six crocs au terminal 51.3, 24.6 de Sombrivage, puis prends Bigobox 525. Garde cette suite pour le retour si les ours niveau 16–17 sont dangereux.")
     elseif not complete then
         bigobox323Alerte = false
     end
