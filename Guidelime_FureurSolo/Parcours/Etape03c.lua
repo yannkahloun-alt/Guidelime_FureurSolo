@@ -21,6 +21,7 @@ Alba t’envoie chez l’ingénieure du quartier des Nains à Hurlevent [G52.5,5
 En remontant vers le maître des griffons, passe dans la tour de Gryan pour rendre la troisième mission de milice, terminée avant le phare [G56.3,47.5,15 Westfall]. [QT14]
 Pour « The Defias Brotherhood », acceptée chez Gryan dès la première milice au niveau 14–15, rejoins maintenant Wiley aux Carmines. À la colline des Sentinelles, prends chez Thor le vol pour Comté-du-Lac [L56.5,52.6 Westfall][F Lakeshire][C]. Si le trajet est encore inconnu, rejoins Comté-du-Lac par la route qui traverse Elwynn.
 À Comté-du-Lac, passe à la mairie rendre la réponse du général Marcus Jonathan au magistrat Solomon [G24.9,44.5,15 Redridge Mountains]. [QT121]
+Sans quitter Solomon, prends « Messenger to Westfall » : son courrier est destiné à Gryan Stoutmantle aux Sentinelles, où nous retournerons après Wiley et les autres courses des Carmines [G24.9,44.5,15 Redridge Mountains]. [QA143]
 À Comté-du-Lac, monte à l’étage de l’auberge et parle à Wiley le Noir [G21.4,45.4,12 Redridge Mountains]. [QT65]
 Prends la note de Wiley pour Gryan [G21.4,45.4,12 Redridge Mountains]. Garde-la pendant les courses autour du lac. [QA132]
 Au pont, Oslow veut récupérer sa caisse à outils. [G27.1,48.6,15 Redridge Mountains][QA125]
@@ -35,6 +36,8 @@ Passe chez Martie, à l’ouest de la ville. [G16.8,46.3,15 Redridge Mountains][
 Prends ses fleurs pour Darcy. [G16.8,46.3,15 Redridge Mountains][QA131]
 Dépose-les à l’auberge. [G21.5,44.3,15 Redridge Mountains][QT131]
 Depuis Comté-du-Lac, prends le griffon pour la colline des Sentinelles, sans utiliser la pierre de foyer restée à Hurlevent. Porte la note de Wiley à Gryan dans la tour [G56.3,47.5,12 Westfall][QT132]
+Chez le même Gryan, rends le courrier « Messenger to Westfall » que Solomon t’a confié aux Carmines [G56.3,47.5,12 Westfall]. [QT143]
+Prends aussitôt la réponse de Gryan pour Solomon (« Messenger to Westfall »). Nous la rendrons lors de notre prochain passage à Comté-du-Lac, après le circuit des Mortemines [G56.3,47.5,12 Westfall]. [QA144]
 Gryan te confie la note pour Mathias Shaw [G56.3,47.5,12 Westfall]. Prends le griffon de la colline pour Hurlevent. [QA135]
 À Hurlevent, au quartier des Nains, remets à Shoni la lettre de Gnoarn « Speak with Shoni » récupérée pendant le chapitre Loch Modan [G62.6,34.1,12 Stormwind City]. Si tu l'avais déjà rendue, ignore cette livraison. [O][QT2041]
 Prends « Underground Assault » / « Assaut souterrain » auprès de Shoni [G62.6,34.1,12 Stormwind City]. Il faut rapporter l'indicateur Gnoam du déchiqueteur de Sneed dans les Mortemines. Si la quête n'est pas proposée, vérifie d'abord la livraison « Speak with Shoni » chez Gnoarn à Forgefer. [QA2040]
@@ -68,6 +71,7 @@ Prends les bandanas de soie rouge auprès de l’éclaireur Riell dans la tour [
 Depuis la colline des Sentinelles, suis la route vers Elwynn. À Comté-de-l’Or, rends la commande de fers à cheval à Argus. [G41.7,65.5,15 Elwynn Forest][QT118]
 Reprends la caisse pour le forgeron des Carmines. [G41.7,65.5,15 Elwynn Forest][QA119]
 Depuis Comté-de-l’Or, reprends la route de l’est vers Comté-du-Lac. Si tu as atteint 20, le maître guerrier peut t’apprendre Ambidextrie à Comté-de-l’Or.
+À l’arrivée à Comté-du-Lac, passe à la mairie rendre à Solomon la réponse de Gryan (« Messenger to Westfall »), reçue durant notre retour aux Sentinelles [G24.9,44.5,15 Redridge Mountains]. [QT144]
 Chez Verner, rends les fers. [G25.9,47.3,15 Redridge Mountains][QT119]
 Prends sa chasse aux brutes et aux mystiques. [G25.9,47.3,15 Redridge Mountains][QA124]
 Pars dans les collines au nord-ouest pour la patrouille de Verner.

@@ -43,6 +43,9 @@ Lors du trajet en bateau Auberdine → Menethil → Austrivage, profite de l’e
 Mise à jour 1.6.35 — Troisième milice, phare et Old Murk-Eye
 Après avoir pris « The People's Militia » (troisième mission, #14) chez Gryan, récupère les huit caisses d'Alba à Ruisselune puis termine les 15 Highwaymen, 5 Pathstalkers et 5 Knuckledusters dans les collines de la Dague. Rejoins alors le phare : rends « Keeper of the Flame » (#103) à Grayson si tu possèdes cinq flasques d'huile. Le même PNJ propose « The Coastal Menace » (#104) : cherche Old Murk-Eye de niveau 20 sur la côte, récupère son écaille et rends-la au phare si le combat est sûr. Toutes les étapes du phare sont facultatives en l'absence des composants ou si les murlocs sont dangereux. Reviens ensuite à la colline des Sentinelles, rends les caisses à Alba et la troisième milice à Gryan. La chaîne principale des Mortemines demeure inchangée.
 
+Mise à jour 1.6.36 — Messengers to Westfall sans détour
+Dans « 18–20 La Confrérie défias et les Carmines », après avoir rendu « Messenger to Stormwind » (#121) chez Solomon à Comté-du-Lac, prends immédiatement « Messenger to Westfall » (#143). Lors du retour prévu aux Sentinelles avec le courrier de Wiley, remets la demande de Solomon à Gryan et prends sa réponse « Messenger to Westfall » (#144). Lors de la prochaine visite déjà prévue à Comté-du-Lac, rends cette réponse à Solomon avant de poursuivre chez Verner. Aucun voyage supplémentaire à Westfall ou aux Carmines n’est nécessaire.
+
 Le parcours
 En Elwynn et pendant le premier circuit nain, la flèche suit l’étape principale. Les emplacements des détours facultatifs apparaissent sur la carte. À Fondugouffre et à Jaspe, suis la flèche jusqu’à l’entrée, puis le repère intérieur jusqu’à la galerie de reconnaissance. Si la flèche TomTom est activée dans GuideLime, elle utilise les mêmes destinations.
 Les 23 chapitres se suivent par le bouton du guide suivant. Les étapes de quêtes utilisent leurs identifiants et la base de Questie. La case d’une consigne de trajet ou de préparation peut nécessiter un clic. Un chapitre démarré en cours de progression peut citer une suite commencée dans le précédent. Si une étape signale un prérequis manquant, survole sa ligne dans GuideLime pour lire le nom de la quête précédente. Les infobulles doivent être activées dans GuideLime.
@@ -71,7 +74,7 @@ Trier les sacs
 Sur ton guerrier humain, survole un objet suivi dans tes sacs. Son infobulle indique son usage ou le nombre d’exemplaires jetables. Après une remise suivie, la discussion nomme les objets concernés encore dans tes sacs et précise la quantité disponible. Pour revoir la liste complète, ouvre « Aide » puis « Trier les sacs ». Les quantités portent sur l’ensemble des sacs portés. Pour un lot de pages, la quantité conseillée peut correspondre à une fraction de la pile. L’indication « vendre ou envoyer » tient compte de l’utilité des doubles pour un autre personnage.
 Les règles se basent sur les quêtes rendues par ce personnage. Une quête abandonnée reste un motif de conservation. Seuls les objets documentés portent une annotation. Le tri, l’envoi et la vente sont manuels.
 
-Version 1.6.35 • WoW Forever 1.60.1 • 7 décembre 2026.
+Version 1.6.36 • WoW Forever 1.60.1 • 7 décembre 2026.
 Les formats et les identifiants ont été vérifiés hors jeu. Le temps de parcours et les gains d’XP dépendent de ton personnage.
 
 Références
