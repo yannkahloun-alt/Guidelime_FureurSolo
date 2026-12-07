@@ -5,6 +5,7 @@ addon.EnregistrerGuide([=[
 [GA Human,Warrior,Forever]
 [NX 20-21 Retour à Sombrivage et échouages]
 [GG OFF][GL OFF]
+[O]Avant de quitter Forgefer, si tu es déjà niveau 18 et prévois Brassenoire plus tard, passe à la Caverne lugubre prendre « Knowledge in the Deeps » (971) chez Gerrig Bonegrip [G50.4,6.0,12 Ironforge]. Nous ramasserons le manuscrit de Lorgalis pendant le donjon facultatif, sans nouveau voyage à Forgefer pour la prise [QA971].
 Depuis Forgefer, rejoins Gryth et prends le griffon pour la colline des Sentinelles [L55.5,47.7 Ironforge][F Sentinel Hill][C]. Si le vol n'est pas proposé, passe par Hurlevent puis prends le vol chez Dungar. Ta pierre de foyer reste liée à Hurlevent. Rejoins Gryan dans la tour [G56.8,47.3,18 Westfall].
 Chez Gryan, prends la troisième mission de « The People's Militia » (14). Nous la ferons dans les collines au sud de Ruisselune, juste après la collecte des caisses et avant le phare [G56.3,47.5,15 Westfall]. [QA14]
 [O]Si « Patrolling Westfall » est encore en cours et que tes 8 pattes de gnolls sont enfin réunies, rends la quête au capitaine Danuvin, à côté de la tour [G56.4,47.6,12 Westfall]. Sinon, garde-la sans détour [QT102]
