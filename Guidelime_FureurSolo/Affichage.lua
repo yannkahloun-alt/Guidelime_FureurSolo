@@ -156,6 +156,30 @@ function callbacks.VerifierBigobox323(context, args, event)
     end
 end
 
+-- Only suggest the next terminal when the prior quest was actually rewarded.
+-- Used in both the first Darkshore pass and the later catch-up route.
+function callbacks.VerifierPriseBigobox525(context)
+    if queteRendue(1002) and not queteAuJournal(1003) and not queteRendue(1003) then
+        context.step.itemReq = nil
+    else
+        context.step.itemReq = 6948
+    end
+end
+
+-- A level-13 or 14 solo warrior should not be routed into level-16/17 bears.
+-- Suppress the early objectives until level 16, retaining the level-20 fallback.
+function callbacks.VerifierBigobox525(context, args, event)
+    if event == "OnLoad" then context.guide.itemUpdate = true end
+    local step = context.step
+    if not queteAuJournal(1003) or UnitLevel("player") < 16 then
+        step.itemMin, step.itemMax = nil, 0
+    elseif args[1] == "rendu" then
+        step.itemMin, step.itemMax = 3, nil
+    else
+        step.itemMin, step.itemMax = nil, 4
+    end
+end
+
 function callbacks.AfficherParcoursEnLigne(context)
     local name = context.guide.name
     if loggingOut or not GuidelimeDataChar or GuidelimeDataChar.currentGuide ~= name then return end
