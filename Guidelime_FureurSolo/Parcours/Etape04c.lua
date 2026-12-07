@@ -54,6 +54,8 @@ Prends immédiatement « Return the Comb » (154) auprès de Mary : rapporte le 
 Au **Jardin tranquille**, tue **8 Skeletal Warriors** et **6 Skeletal Mages** pour le Guet de nuit. Commence par les ennemis isolés autour du cimetière [G77.7,71.8,50 Duskwood]. [QC56]
 Sur les squelettes du **Jardin tranquille** que tu viens d'éliminer, ramasse **10 Skeleton Fingers** pour le totem d'Eva. Reste sur les squelettes isolés à ton niveau : les crocs de goules sont prévus avec les autres combats de Raven Hill au niveau 23–27 [G77.7,71.8,35 Duskwood]. [QC101,3]
 Le **miroir de Blind Mary** se trouve sur une Insane Ghoul niveau 26, plus difficile que les squelettes de cette boucle. L'objectif et le rendu de la quête 177 se feront au **chapitre 24–29**, puis nous prendrons sa suite 181 pour l'ogre de niveau 30. Ne combats pas la goule maintenant [C].
+Sur le retour en ville, rends le **peigne spectral « Return the Comb » (154)** à Madame Eva [G75.8,45.3,12 Duskwood]. [QT154]
+Prends immédiatement « Deliver the Thread » (157) : la bobine de fil fantomatique pour Abercrombie. Nous retournerons chez lui sur le passage suivant vers Jitters et Ruisselune, sans aller-retour dédié [G75.8,45.3,12 Duskwood]. [QA157]
 Au poste de garde, rends la première mission du **Guet de nuit** (56) à **Althea Ebonlocke** [G73.5,46.8,12 Duskwood]. [QT56]
 Prends immédiatement la deuxième mission du Guet de nuit (57) auprès d'Althea. Les squelettes visés ont des niveaux 23–25 ; nous les traiterons avec Abercrombie et Sven au chapitre **24–29** [G73.5,46.8,12 Duskwood]. [QA57]
 **Stalvan demande le niveau 22 minimum.** Son niveau de quête 28 ne signifie pas que chaque étape impose des monstres 28 : nous faisons les livraisons dès le niveau d'acceptation, sans affronter le boss de niveau 32. Le chapitre commence au seuil 22 pour cette raison [C].
@@ -61,12 +63,16 @@ Chez **Councilman Millstipe**, à la mairie, prends « Crime and Punishment » (
 Chez **Madame Eva**, prends « The Legend of Stalvan » (66). Nous ferons les douze étapes de courrier maintenant ; seul le combat final attendra le niveau 35 [G75.8,45.2,12 Duskwood]. [QA66]
 À la mairie, rends la demande d'Eva à **Clerk Daltry** [G72.6,46.8,12 Duskwood]. [QT66]
 Prends immédiatement chez Daltry « The Legend of Stalvan » (67), qui demande de fouiller le **Old Footlocker** dans l'école de Ruisselune, en Marche de l'Ouest [G72.6,46.8,12 Duskwood]. [QA67]
-**Boucle ouest n°2 : Dodds → Jitters → coffre de Stalvan à Ruisselune → griffon des Sentinelles.** Pars par la route de la colline-aux-Corbeaux [L45.1,67.0 Duskwood][C].
+**Boucle ouest n°2 : Dodds → Abercrombie → Jitters → coffre de Stalvan à Ruisselune → griffon des Sentinelles.** Pars par la route occidentale [L45.1,67.0 Duskwood][C].
 Chez **Watcher Dodds**, rends les quinze araignées tuées lors de la première boucle et reçois les **Night Watch Gauntlets**, des gants en mailles adaptés à un guerrier [G45.1,67.0,12 Duskwood]. [QT245]
-Chez **Jitters**, rends « Return to Jitters » (240) en lui apportant les gâteaux de Grual [G18.4,56.4,12 Duskwood]. [QT240]
+Chez **Abercrombie** (28.1,31.5), rends « Deliver the Thread » (157), la bobine donnée par Eva [G28.1,31.5,12 Duskwood]. [QT157]
+Prends immédiatement « Zombie Juice » (158) chez Abercrombie, pour le tavernier Smitts de Sombre-Comté [G28.1,31.5,12 Duskwood]. [QA158]
+Chez **Jitters**, rends « Return to Jitters » (240) avec les gâteaux de Grual [G18.4,56.4,12 Duskwood]. [QT240]
 Depuis la colline-aux-Corbeaux, entre dans la Marche de l'Ouest et rejoins **Ruisselune**. Dans l'ancienne école, trouve le **Old Footlocker** [G41.5,66.8,12 Westfall] et rends « The Legend of Stalvan » (67) [QT67].
 **Sur le même coffre**, prends immédiatement « The Legend of Stalvan » (68), qui donne la **Dusty Unsent Letter** à porter à Daltry, à Sombre-Comté [G41.5,66.8,12 Westfall]. [QA68]
 Rejoins la colline des Sentinelles, puis prends le vol **Sentinel Hill → Darkshire** chez Thor [L56.5,52.6 Westfall][F Darkshire][C]. Il évite une longue traversée à pied depuis l'ouest de la carte.
+À l'auberge de Sombre-Comté, rends « Zombie Juice » (158) à **Tavernkeep Smitts**, obtenu auprès d'Abercrombie pendant le second passage ouest [G73.8,44.4,12 Duskwood]. [QT158]
+Prends immédiatement « Gather Rot Blossoms » (156) chez Smitts : huit fleurs sur les squelettes et goules de Raven Hill. Nous les ramasserons avec la deuxième patrouille du Guet de nuit au chapitre 24–29 [G73.8,44.4,12 Duskwood]. [QA156]
 À la mairie de Sombre-Comté, apporte la **Dusty Unsent Letter** à **Daltry**, et rends l'étape 68 [G72.6,46.8,12 Duskwood]. [QT68]
 Prends chez Daltry « The Legend of Stalvan » (69) pour l'aubergiste Farley de **Comté-de-l'Or** [G72.6,46.8,12 Duskwood]. [QA69]
 **Courriers d'Elwynn et Hurlevent :** quitte Sombre-Comté par la route des Trois chemins et rejoins **Comté-de-l'Or** [L43.8,65.8 Elwynn Forest][C].
@@ -84,6 +90,7 @@ Prends immédiatement « The Legend of Stalvan » (75), dont une autre page se t
 Redescends chez Haggard et rends l'étape 75 avec la page trouvée [G84.6,69.4,12 Elwynn Forest]. [QT75]
 Prends immédiatement chez lui « The Legend of Stalvan » (78), courrier pour **Tavernkeep Smitts**, à Sombre-Comté [G84.6,69.4,12 Elwynn Forest]. [QA78]
 **Par les Carmines**, reviens à **Comté-du-Lac** et rends « Messenger to Darkshire » (146) à **Magistrate Solomon**, à la mairie [G24.9,44.5,12 Redridge Mountains]. [QT146]
+À quelques pas, chez **Guard Berton** (26.4,46.6), prends « What Comes Around... » (386) dès maintenant : elle demande la tête de Targorr dans la **Prison de Hurlevent**. Son minimum est 22 ; le combat est pour le groupe, sans détour dédié pour accepter la quête [G26.4,46.6,12 Redridge Mountains]. [QA386]
 Chez le maître des griffons près du pont, prends le vol **Lakeshire → Darkshire** [L25.5,59.4 Redridge Mountains][F Darkshire][C].
 À l'auberge de Sombre-Comté, rends « The Legend of Stalvan » (78) à **Tavernkeep Smitts** [G73.8,44.4,12 Duskwood]. [QT78]
 Prends immédiatement chez Smitts « The Legend of Stalvan » (79), un courrier pour Althea [G73.8,44.4,12 Duskwood]. [QA79]
@@ -93,7 +100,7 @@ Chez **Daltry**, rends les documents de l'étape 80 [G72.6,46.8,12 Duskwood]. [Q
 Prends immédiatement « The Legend of Stalvan » (97), son analyse de l'écriture à porter à Althea [G72.6,46.8,12 Duskwood]. [QA97]
 Chez **Althea**, rends la conclusion de Daltry pour l'étape 97 [G73.6,46.8,12 Duskwood]. [QT97]
 **Prends « The Legend of Stalvan » (98)** chez Althea. Le combat final contre Stalvan est une **quête de niveau 35** ; garde-la dans le journal jusqu'au chapitre **34–37**, où nous reviendrons aussi pour « Look to the Stars » (181) [G73.6,46.8,12 Duskwood]. [QA98]
-Le totem de Madame Eva (101) reste lui aussi dans ton journal : **5 Vials of Spider Venom et 10 Skeleton Fingers** sont terminés ; ses **10 Ghoul Fangs** et le rendu chez Eva sont détaillés avec la seconde patrouille du Guet de nuit en 23–27 [C].
-Les combats de niveau supérieur ne sont pas abandonnés : Sven (95), le second Guet de nuit (57), le fil de l'ermite (148), Stalvan (98) et le monocle de Zzarc' Vul (181) sont enregistrés pour leurs chapitres respectifs [C].
-Le chapitre suivant est **« 23-27 Bois de la Pénombre et Paluns »**. Brassenoire reste un donjon de groupe distinct, disponible vers le niveau 24–26 [C].
+Le totem de Madame Eva (101) reste dans le journal : les **5 fioles de venin** et **10 doigts de squelette** sont acquis ; ses **10 crocs de goule** et son rendu sont prévus avec les autres combats de Raven Hill au chapitre 24–29 [C].
+Les objectifs différés sont bien pris et suivis : **le miroir de Mary (177), les fleurs de Smitts (156), le second Guet de nuit (57), le totem d'Eva (101), l'enquête Sven (95)** et les deux boss de niveau supérieur. Aucun n'est abandonné [C].
+Le chapitre suivant est **« 24-29 Bois de la Pénombre et Paluns »**. Les préparations de **Brassenoire** et de la **Prison de Hurlevent** restent en journal pour les donjons de groupe correspondants [C].
 ]=], "Fureur solo - Forever")
