@@ -77,6 +77,7 @@ Depuis la colline des Sentinelles, suis la route vers Elwynn. À Comté-de-l’O
 Reprends la caisse pour le forgeron des Carmines. [G41.7,65.5,15 Elwynn Forest][QA119]
 Depuis Comté-de-l’Or, reprends la route de l’est vers Comté-du-Lac. Si tu as atteint 20, le maître guerrier peut t’apprendre Ambidextrie à Comté-de-l’Or.
 À l’arrivée à Comté-du-Lac, passe à la mairie rendre à Solomon la réponse de Gryan (« Messenger to Westfall »), reçue durant notre retour aux Sentinelles [G24.9,44.5,15 Redridge Mountains]. [QT144]
+Sans quitter Solomon, prends immédiatement « Messenger to Darkshire » (145). Porte sa lettre à Lord Ello Ebonlocke, à la mairie de Sombre-Comté, lors de notre premier passage au Bois de la Pénombre après les Mortemines ; ne fais aucun détour maintenant [G24.9,44.5,15 Redridge Mountains]. [QA145]
 Chez Verner, rends les fers. [G25.9,47.3,15 Redridge Mountains][QT119]
 Prends sa chasse aux brutes et aux mystiques. [G25.9,47.3,15 Redridge Mountains][QA124]
 Pars dans les collines au nord-ouest pour la patrouille de Verner.

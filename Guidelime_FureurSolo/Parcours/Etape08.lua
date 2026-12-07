@@ -58,6 +58,7 @@ Si tu es encore 34–35, termine les objectifs déjà pris autour de l’expédi
 [XP36] Atteins 36 avant de quitter Baie-du-Butin. Les quêtes d’entrée des rives Claires s’ouvrent à ce niveau.
 [O][QA97332] À Baie-du-Butin, Lozgil t’attend sur le quai [L26.4,73.6 Stranglethorn Vale]. Garde son colis pour le port de Poudremèche, sur la côte est des rives Claires.
 Prends le vol vers Comté-du-Lac, dans les Carmines. Suis la route vers le nord puis tourne à droite à la bifurcation avant l’entrée des steppes Ardentes. Tu entres par l’ouest des rives Claires.
+[O]Si tu as encore la réponse « Messenger to Darkshire » (146) d’Ebonlocke, profite de ce passage à Comté-du-Lac pour la remettre à Solomon, à la mairie [G24.9,44.5,12 Redridge Mountains]. C’est facultatif : n’effectue pas un voyage dédié pour cette ancienne quête. [QT146]
 [QA95147] L’éclaireur Bolain est près de la route d’arrivée [G23.7,67.8 Riverglades].
 [QA94931] Au camp de bûcherons, Halligan Turner demande de récupérer ses scies [G41.2,62.9 Riverglades].
 [QT95147] À la Garde du Sud [G39.6,74.7 Riverglades], fais ton rapport à Cedric Dalton.

@@ -1,6 +1,6 @@
 # Fureur Solo — notre méthode de travail et de reprise
 
-> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.39**. Avant toute intervention, vérifier si le dépôt a évolué.
+> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.40**. Avant toute intervention, vérifier si le dépôt a évolué.
 
 ## 1. Ce que nous construisons
 
@@ -78,4 +78,4 @@ Ces points décrivent les **décisions de principe**, pas un substitut à la lec
 
 > Nous poursuivons **Fureur Solo** pour **WoW Forever**. Lis d'abord `COLLABORATION_ET_REPRISE.md` dans le dépôt `yannkahloun-alt/Guidelime_FureurSolo`, puis consulte la **dernière branche `main`** et le chapitre Lua concerné. Ne repars pas de TUG et ne renomme jamais le dossier `Guidelime_FureurSolo`. Je veux des optimisations de parcours **fonctionnelles** ; quand je valide une modification, mets à jour l'addon, produis le ZIP installable et pousse le commit GitHub.
 
-**Référence à cette date :** version **1.6.39**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; le dernier changement a séparé le **vol automatique Sentinelles → Hurlevent** avant les préparatifs chez Fée. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
+**Référence à cette date :** version **1.6.40**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; le dernier changement a séparé le **vol automatique Sentinelles → Hurlevent** avant les préparatifs chez Fée. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144, se rend à Ebonlocke au début du chapitre Sombre-Comté ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.

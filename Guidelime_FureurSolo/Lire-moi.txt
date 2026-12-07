@@ -55,6 +55,9 @@ Au retour des Carmines avec la note de Wiley, le vol d'Ariena à Comté-du-Lac v
 Mise à jour 1.6.39 — Vol automatique Sentinelles → Hurlevent
 Après avoir rendu les courriers à Gryan et pris la note destinée à Mathias Shaw (135), le guide affiche une étape distincte de vol chez Thor (56.5, 52.6 Westfall), avec [F Stormwind]. GuideLime peut choisir automatiquement Hurlevent lorsque la carte des vols est ouverte et que la sélection automatique est activée. Les étapes de préparation des Mortemines chez Wilder, Shoni, Fée et au SI:7 commencent seulement après ce trajet. La pierre reste à Hurlevent.
 
+Mise à jour 1.6.40 — Messenger to Darkshire dans les trajets existants
+À la mairie de Comté-du-Lac (chapitre 18–20), après avoir rendu « Messenger to Westfall » (#144) chez Solomon, prends immédiatement « Messenger to Darkshire » (#145). Le guide te fera rendre la lettre à Lord Ello Ebonlocke à la mairie de Sombre-Comté au début du chapitre 21–23, sans voyage supplémentaire. La réponse (#146) est facultative : tu peux la prendre chez Ebonlocke si tu as de la place dans le journal, puis la remettre chez Solomon au prochain passage naturel à Comté-du-Lac durant le chapitre 34–37. Aucun aller-retour dédié n’est imposé.
+
 Le parcours
 En Elwynn et pendant le premier circuit nain, la flèche suit l’étape principale. Les emplacements des détours facultatifs apparaissent sur la carte. À Fondugouffre et à Jaspe, suis la flèche jusqu’à l’entrée, puis le repère intérieur jusqu’à la galerie de reconnaissance. Si la flèche TomTom est activée dans GuideLime, elle utilise les mêmes destinations.
 Les 23 chapitres se suivent par le bouton du guide suivant. Les étapes de quêtes utilisent leurs identifiants et la base de Questie. La case d’une consigne de trajet ou de préparation peut nécessiter un clic. Un chapitre démarré en cours de progression peut citer une suite commencée dans le précédent. Si une étape signale un prérequis manquant, survole sa ligne dans GuideLime pour lire le nom de la quête précédente. Les infobulles doivent être activées dans GuideLime.
@@ -83,7 +86,7 @@ Trier les sacs
 Sur ton guerrier humain, survole un objet suivi dans tes sacs. Son infobulle indique son usage ou le nombre d’exemplaires jetables. Après une remise suivie, la discussion nomme les objets concernés encore dans tes sacs et précise la quantité disponible. Pour revoir la liste complète, ouvre « Aide » puis « Trier les sacs ». Les quantités portent sur l’ensemble des sacs portés. Pour un lot de pages, la quantité conseillée peut correspondre à une fraction de la pile. L’indication « vendre ou envoyer » tient compte de l’utilité des doubles pour un autre personnage.
 Les règles se basent sur les quêtes rendues par ce personnage. Une quête abandonnée reste un motif de conservation. Seuls les objets documentés portent une annotation. Le tri, l’envoi et la vente sont manuels.
 
-Version 1.6.39 • WoW Forever 1.60.1 • 7 décembre 2026.
+Version 1.6.40 • WoW Forever 1.60.1 • 7 décembre 2026.
 Les formats et les identifiants ont été vérifiés hors jeu. Le temps de parcours et les gains d’XP dépendent de ton personnage.
 
 Références

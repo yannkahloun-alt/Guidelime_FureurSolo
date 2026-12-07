@@ -6,6 +6,8 @@ addon.EnregistrerGuide([=[
 [NX 23-27 Bois de la Pénombre et Paluns]
 [GG OFF][GL OFF]
 Rejoins Sombre-Comté. Prends le griffon si tu connais déjà le relais. Sinon, vole jusqu’à Comté-du-Lac puis suis la route au sud vers le bois de la Pénombre. À Sombre-Comté, découvre le griffon et fixe ta pierre à l’auberge.
+Dès ton arrivée, passe à la mairie de Sombre-Comté pour rendre à Lord Ello Ebonlocke la lettre « Messenger to Darkshire » confiée par Solomon lors du dernier passage à Comté-du-Lac [G71.9,46.4,12 Duskwood]. [QT145]
+[O]Si tu as une place dans ton journal et souhaites poursuivre les courriers sans voyage dédié, prends la réponse « Messenger to Darkshire » (146) chez Ebonlocke. Garde-la pour un futur passage à Comté-du-Lac ; ne retourne pas exprès chez Solomon [G71.9,46.4,12 Duskwood]. [QA146]
 À Sombre-Comté, donne la lettre à *Avette Fellwood*, la marchande d’arcs [G73.2,44.7,14 Duskwood]. Tu reçois le médaillon terni. [QT95161]
 Chez Elaine Carevin, demande des nouvelles de la colline-aux-Corbeaux. [G75.3,48.8,15 Duskwood][QA163]
 Prends ses provisions pour Sven à l’extrémité ouest. [G75.3,48.8,15 Duskwood][QA164]
