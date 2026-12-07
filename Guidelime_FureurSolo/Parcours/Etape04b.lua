@@ -28,4 +28,5 @@ Reprends le griffon pour Hurlevent. Dans le quartier des Nains, rends l’indica
 Rends les quatre cartes à Wilder à l’est du quartier [G70.3,40.8,12 Stormwind City]. [QT168]
 Donne-lui aussi l’insigne de son frère [G70.3,40.8,12 Stormwind City]. [QT167]
 [A IT2874>0]Dans le quartier de la Cathédrale, remets la lettre de VanCleef à Baros Alexston [G57.7,47.9,12 Stormwind City]. [QT373]
+[O]Si tu as fait les Mortemines directement depuis le chapitre 18–20, avant le retour à Sombrivage, reprends maintenant « 20-21 Retour à Sombrivage et échouages » [LI 20-21 Retour à Sombrivage et échouages]. Si ce circuit est déjà terminé, suis simplement le chapitre suivant « 21-23 Sombre-Comté ».
 ]=], "Fureur solo - Forever")

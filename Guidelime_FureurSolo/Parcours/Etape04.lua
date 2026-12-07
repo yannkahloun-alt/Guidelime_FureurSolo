@@ -5,9 +5,7 @@ addon.EnregistrerGuide([=[
 [GA Human,Warrior,Forever]
 [NX 20-22 Les Mortemines]
 [GG OFF][GL OFF]
-Si tu es encore niveau 19, termine ton niveau sur des ennemis faciles aux Carmines. Ce circuit au niveau 20 est indépendant des Ruines de Lordaeron, disponibles dès le niveau 15 dans un chapitre facultatif. [XP20]
-Rejoins Ariena au bord du lac [G25.5,59.4,12 Redridge Mountains]. [C]
-Prends le griffon de Comté-du-Lac pour Hurlevent [L25.5,59.4 Redridge Mountains][F Stormwind][C]. Si tu repars à pied, suis la route d’Elwynn jusqu’à la capitale.
+Ce chapitre commence à Hurlevent, après le vol depuis Sombre-Comté en fin de chapitre 18–20 (ou après les Mortemines, si tu as choisi de les faire d'abord). Si tu es encore niveau 19, gagne les derniers points d'expérience sur des ennemis faciles avant de partir à Sombrivage. Les Ruines de Lordaeron restent facultatives. [XP20]
 Chez Ilsa Corbin, en Vieille ville [G80.4,59.8,12 Stormwind City], apprends *Ambidextrie* et équipe ta deuxième arme à une main. Garde ton bouclier pour tanker ou interrompre. Si tu connais déjà la technique, coche cette étape. [T]
 Au Parc, près du puits de lune [G36.2,67.6,15 Stormwind City], prends « La dépravation au loin » chez Argos Nightwhisper. S’il manque au Parc, cherche-le aussi sur le quai d’Auberdine en gagnant le port. Si tu as déjà commencé « Recherches sur la corruption », passe le courrier et son rendu. [QA3765]
 Au port de Hurlevent, prends le bateau pour *Auberdine* [G21.8,56.9,15 Stormwind City]. [C]
@@ -31,5 +29,6 @@ Rends la boîte marquée trouvée près de la tortue du sud [G36.6,45.6,12 Darks
 Remets-lui les restes de la tortue voisine [G36.6,45.6,12 Darkshore]. [QT4732]
 Rends les derniers os de la côte crépusculaire [G36.6,45.6,12 Darkshore]. [QT4733]
 Après le dernier rendu chez Gwennyth, retourne à Hurlevent avec ta pierre de foyer [H][C]. Si elle recharge, prends le bateau pour le port de Hurlevent depuis Auberdine [L30.5,40.9 Darkshore]. Garde ton foyer lié à Hurlevent.
-Poursuis maintenant par les *Mortemines*. Si tu as déjà fait les Ruines de Lordaeron via le chapitre facultatif, il est inutile de les refaire.
+[O]Si tu as déjà fait les *Mortemines* directement après le chapitre 18–20, ne les refais pas : rejoins maintenant « 21-23 Sombre-Comté » [LI 21-23 Sombre-Comté].
+Sinon, poursuis maintenant par les *Mortemines* avec ton groupe de cinq. Les Ruines de Lordaeron sont un autre donjon et ne remplacent pas cette sortie.
 ]=], "Fureur solo - Forever")

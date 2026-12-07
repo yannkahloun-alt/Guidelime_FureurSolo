@@ -1,18 +1,13 @@
 local _, addon = ...
 addon.EnregistrerGuide([=[
 [N 21-23 Sombre-Comté]
-[D Remets la lettre des ruines à Avette, puis rejoins les guetteurs et les camps de la colline-aux-Corbeaux.]
+[D Reviens à Sombre-Comté en griffon, fixe la pierre à l'auberge puis rejoins les guetteurs et les camps de la colline-aux-Corbeaux.]
 [GA Human,Warrior,Forever]
 [NX 23-27 Bois de la Pénombre et Paluns]
 [GG OFF][GL OFF]
-Rejoins Sombre-Comté. Prends le griffon si tu connais déjà le relais. Sinon, vole jusqu’à Comté-du-Lac puis suis la route au sud vers le bois de la Pénombre. À Sombre-Comté, découvre le griffon et fixe ta pierre à l’auberge.
-Dès ton arrivée, passe à la mairie de Sombre-Comté pour rendre à Lord Ello Ebonlocke la lettre « Messenger to Darkshire » confiée par Solomon lors du dernier passage à Comté-du-Lac [G71.9,46.4,12 Duskwood]. [QT145]
-[O]Si tu as une place dans ton journal et souhaites poursuivre les courriers sans voyage dédié, prends la réponse « Messenger to Darkshire » (146) chez Ebonlocke. Garde-la pour un futur passage à Comté-du-Lac ; ne retourne pas exprès chez Solomon [G71.9,46.4,12 Duskwood]. [QA146]
-À Sombre-Comté, donne la lettre à *Avette Fellwood*, la marchande d’arcs [G73.2,44.7,14 Duskwood]. Tu reçois le médaillon terni. [QT95161]
-Chez Elaine Carevin, demande des nouvelles de la colline-aux-Corbeaux. [G75.3,48.8,15 Duskwood][QA163]
-Prends ses provisions pour Sven à l’extrémité ouest. [G75.3,48.8,15 Duskwood][QA164]
-Prends aussi sa demande pour l’ermite. [G75.3,48.8,15 Duskwood][QA165]
-À la mairie, prends chez Sirra la recherche sur la famille Valor. Le tome se trouve sur la route de Jitters. [O][L72.6,47.6 Duskwood][QA96139]
+Depuis Hurlevent, rejoins le maître des griffons et prends le vol vers Sombre-Comté, découvert à la fin du chapitre 18–20. Si tu as repris le guide sans ce passage, va d'abord à Comté-du-Lac, suis la route du sud par Elwynn et découvre le griffon de Sombre-Comté [L71.0,72.5 Stormwind City][F Darkshire][C].
+À Sombre-Comté, fixe maintenant ta pierre de foyer à l'auberge [G73.9,44.2,12 Duskwood]. Les courriers à Ebonlocke et Avette ont déjà été rendus à la fin du chapitre 18–20 ; ne refais pas le trajet de livraison.
+Les trois livraisons d'Elaine (« Raven Hill » 163, « Deliveries to Sven » 164, « The Hermit » 165) ont été prises lors de notre escale avant les Mortemines. Garde-les pour les étapes à l'ouest. « The Valor Family » (96139) a aussi été prise chez Sirra si elle était proposée ; son tome est sur la route de Jitters. Si tu as sauté le chapitre 18–20, prends les trois livraisons chez Elaine (75.3,48.8) et la quête facultative chez Sirra (72.6,47.6) maintenant avant de partir à l'ouest. [C]
 Sur la route ouest, arrête-toi chez le guetteur Dodds. [G45.1,67.0,15 Duskwood][QA245]
 Tue les petites araignées venimeuses pour Dodds. Conserve les pattes gluantes qui tombent pendant ces combats pour une livraison éventuelle au cuisinier. [G11.6,62.7,65 Duskwood][QC245]
 Rends la chasse à Dodds. [G45.1,67.0,15 Duskwood][QT245]

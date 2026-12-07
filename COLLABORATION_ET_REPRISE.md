@@ -1,6 +1,6 @@
 # Fureur Solo — notre méthode de travail et de reprise
 
-> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.41**. Avant toute intervention, vérifier si le dépôt a évolué.
+> Document de passation entre conversations. Dernier état vérifié : **7 décembre 2026, version 1.6.42**. Avant toute intervention, vérifier si le dépôt a évolué.
 
 ## 1. Ce que nous construisons
 
@@ -74,10 +74,12 @@ Ces points décrivent les **décisions de principe**, pas un substitut à la lec
 
 - **Carmines élites au niveau 25–27** : chapitre facultatif accessible après les quêtes de Sombre-Comté, avant les Paluns. Les quêtes A Baying of Gnolls (124) et Blackrock Blockade (98387) sont reportées depuis le chapitre 18–20 ; six élites et leurs prérequis sont regroupés avec un vrai trajet et des rendus, uniquement avec un groupe. Le chapitre normal 18–20 conserve ses courriers et sa préparation des Mortemines.
 
+- **Escalade Sombre-Comté avant Mortemines (1.6.42)** : à la fin du chapitre 18–20, rendre #145 à Ebonlocke, prendre #146 facultativement, rendre #95161 chez Avette seulement si la quête a été obtenue aux Ruines de Lordaeron. Prendre chez Elaine Carevin les trois courriers (163, 164, 165), plus « The Valor Family » (96139) facultative chez Sirra, puis découvrir [P Darkshire] et prendre [F Stormwind] pour rejoindre Hurlevent. Les prises correspondantes ont été retirées du 21–23, où restent leurs objectifs et rendus. Garder la pierre liée à Hurlevent jusqu'au chapitre 21–23. Proposer le chapitre « 20–22 Les Mortemines » si un groupe est prêt ; sinon suivre le « 20–21 Retour à Sombrivage ». Si les Mortemines sont faites d'abord, revenir ensuite à Sombrivage, sans refaire le donjon. Ne plus répéter les rendus à Sombre-Comté au chapitre 21–23.
+
 ## 6. Reprise dans une nouvelle conversation
 
 **Message de départ conseillé :**
 
 > Nous poursuivons **Fureur Solo** pour **WoW Forever**. Lis d'abord `COLLABORATION_ET_REPRISE.md` dans le dépôt `yannkahloun-alt/Guidelime_FureurSolo`, puis consulte la **dernière branche `main`** et le chapitre Lua concerné. Ne repars pas de TUG et ne renomme jamais le dossier `Guidelime_FureurSolo`. Je veux des optimisations de parcours **fonctionnelles** ; quand je valide une modification, mets à jour l'addon, produis le ZIP installable et pousse le commit GitHub.
 
-**Référence à cette date :** version **1.6.41**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; le dernier changement a séparé le **vol automatique Sentinelles → Hurlevent** avant les préparatifs chez Fée. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144, se rend à Ebonlocke au début du chapitre Sombre-Comté ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.
+**Référence à cette date :** version **1.6.42**, chapitre **18–20 « La Confrérie défias et les Carmines »** en cours d'amélioration ; les vols automatiques vers Hurlevent sont opérationnels via les balises GuideLime. Le courrier « Messenger to Darkshire » (#145) se prend chez Solomon après #144 et se rend **à la fin du chapitre 18–20**, avant les Mortemines ; #146 reste facultative jusqu’à un passage naturel à Comté-du-Lac. Les rendus des Ruines et la découverte du vol Darkshire sont également en fin de 18–20. Le niveau et les quêtes exacts du personnage continuent d'évoluer : partir des informations données dans la nouvelle conversation, **ne pas les inventer**.

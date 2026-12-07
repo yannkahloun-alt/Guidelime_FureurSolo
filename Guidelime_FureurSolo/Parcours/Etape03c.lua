@@ -1,7 +1,7 @@
 local _, addon = ...
 addon.EnregistrerGuide([=[
 [N 18-20 La Confrérie défias et les Carmines]
-[D Troisième mission de milice regroupée avec les caisses de Ruisselune et le phare ; quête du murloc nommé facultative. Puis Confrérie défias et préparation des Mortemines.]
+[D Westfall, milice et préparation des Mortemines ; fin du chapitre par les livraisons à Sombre-Comté, déblocage du griffon et accès conseillé aux Mortemines.]
 [GA Human,Warrior,Forever]
 [NX 20-21 Retour à Sombrivage et échouages]
 [GG OFF][GL OFF]
@@ -77,8 +77,20 @@ Depuis la colline des Sentinelles, suis la route vers Elwynn. À Comté-de-l’O
 Reprends la caisse pour le forgeron des Carmines. [G41.7,65.5,15 Elwynn Forest][QA119]
 Depuis Comté-de-l’Or, reprends la route de l’est vers Comté-du-Lac. Si tu as atteint 20, le maître guerrier peut t’apprendre Ambidextrie à Comté-de-l’Or.
 À l’arrivée à Comté-du-Lac, passe à la mairie rendre à Solomon la réponse de Gryan (« Messenger to Westfall »), reçue durant notre retour aux Sentinelles [G24.9,44.5,15 Redridge Mountains]. [QT144]
-Sans quitter Solomon, prends immédiatement « Messenger to Darkshire » (145). Porte sa lettre à Lord Ello Ebonlocke, à la mairie de Sombre-Comté, lors de notre premier passage au Bois de la Pénombre après les Mortemines ; ne fais aucun détour maintenant [G24.9,44.5,15 Redridge Mountains]. [QA145]
+Sans quitter Solomon, prends immédiatement « Messenger to Darkshire » (145). Nous livrerons ce courrier à Lord Ello Ebonlocke à la fin de ce chapitre, juste après la forge, avant d'envisager les Mortemines [G24.9,44.5,15 Redridge Mountains]. [QA145]
 Chez Verner, rends les fers à cheval. Cette livraison ouvre « A Baying of Gnolls » : nous ferons la chasse aux brutes et mystiques avec Yowler au niveau 25–27, et non maintenant [G25.9,47.3,15 Redridge Mountains]. [QT119]
 [O]Ne pars pas dans les camps orcs du sud-est à ce niveau pour « Blackrock Blockade » : nous la combinerons avec « Blackrock Menace », « Shadow Magic » et les chefs élites dans le chapitre de groupe [LI 25-27 Carmines - élites facultatives]. Si tu as déjà accepté une de ces quêtes, garde-la simplement pour la suite.
 [O]Si tu n'as pas encore fait les *Ruines de Lordaeron* et que tu trouves un groupe, ce donjon niveau 15–20 reste disponible en option. Ne refais pas le donjon si tu l'as déjà terminé. [LI 15-20 Ruines de Lordaeron facultatif]
+Depuis Comté-du-Lac, poursuis vers le sud-ouest par les Trois chemins, puis suis la route vers le sud à travers Elwynn jusqu'au Bois de la Pénombre. Reste sur la route pour éviter les ennemis des bois ; nous allons simplement effectuer deux livraisons et prendre le griffon de Sombre-Comté [G76.3,44.8,20 Duskwood][C].
+À la mairie de Sombre-Comté, rends à Lord Ello Ebonlocke « Messenger to Darkshire » (145), confiée par Solomon à Comté-du-Lac [G71.9,46.4,12 Duskwood]. [QT145]
+[O]Si tu veux poursuivre les courriers et disposes d'une place dans le journal, prends sa réponse « Messenger to Darkshire » (146). Nous la rendrons chez Solomon lors du prochain passage naturel aux Carmines, pas maintenant [G71.9,46.4,12 Duskwood]. [QA146]
+[O]À la mairie, prends aussi chez Sirra Von'Indi « The Valor Family » (96139). Nous récupérerons son tome plus tard, pendant notre circuit à la colline-aux-Corbeaux ; ne pars pas le chercher maintenant [G72.6,47.6,12 Duskwood]. [QA96139]
+[O]Si tu as effectué les *Ruines de Lordaeron* et possèdes « Remember That I Love You » / « N'oublie pas que je t'aime » (95161), donne la lettre à Avette Fellwood, marchande d'arcs de Sombre-Comté. Tu reçois le médaillon terni ; si tu n'as pas fait le donjon, ignore ce rendu [G73.2,44.7,12 Duskwood]. [QT95161]
+Chez Elaine Carevin, au sud-est du centre, prends « Raven Hill » (163) pour Jitters : nous le verrons pendant la traversée de la zone au niveau 21–23 [G75.3,48.8,12 Duskwood]. [QA163]
+Au même endroit, prends « Deliveries to Sven » (164) pour porter ses provisions à Sven, à l'extrémité nord-ouest du Bois de la Pénombre lors de notre prochain circuit [G75.3,48.8,12 Duskwood]. [QA164]
+Chez Elaine encore, prends « The Hermit » (165) pour aller voir Abercrombie près du cimetière de la colline-aux-Corbeaux. Pas de détour maintenant [G75.3,48.8,12 Duskwood]. [QA165]
+Avant de quitter Sombre-Comté, monte à l'est de l'auberge et découvre le griffon auprès du maître des vols [G77.5,44.3,12 Duskwood]. Si tu connais déjà ce relais, coche l'étape. Ne change pas encore ta pierre de foyer : elle reste à Hurlevent [P Darkshire].
+Ouvre de nouveau la carte des vols et prends le griffon pour Hurlevent ; avec la sélection automatique activée, GuideLime peut choisir Stormwind [L77.5,44.3 Duskwood][F Stormwind][C].
+[O]Si tu as un groupe de cinq prêt, je te conseille maintenant le chapitre « 20-22 Les Mortemines » : les six quêtes sont préparées. Après le donjon, reviens au chapitre « 20-21 Retour à Sombrivage et échouages » si tu ne l'as pas encore fait [LI 20-22 Les Mortemines].
+Si tu ne pars pas aux Mortemines tout de suite, poursuis normalement avec « 20-21 Retour à Sombrivage et échouages » ; ce chapitre te proposera ensuite les Mortemines [LI 20-21 Retour à Sombrivage et échouages].
 ]=], "Fureur solo - Forever")
